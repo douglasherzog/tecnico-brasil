@@ -1,0 +1,10 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1280,height:900}});
+await pg.addInitScript(()=>setInterval(()=>{const x=document.querySelector("#modal:not(.hide) [data-pq=\"-1\"]");if(x)x.click();const tg=document.querySelector("#modal:not(.hide)");if(tg&&/Guia rápido/.test(tg.textContent)){const c=tg.querySelector("[data-a=close]");c&&c.click()}},100));
+const errs=[];pg.on('pageerror',e=>errs.push(e.message));
+await pg.goto('file:///home/user/'+(process.argv[2]||'tb/index.html'));await pg.click('#sGo');await pg.waitForTimeout(300);
+await pg.evaluate(()=>{const T=__T;let k=0;while(!T.curUF()&&k<200){k++;T.advance()}document.querySelector('#modal').classList.add('hide');startMatch(T.curUF());
+ window.__st={fl:0,bad:0,mv:0,lone:0,ex:[]};let pb=null,px=null,py=null,pt=0;const f=t=>{const M=__T.lvM();if(M&&M.on){const near=(x,y)=>{let bd=1e9;for(const k in M.pp){const p=M.pp[k];const dd=Math.hypot(p.x-x,p.y-y);if(dd<bd)bd=dd}return bd};
+  if(M.bf&&M.bf!==pb){__st.fl++;const d=near(M.bf.x0,M.bf.y0);const out=M.bf.x0>98||M.bf.x0<2||M.bf.y0<0||M.bf.y0>100;if(d>2.6&&!out&&!M.rep){__st.bad++;if(__st.ex.length<8)__st.ex.push([Math.round(M.bf.x0),Math.round(M.bf.y0),Math.round(d*10)/10,(M.q[0]&&Object.keys(M.q[0]).join('|'))||'idle'])}}pb=M.bf;
+  if(px!=null&&!M.bf&&M.flash<=0){const sp=Math.hypot(M.ball.x-px,M.ball.y-py)/((t-pt)/1000||1);if(sp>4){__st.mv++;if(near(M.ball.x,M.ball.y)>3&&!M.rep)__st.lone++}}px=M.ball.x;py=M.ball.y;pt=t}requestAnimationFrame(f)};requestAnimationFrame(f)});
+await pg.waitForTimeout(+(process.argv[3]||60000));console.log(JSON.stringify(await pg.evaluate(()=>Object.assign({tk:__T.lvM().tk,q:__T.lvM().q.length,p:__T.lvM().paused},__st,{ex:0}))));console.log(errs);await b.close()})();
