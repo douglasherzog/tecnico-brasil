@@ -1,0 +1,18 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const mob=process.argv[2]==='m';
+const pg=await b.newPage(mob?{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2}:{viewport:{width:1280,height:900},deviceScaleFactor:1});
+await pg.addInitScript(()=>setInterval(()=>{const x=document.querySelector("#modal:not(.hide) [data-pq=\"-1\"]");if(x)x.click();const tg=document.querySelector("#modal:not(.hide)");if(tg&&/Guia rápido/.test(tg.textContent)){const c=tg.querySelector("[data-a=close]");c&&c.click()}},100));
+const errs=[];pg.on('pageerror',e=>errs.push(e.message+' '+(e.stack||'').slice(0,300)));
+await pg.goto('file:///home/user/tb/index.html');await pg.click('#sGo');await pg.waitForTimeout(300);
+await pg.evaluate(()=>{const T=__T;let k=0;while(!T.curUF()&&k<200){k++;T.advance()}document.querySelector('#modal').classList.add('hide');startMatch(T.curUF())});
+await pg.waitForTimeout(2500);
+await pg.evaluate(c=>{const M=__T.lvM();M.paused=true;clearTimeout(M.tm);__T.G.cam=c},process.env.CAM||'tat');
+const cv=await pg.$('#cv');
+const run=async(code,shots,nm)=>{const r=await pg.evaluate(c=>{const M=__T.lvM();M.q=[];M.lay=null;return eval(c)},code);let t0=0;for(const [ms,tag] of shots){await pg.waitForTimeout(ms-t0);t0=ms;await cv.screenshot({path:`s41-${nm}-${tag}${mob?'-m':''}.png`})}return r};
+await run("const M=__T.lvM();M.clT='Clássico';const R0=Math.random;let i=0;Math.random=()=>{i++;return i<4?0.01:R0()};const ok=lvFoulScene(false,P(M.oxi[6]));Math.random=R0;ok",[[1200,'a'],[2600,'b'],[4300,'c'],[6200,'d'],[7600,'e']],'foul');
+await pg.waitForTimeout(3000);
+await run("lvArgue('u')",[[1500,'a']],'arg');
+await pg.waitForTimeout(2500);
+await run("__T.lvM().flip=1;1",[[600,'a']],'flip');
+const ev=await pg.evaluate(()=>{const M=__T.lvM();return {ev:M.ev,oxi:M.oxi.length,log:[...document.querySelectorAll('#mLog div, .log div')].slice(0,14).map(x=>x.textContent)}});console.log(JSON.stringify(ev).slice(0,1500));
+console.log('ERRORS',errs.slice(0,10));await b.close()})();
