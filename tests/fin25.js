@@ -1,0 +1,15 @@
+const {chromium,devices}=require('playwright');
+(async()=>{const b=await chromium.launch();const mob=process.argv[2]==='m',sx=mob?'-m':'';
+const ctx=await b.newContext(mob?{...devices['iPhone 13']}:{viewport:{width:1280,height:900}});
+await ctx.addInitScript(()=>{setInterval(()=>{const m=document.querySelector('#modal:not(.hide)');if(!m)return;const q=m.querySelector('[data-pq="-1"]');if(q){q.click();return}if(/Guia rápido/.test(m.innerText)){const c=m.querySelector('[data-a="close"]');c&&c.click()}},200)});
+const pg=await ctx.newPage();const errs=[];pg.on('pageerror',e=>errs.push(e.message+' '+(e.stack||'').slice(0,400)));pg.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
+await pg.goto('file:///home/user/tb/index.html');await pg.click('#sGo');await pg.waitForTimeout(1200);
+await pg.screenshot({path:'e-pre'+sx+'.png'});
+await pg.click('[data-pre="0"]');await pg.waitForTimeout(300);
+console.log(await pg.evaluate(()=>JSON.stringify({pre:__T.G.ev.pre,card:!!document.querySelector('[data-pre]'),last:__T.G.inbox[0].title+': '+__T.G.inbox[0].body})));
+await pg.evaluate(()=>{const G=__T.G;const p=G.pl.filter(p=>p.club==='USR')[3];__T.evMail('balada',{pid:p.id});__T.evMail('aposta');G.tab='caixa';__T.render()});
+await pg.waitForTimeout(300);await pg.screenshot({path:'e-caixa'+sx+'.png'});
+await pg.click('button[data-y="1"]');await pg.waitForTimeout(300);
+console.log(await pg.evaluate(()=>__T.G.inbox.filter(m=>m.act&&m.act.k==='evt').map(m=>m.done).join(' | ')));
+await pg.evaluate(()=>{const e=__T.G.ev;e.aw=['Técnico do mês (mar/2027)','Craque do mês: Fulano (mar)'];e.cgt=12;__T.G.tab='clube';__T.render()});await pg.waitForTimeout(300);await pg.screenshot({path:'e-clube'+sx+'.png'});
+console.log('ERRORS',errs);await b.close()})();

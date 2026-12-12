@@ -1,0 +1,415 @@
+ARS|Arsenal|ENG|#d00000|#ffffff|85|ENG1
+ASV|Aston Villa|ENG|#7a003c|#95bfe5|80|ENG1
+BOU|Bournemouth|ENG|#d00000|#151515|77|ENG1
+BRE|Brentford|ENG|#d00000|#ffffff|77|ENG1
+BHA|Brighton & Hove Albion|ENG|#0057b8|#ffffff|78|ENG1
+CHE|Chelsea|ENG|#034694|#ffffff|83|ENG1
+CCI|Coventry City|ENG|#87ceeb|#ffffff|74|ENG1
+CRP|Crystal Palace|ENG|#1b458f|#c4122e|77|ENG1
+EVR|Everton|ENG|#003399|#ffffff|76|ENG1
+FUL|Fulham|ENG|#ffffff|#151515|76|ENG1
+HUC|Hull City|ENG|#f5a12d|#151515|73|ENG1
+IPT|Ipswich Town|ENG|#0044a9|#ffffff|74|ENG1
+LEU|Leeds United|ENG|#ffffff|#1d428a|75|ENG1
+LIV|Liverpool|ENG|#c8102e|#ffffff|86|ENG1
+MCI|Manchester City|ENG|#6cabdd|#ffffff|87|ENG1
+MAU|Manchester United|ENG|#da291c|#151515|80|ENG1
+NEU|Newcastle United|ENG|#151515|#ffffff|81|ENG1
+NOF|Nottingham Forest|ENG|#dd0000|#ffffff|77|ENG1
+SUN|Sunderland|ENG|#eb172b|#ffffff|75|ENG1
+TOH|Tottenham Hotspur|ENG|#ffffff|#132257|80|ENG1
+BIC|Birmingham City|ENG|#0000ff|#ffffff|71|ENG2
+BLR|Blackburn Rovers|ENG|#009ee0|#ffffff|70|ENG2
+BOW|Bolton Wanderers|ENG|#ffffff|#263c7e|68|ENG2
+BRC|Bristol City|ENG|#e21b23|#ffffff|70|ENG2
+BUR|Burnley|ENG|#6c1d45|#99d6ea|73|ENG2
+CIT|Cardiff City|ENG|#0070b5|#ffffff|68|ENG2
+CHR|Charlton Athletic|ENG|#d4021d|#ffffff|68|ENG2
+DEC|Derby County|ENG|#ffffff|#151515|69|ENG2
+LIC|Lincoln City|ENG|#d00000|#ffffff|67|ENG2
+MID|Middlesbrough|ENG|#e11b22|#ffffff|71|ENG2
+MIW|Millwall|ENG|#001d5e|#ffffff|70|ENG2
+NOC|Norwich City|ENG|#fff200|#00a650|70|ENG2
+POO|Portsmouth|ENG|#001489|#ffffff|68|ENG2
+PNE|Preston North End|ENG|#ffffff|#151515|69|ENG2
+QPR|Queens Park Rangers|ENG|#1d5ba4|#ffffff|69|ENG2
+SHE|Sheffield United|ENG|#ee2737|#151515|71|ENG2
+SOT|Southampton|ENG|#d71920|#ffffff|72|ENG2
+STC|Stoke City|ENG|#e03a3e|#ffffff|69|ENG2
+SWC|Swansea City|ENG|#ffffff|#151515|69|ENG2
+WAT|Watford|ENG|#fbee23|#ed2127|70|ENG2
+WBA|West Bromwich Albion|ENG|#122f67|#ffffff|71|ENG2
+WHU|West Ham United|ENG|#7a263a|#1bb1e7|74|ENG2
+WOW|Wolverhampton Wanderers|ENG|#fdb913|#231f20|74|ENG2
+WRE|Wrexham|ENG|#d00000|#ffffff|70|ENG2
+LEC|Leicester City|ENG|#003090|#fdbe11|69|R-ENG2
+SHW|Sheffield Wednesday|ENG|#0e00f7|#ffffff|65|R-ENG2
+OXU|Oxford United|ENG|#fff200|#00205b|65|R-ENG2
+LUT|Luton Town|ENG|#f78f1e|#002d62|66|R-ENG2
+PAR|Plymouth Argyle|ENG|#00543c|#ffffff|64|R-ENG2
+ALE|Alavés|ESP|#0057b8|#ffffff|74|ESP1
+ABI|Athletic Bilbao|ESP|#ee2523|#ffffff|79|ESP1
+ATM|Atlético de Madrid|ESP|#cb3524|#ffffff|83|ESP1
+FCB|Barcelona|ESP|#a50044|#004d98|86|ESP1
+CVI|Celta de Vigo|ESP|#8ac3ee|#ffffff|76|ESP1
+DCO|Deportivo La Coruña|ESP|#0057b8|#ffffff|72|ESP1
+ELC|Elche|ESP|#ffffff|#00843d|72|ESP1
+ESA|Espanyol|ESP|#007fc8|#ffffff|74|ESP1
+GET|Getafe|ESP|#004fa3|#ffffff|74|ESP1
+LEV|Levante|ESP|#004d98|#a50044|72|ESP1
+MLA|Málaga|ESP|#0068b3|#ffffff|71|ESP1
+OSA|Osasuna|ESP|#d91a21|#0a346f|75|ESP1
+RAS|Racing Santander|ESP|#00843d|#ffffff|71|ESP1
+RAV|Rayo Vallecano|ESP|#ffffff|#e53027|75|ESP1
+REB|Real Betis|ESP|#00954c|#ffffff|79|ESP1
+RMA|Real Madrid|ESP|#ffffff|#febe10|88|ESP1
+RES|Real Sociedad|ESP|#0067b1|#ffffff|78|ESP1
+SEV|Sevilla|ESP|#ffffff|#d4021d|76|ESP1
+VAL|Valencia|ESP|#ffffff|#ee3524|76|ESP1
+VIA|Villarreal|ESP|#ffe667|#005187|80|ESP1
+ALB|Albacete|ESP|#ffffff|#d00000|65|ESP2
+ALM|Almería|ESP|#ee1119|#ffffff|69|ESP2
+AND|Andorra|ESP|#0a2a66|#f6c700|66|ESP2
+BUG|Burgos|ESP|#151515|#ffffff|65|ESP2
+CDI|Cádiz|ESP|#f6c700|#0057b8|67|ESP2
+CAE|Castellón|ESP|#151515|#ffffff|66|ESP2
+CEF|Celta Fortuna|ESP|#8ac3ee|#ffffff|62|ESP2
+CEU|Ceuta|ESP|#ffffff|#151515|62|ESP2
+COD|Córdoba|ESP|#00843d|#ffffff|65|ESP2
+EIB|Eibar|ESP|#a50044|#004d98|66|ESP2
+ELD|Eldense|ESP|#d00000|#ffffff|63|ESP2
+GIR|Girona|ESP|#d00000|#ffffff|72|ESP2
+GRN|Granada|ESP|#d00000|#ffffff|67|ESP2
+LAP|Las Palmas|ESP|#ffe400|#0057b8|69|ESP2
+LEG|Leganés|ESP|#0057b8|#ffffff|67|ESP2
+MAO|Mallorca|ESP|#e20613|#151515|72|ESP2
+REO|Real Oviedo|ESP|#0057b8|#ffffff|69|ESP2
+RSB|Real Sociedad B|ESP|#0067b1|#ffffff|62|ESP2
+SAD|Sabadell|ESP|#0057b8|#ffffff|62|ESP2
+SPG|Sporting Gijón|ESP|#d00000|#ffffff|66|ESP2
+TEN|Tenerife|ESP|#ffffff|#0057b8|65|ESP2
+VAA|Valladolid|ESP|#5b2d8e|#ffffff|68|ESP2
+REZ|Real Zaragoza|ESP|#ffffff|#0057b8|64|R-ESP2
+CUL|Cultural Leonesa|ESP|#ffffff|#151515|61|R-ESP2
+HUE|Huesca|ESP|#0057b8|#a50044|62|R-ESP2
+MIA|Mirandés|ESP|#d00000|#151515|62|R-ESP2
+RMU|Real Murcia|ESP|#d00000|#ffffff|61|R-ESP2
+ATA|Atalanta|ITA|#1e71b8|#151515|80|ITA1
+BOO|Bologna|ITA|#a21c26|#1a2f48|77|ITA1
+CAG|Cagliari|ITA|#a50044|#0a2a66|73|ITA1
+COO|Como|ITA|#0057b8|#ffffff|76|ITA1
+FIO|Fiorentina|ITA|#482e92|#ffffff|76|ITA1
+FRO|Frosinone|ITA|#f6c700|#0057b8|70|ITA1
+GEO|Genoa|ITA|#a50044|#0a2a66|73|ITA1
+INM|Inter de Milão|ITA|#0068a8|#151515|84|ITA1
+JUE|Juventus|ITA|#ffffff|#151515|82|ITA1
+LAZ|Lazio|ITA|#87d8f7|#ffffff|77|ITA1
+LEE|Lecce|ITA|#f6c700|#d00000|71|ITA1
+MIN|Milan|ITA|#fb090b|#151515|81|ITA1
+MOZ|Monza|ITA|#d00000|#ffffff|70|ITA1
+NAP|Napoli|ITA|#12a0d7|#ffffff|82|ITA1
+PAA|Parma|ITA|#f6c700|#0057b8|72|ITA1
+ROM|Roma|ITA|#8e1f2f|#f0bc42|80|ITA1
+SAS|Sassuolo|ITA|#00a752|#151515|72|ITA1
+TOR|Torino|ITA|#881f19|#ffffff|74|ITA1
+UDI|Udinese|ITA|#ffffff|#151515|73|ITA1
+VEN|Venezia|ITA|#151515|#ff7a00|70|ITA1
+ARE|Arezzo|ITA|#a50044|#ffffff|62|ITA2
+ASC|Ascoli|ITA|#151515|#ffffff|62|ITA2
+AVL|Avellino|ITA|#00843d|#ffffff|62|ITA2
+BEE|Benevento|ITA|#f6c700|#d00000|63|ITA2
+CRR|Carrarese|ITA|#f6c700|#0057b8|62|ITA2
+CAN|Catanzaro|ITA|#f6c700|#d00000|64|ITA2
+CES|Cesena|ITA|#ffffff|#151515|64|ITA2
+CRE|Cremonese|ITA|#d00000|#a5a5a5|69|ITA2
+EMP|Empoli|ITA|#0057b8|#ffffff|67|ITA2
+HEV|Hellas Verona|ITA|#ffe400|#0a2a66|69|ITA2
+JUS|Juve Stabia|ITA|#f6c700|#0057b8|62|ITA2
+MAV|Mantova|ITA|#d00000|#ffffff|62|ITA2
+MOD|Modena|ITA|#f6c700|#0057b8|64|ITA2
+PAD|Padova|ITA|#ffffff|#d00000|63|ITA2
+PAE|Palermo|ITA|#ec96b8|#151515|67|ITA2
+PIS|Pisa|ITA|#151515|#0057b8|69|ITA2
+SAI|Sampdoria|ITA|#0057b8|#ffffff|65|ITA2
+SUD|Südtirol|ITA|#d00000|#ffffff|62|ITA2
+VIE|Vicenza|ITA|#d00000|#ffffff|62|ITA2
+ENT|Virtus Entella|ITA|#4aa3df|#ffffff|61|ITA2
+PES|Pescara|ITA|#4aa3df|#ffffff|61|R-ITA2
+SPE|Spezia|ITA|#ffffff|#151515|63|R-ITA2
+REG|Reggiana|ITA|#a50044|#ffffff|61|R-ITA2
+BAI|Bari|ITA|#ffffff|#d00000|62|R-ITA2
+TER|Ternana|ITA|#d00000|#00843d|60|R-ITA2
+BAY|Bayern de Munique|GER|#dc052d|#ffffff|86|GER1
+BVB|Borussia Dortmund|GER|#fde100|#151515|81|GER1
+FRE|Freiburg|GER|#151515|#d00000|76|GER1
+RBL|RB Leipzig|GER|#ffffff|#dd0741|79|GER1
+BAL|Bayer Leverkusen|GER|#e32221|#151515|81|GER1
+WEB|Werder Bremen|GER|#1d9053|#ffffff|74|GER1
+ELV|Elversberg|GER|#151515|#ffffff|69|GER1
+STU|Stuttgart|GER|#ffffff|#e32219|78|GER1
+HOF|Hoffenheim|GER|#1961b5|#ffffff|76|GER1
+EIF|Eintracht Frankfurt|GER|#e1000f|#151515|78|GER1
+HAM|Hamburgo|GER|#ffffff|#0a3f86|72|GER1
+MA0|Mainz 05|GER|#c3141e|#ffffff|74|GER1
+PAB|Paderborn|GER|#0057b8|#151515|68|GER1
+AUG|Augsburg|GER|#ba3733|#ffffff|73|GER1
+COA|Colônia|GER|#ffffff|#ed1c24|72|GER1
+UNB|Union Berlin|GER|#eb1923|#ffffff|73|GER1
+SC0|Schalke 04|GER|#004d9d|#ffffff|70|GER1
+BOM|Borussia Mönchengladbach|GER|#151515|#ffffff|74|GER1
+HEB|Hertha Berlim|GER|#005ca9|#ffffff|69|GER2
+NUR|Nürnberg|GER|#a50044|#151515|67|GER2
+KAI|Kaiserslautern|GER|#d00000|#ffffff|67|GER2
+WOL|Wolfsburg|GER|#65b32e|#ffffff|72|GER2
+MAE|Magdeburg|GER|#0057b8|#ffffff|65|GER2
+HEI|Heidenheim|GER|#e2001a|#004e95|69|GER2
+STP|St. Pauli|GER|#624839|#ffffff|70|GER2
+OSN|Osnabrück|GER|#5b2d8e|#ffffff|62|GER2
+ARB|Arminia Bielefeld|GER|#151515|#0057b8|64|GER2
+EBR|Eintracht Braunschweig|GER|#f6c700|#0057b8|63|GER2
+ENC|Energie Cottbus|GER|#d00000|#ffffff|62|GER2
+GRF|Greuther Fürth|GER|#00843d|#ffffff|64|GER2
+HOK|Holstein Kiel|GER|#0057b8|#ffffff|66|GER2
+BOH|Bochum|GER|#005ca9|#ffffff|67|GER2
+DYD|Dynamo Dresden|GER|#f6c700|#151515|63|GER2
+HA9|Hannover 96|GER|#00843d|#151515|66|GER2
+KAR|Karlsruher SC|GER|#0057b8|#ffffff|64|GER2
+DA9|Darmstadt 98|GER|#0057b8|#ffffff|65|GER2
+FOD|Fortuna Düsseldorf|GER|#d00000|#ffffff|65|R-GER2
+PRM|Preußen Münster|GER|#00843d|#151515|61|R-GER2
+18M|1860 Munique|GER|#4aa3df|#ffffff|61|R-GER2
+HAR|Hansa Rostock|GER|#0057b8|#ffffff|61|R-GER2
+SAU|Saarbrücken|GER|#0057b8|#151515|60|R-GER2
+ANE|Angers|FRA|#151515|#ffffff|70|FRA1
+AUX|Auxerre|FRA|#ffffff|#0057b8|70|FRA1
+BRS|Brest|FRA|#d00000|#ffffff|72|FRA1
+HAV|Le Havre|FRA|#4aa3df|#0a2a66|69|FRA1
+MAS|Le Mans|FRA|#d00000|#f6c700|67|FRA1
+LEN|Lens|FRA|#ffde00|#e30613|77|FRA1
+LIL|Lille|FRA|#e01e13|#ffffff|77|FRA1
+LOR|Lorient|FRA|#ff7a00|#151515|69|FRA1
+LYO|Lyon|FRA|#ffffff|#da001a|78|FRA1
+OMA|Olympique de Marseille|FRA|#2faee0|#ffffff|80|FRA1
+MOC|Monaco|FRA|#e51b22|#ffffff|79|FRA1
+NIC|Nice|FRA|#d00000|#151515|75|FRA1
+PAI|Paris FC|FRA|#0a2a66|#ffffff|71|FRA1
+PSG|Paris Saint-Germain|FRA|#004170|#da291c|87|FRA1
+RNN|Rennes|FRA|#e13327|#151515|75|FRA1
+STA|Strasbourg|FRA|#009fe3|#ffffff|75|FRA1
+TOU|Toulouse|FRA|#5b2d8e|#ffffff|72|FRA1
+TRY|Troyes|FRA|#0057b8|#ffffff|67|FRA1
+ANN|Annecy|FRA|#d00000|#ffffff|62|FRA2
+BOG|Boulogne|FRA|#d00000|#151515|59|FRA2
+CLE|Clermont|FRA|#d00000|#0057b8|63|FRA2
+DIJ|Dijon|FRA|#d00000|#ffffff|61|FRA2
+DUN|Dunkerque|FRA|#0057b8|#ffffff|62|FRA2
+GRO|Grenoble|FRA|#0057b8|#ffffff|62|FRA2
+GUI|Guingamp|FRA|#d00000|#151515|63|FRA2
+LAV|Laval|FRA|#ff7a00|#151515|61|FRA2
+MEZ|Metz|FRA|#7a003c|#ffffff|66|FRA2
+MOE|Montpellier|FRA|#0a2a66|#ff7a00|66|FRA2
+NAN|Nancy|FRA|#d00000|#ffffff|61|FRA2
+NAT|Nantes|FRA|#fcd405|#00843d|68|FRA2
+PAU|Pau|FRA|#f6c700|#0057b8|60|FRA2
+RST|Red Star|FRA|#00843d|#ffffff|61|FRA2
+REI|Reims|FRA|#d00000|#ffffff|67|FRA2
+ROD|Rodez|FRA|#d00000|#f6c700|61|FRA2
+SAE|Saint-Étienne|FRA|#00843d|#ffffff|67|FRA2
+SOC|Sochaux|FRA|#f6c700|#0a2a66|61|FRA2
+BAS|Bastia|FRA|#0057b8|#ffffff|60|R-FRA2
+AMI|Amiens|FRA|#ffffff|#151515|61|R-FRA2
+FCA|Caen|FRA|#0057b8|#d00000|60|R-FRA2
+VAE|Valenciennes|FRA|#d00000|#ffffff|59|R-FRA2
+ACV|Académico de Viseu|POR|#151515|#00843d|62|POR1
+ALR|Alverca|POR|#d00000|#ffffff|63|POR1
+ARO|Arouca|POR|#f6c700|#0057b8|65|POR1
+BEN|Benfica|POR|#e20e0e|#ffffff|80|POR1
+BRA|Braga|POR|#d00000|#ffffff|74|POR1
+CPI|Casa Pia|POR|#151515|#ffffff|64|POR1
+EPR|Estoril Praia|POR|#f6c700|#0057b8|65|POR1
+EAM|Estrela da Amadora|POR|#d00000|#00843d|63|POR1
+FAM|Famalicão|POR|#0057b8|#ffffff|67|POR1
+GIV|Gil Vicente|POR|#d00000|#0057b8|66|POR1
+MAI|Marítimo|POR|#00843d|#d00000|63|POR1
+MOR|Moreirense|POR|#00843d|#ffffff|64|POR1
+NAI|Nacional|POR|#151515|#ffffff|62|POR1
+PRT|Porto|POR|#0a3f86|#ffffff|80|POR1
+RIA|Rio Ave|POR|#00843d|#ffffff|64|POR1
+CLA|Santa Clara|POR|#d00000|#ffffff|65|POR1
+SPO|Sporting|POR|#00843d|#ffffff|80|POR1
+VIG|Vitória de Guimarães|POR|#ffffff|#151515|68|POR1
+AVS|AVS|POR|#d00000|#ffffff|61|R-POR1
+TON|Tondela|POR|#f6c700|#00843d|61|R-POR1
+FEI|Feirense|POR|#0057b8|#ffffff|59|R-POR1
+AZA|AZ Alkmaar|HOL|#d00000|#ffffff|74|HOL1
+FEY|Feyenoord|HOL|#d00000|#ffffff|76|HOL1
+PSV|PSV|HOL|#ed1c24|#ffffff|78|HOL1
+TWE|Twente|HOL|#d00000|#ffffff|71|HOL1
+AJA|Ajax|HOL|#ffffff|#d2122e|76|HOL1
+FOS|Fortuna Sittard|HOL|#f6c700|#00843d|65|HOL1
+EXC|Excelsior|HOL|#d00000|#151515|63|HOL1
+GRI|Groningen|HOL|#00843d|#ffffff|66|HOL1
+GAE|Go Ahead Eagles|HOL|#d00000|#f6c700|67|HOL1
+HEN|Heerenveen|HOL|#0057b8|#ffffff|67|HOL1
+NEN|NEC Nijmegen|HOL|#d00000|#00843d|68|HOL1
+SPR|Sparta Rotterdam|HOL|#d00000|#ffffff|65|HOL1
+TEL|Telstar|HOL|#ffffff|#d00000|62|HOL1
+CAB|Cambuur|HOL|#f6c700|#0057b8|62|HOL1
+UTR|Utrecht|HOL|#d00000|#ffffff|70|HOL1
+PZW|PEC Zwolle|HOL|#0057b8|#ffffff|64|HOL1
+ADH|ADO Den Haag|HOL|#f6c700|#00843d|63|HOL1
+WII|Willem II|HOL|#d00000|#0057b8|63|HOL1
+VOL|Volendam|HOL|#ff7a00|#151515|62|R-HOL1
+NAB|NAC Breda|HOL|#f6c700|#151515|63|R-HOL1
+HEA|Heracles Almelo|HOL|#151515|#ffffff|63|R-HOL1
+ANR|Anderlecht|BEL|#5b2d8e|#ffffff|73|BEL1
+ANT|Antwerp|BEL|#d00000|#ffffff|70|BEL1
+BEV|Beveren|BEL|#f6c700|#0057b8|63|BEL1
+CEB|Cercle Brugge|BEL|#00843d|#151515|66|BEL1
+CHL|Charleroi|BEL|#151515|#ffffff|67|BEL1
+CLB|Club Brugge|BEL|#0057b8|#151515|76|BEL1
+GEK|Genk|BEL|#0057b8|#ffffff|72|BEL1
+GNT|Gent|BEL|#0057b8|#ffffff|70|BEL1
+KOR|Kortrijk|BEL|#d00000|#ffffff|63|BEL1
+LOV|La Louvière|BEL|#00843d|#ffffff|62|BEL1
+LOM|Lommel|BEL|#00843d|#ffffff|62|BEL1
+MEC|Mechelen|BEL|#f6c700|#d00000|66|BEL1
+OHL|OH Leuven|BEL|#00843d|#ffffff|65|BEL1
+SIT|Sint-Truiden|BEL|#f6c700|#0057b8|65|BEL1
+STL|Standard Liège|BEL|#d00000|#ffffff|68|BEL1
+USG|Union Saint-Gilloise|BEL|#f6c700|#0057b8|74|BEL1
+WES|Westerlo|BEL|#f6c700|#0057b8|65|BEL1
+ZUW|Zulte Waregem|BEL|#d00000|#00843d|63|BEL1
+DED|Dender|BEL|#151515|#ffffff|61|R-BEL1
+RWD|RWDM|BEL|#d00000|#00843d|60|R-BEL1
+BER|Beerschot|BEL|#5b2d8e|#ffffff|61|R-BEL1
+ALY|Alanyaspor|TUR|#ff7a00|#00843d|67|TUR1
+AMD|Amedspor|TUR|#00843d|#d00000|63|TUR1
+BAA|Başakşehir|TUR|#ff7a00|#0a2a66|70|TUR1
+BES|Beşiktaş|TUR|#151515|#ffffff|75|TUR1
+COF|Çorum FK|TUR|#d00000|#151515|62|TUR1
+ERZ|Erzurumspor|TUR|#0057b8|#ffffff|63|TUR1
+EYU|Eyüpspor|TUR|#5b2d8e|#f6c700|65|TUR1
+FEE|Fenerbahçe|TUR|#0a2a66|#f6c700|78|TUR1
+GAA|Galatasaray|TUR|#a90432|#fdb912|79|TUR1
+GAZ|Gaziantep|TUR|#d00000|#151515|65|TUR1
+GEC|Gençlerbirliği|TUR|#d00000|#151515|63|TUR1
+GOZ|Göztepe|TUR|#f6c700|#d00000|67|TUR1
+KAS|Kasımpaşa|TUR|#0a2a66|#ffffff|65|TUR1
+KOC|Kocaelispor|TUR|#00843d|#151515|64|TUR1
+KON|Konyaspor|TUR|#00843d|#ffffff|65|TUR1
+RIZ|Rizespor|TUR|#00843d|#0057b8|65|TUR1
+SMS|Samsunspor|TUR|#d00000|#ffffff|68|TUR1
+TRA|Trabzonspor|TUR|#7a003c|#4aa3df|74|TUR1
+ANL|Antalyaspor|TUR|#d00000|#ffffff|64|R-TUR1
+KAY|Kayserispor|TUR|#f6c700|#d00000|63|R-TUR1
+FAK|Fatih Karagümrük|TUR|#d00000|#151515|63|R-TUR1
+ABE|Aberdeen|SCO|#d00000|#ffffff|66|SCO1
+CET|Celtic|SCO|#018749|#ffffff|76|SCO1
+DUD|Dundee|SCO|#0a2a66|#ffffff|62|SCO1
+DUU|Dundee United|SCO|#ff7a00|#151515|64|SCO1
+FAL|Falkirk|SCO|#0a2a66|#ffffff|62|SCO1
+HOM|Heart of Midlothian|SCO|#7a003c|#ffffff|67|SCO1
+HIB|Hibernian|SCO|#00843d|#ffffff|65|SCO1
+KIL|Kilmarnock|SCO|#0057b8|#ffffff|62|SCO1
+MOH|Motherwell|SCO|#f6c700|#7a003c|63|SCO1
+RAN|Rangers|SCO|#1b458f|#ffffff|74|SCO1
+STJ|St Johnstone|SCO|#0057b8|#ffffff|60|SCO1
+STM|St Mirren|SCO|#151515|#ffffff|62|SCO1
+LII|Livingston|SCO|#f6c700|#151515|60|R-SCO1
+ROC|Ross County|SCO|#0a2a66|#ffffff|59|R-SCO1
+PAT|Partick Thistle|SCO|#d00000|#f6c700|59|R-SCO1
+BAE|Basel|SUI|#d00000|#0057b8|71|SUI1
+GRS|Grasshopper|SUI|#0057b8|#ffffff|64|SUI1
+ZUR|Zürich|SUI|#ffffff|#0057b8|65|SUI1
+LAS|Lausanne-Sport|SUI|#0057b8|#ffffff|65|SUI1
+LUG|Lugano|SUI|#151515|#ffffff|69|SUI1
+LUZ|Luzern|SUI|#0057b8|#ffffff|66|SUI1
+SEE|Servette|SUI|#7a003c|#ffffff|67|SUI1
+SIO|Sion|SUI|#d00000|#ffffff|64|SUI1
+STG|St. Gallen|SUI|#00843d|#ffffff|66|SUI1
+THU|Thun|SUI|#d00000|#ffffff|65|SUI1
+VAD|Vaduz|SUI|#d00000|#0057b8|61|SUI1
+YOB|Young Boys|SUI|#f6c700|#151515|71|SUI1
+WIN|Winterthur|SUI|#d00000|#ffffff|60|R-SUI1
+YVE|Yverdon|SUI|#ffffff|#00843d|60|R-SUI1
+AAR|Aarau|SUI|#151515|#ffffff|60|R-SUI1
+AUL|Austria Lustenau|AUT|#00843d|#ffffff|61|AUT1
+AUW|Austria Wien|AUT|#5b2d8e|#ffffff|67|AUT1
+GAK|Grazer AK|AUT|#d00000|#ffffff|62|AUT1
+LAK|LASK|AUT|#151515|#ffffff|67|AUT1
+RVI|Rapid Viena|AUT|#00843d|#ffffff|68|AUT1
+RBS|Red Bull Salzburg|AUT|#ffffff|#d00000|73|AUT1
+ALC|Altach|AUT|#151515|#ffffff|62|AUT1
+RIE|Ried|AUT|#00843d|#151515|63|AUT1
+SGR|Sturm Graz|AUT|#151515|#ffffff|70|AUT1
+HAT|Hartberg|AUT|#0057b8|#ffffff|63|AUT1
+WOF|Wolfsberger AC|AUT|#151515|#ff7a00|64|AUT1
+WST|WSG Tirol|AUT|#00843d|#ffffff|62|AUT1
+BWL|Blau-Weiß Linz|AUT|#0057b8|#ffffff|61|R-AUT1
+ADW|Admira Wacker|AUT|#151515|#d00000|59|R-AUT1
+SSP|SKN St. Pölten|AUT|#0057b8|#ffffff|59|R-AUT1
+OLY|Olympiacos|GRE|#d00000|#ffffff|73|P
+PAO|PAOK|GRE|#151515|#ffffff|70|P
+PAN|Panathinaikos|GRE|#00843d|#ffffff|69|P
+AEA|AEK Atenas|GRE|#f6c700|#151515|70|P
+SHD|Shakhtar Donetsk|UKR|#ff7a00|#151515|71|P
+DYK|Dynamo Kyiv|UKR|#ffffff|#0057b8|69|P
+DIZ|Dinamo Zagreb|CRO|#0057b8|#ffffff|70|P
+HAS|Hajduk Split|CRO|#ffffff|#0057b8|66|P
+RIJ|Rijeka|CRO|#ffffff|#0057b8|64|P
+CRZ|Crvena Zvezda|SRB|#d00000|#ffffff|71|P
+PAZ|Partizan|SRB|#151515|#ffffff|66|P
+SLP|Slavia Praga|CZE|#d00000|#ffffff|71|P
+SPP|Sparta Praga|CZE|#7a003c|#ffffff|70|P
+VIP|Viktoria Plzeň|CZE|#d00000|#0057b8|68|P
+COP|Copenhague|DIN|#ffffff|#0057b8|70|P
+MIJ|Midtjylland|DIN|#151515|#d00000|69|P
+BRN|Brøndby|DIN|#f6c700|#0057b8|66|P
+BGL|Bodø/Glimt|NOR|#f6c700|#151515|71|P
+MOL|Molde|NOR|#0057b8|#ffffff|66|P
+ROE|Rosenborg|NOR|#151515|#ffffff|64|P
+BNN|Brann|NOR|#d00000|#ffffff|65|P
+MAM|Malmö|SWE|#4aa3df|#ffffff|68|P
+DJU|Djurgården|SWE|#0057b8|#d00000|65|P
+HAA|Hammarby|SWE|#00843d|#ffffff|65|P
+AIK|AIK|SWE|#151515|#f6c700|64|P
+LEP|Lech Poznań|POL|#0057b8|#ffffff|67|P
+LVA|Legia Varsóvia|POL|#ffffff|#00843d|67|P
+RCZ|Raków Częstochowa|POL|#d00000|#0057b8|66|P
+JAG|Jagiellonia|POL|#f6c700|#d00000|65|P
+MTA|Maccabi Tel Aviv|ISR|#f6c700|#0057b8|66|P
+MAH|Maccabi Haifa|ISR|#00843d|#ffffff|64|P
+HBE|Hapoel Be'er Sheva|ISR|#d00000|#ffffff|64|P
+APO|APOEL|CYP|#f6c700|#0057b8|63|P
+PAF|Pafos|CYP|#0057b8|#ffffff|65|P
+OMO|Omonia|CYP|#00843d|#ffffff|63|P
+FEC|Ferencváros|HUN|#00843d|#ffffff|68|P
+FCS|FCSB|ROU|#d00000|#0057b8|65|P
+CCL|CFR Cluj|ROU|#7a003c|#ffffff|63|P
+LUD|Ludogorets|BUL|#00843d|#ffffff|66|P
+SLB|Slovan Bratislava|SVK|#4aa3df|#ffffff|64|P
+QAR|Qarabağ|AZE|#151515|#ffffff|67|P
+AST|Astana|KAZ|#f6c700|#4aa3df|62|P
+CEJ|Celje|SVN|#f6c700|#0057b8|63|P
+OLL|Olimpija Ljubljana|SVN|#00843d|#ffffff|62|P
+ZRM|Zrinjski Mostar|BIH|#d00000|#ffffff|62|P
+SHR|Shamrock Rovers|IRL|#00843d|#ffffff|63|P
+SHL|Shelbourne|IRL|#d00000|#ffffff|60|P
+LAR|Larne|NIR|#d00000|#ffffff|58|P
+NES|The New Saints|WAL|#00843d|#ffffff|58|P
+VIK|Víkingur|ISL|#d00000|#151515|59|P
+HJH|HJK Helsinki|FIN|#0057b8|#ffffff|61|P
+SHT|Sheriff Tiraspol|MDA|#f6c700|#151515|61|P
+DIT|Dinamo Tbilisi|GEO|#0057b8|#ffffff|60|P
+NOA|Noah|ARM|#f6c700|#151515|60|P
+LRI|Lincoln Red Imps|GIB|#d00000|#ffffff|55|P
+FLT|Flora Tallinn|EST|#00843d|#ffffff|58|P
+RFS|RFS|LVA|#0057b8|#ffffff|59|P
+ZAL|Žalgiris|LTU|#00843d|#ffffff|59|P
+PRZ|Partizani|ALB|#d00000|#ffffff|58|P
+BUD|Budućnost|MNE|#0057b8|#ffffff|57|P
+SHK|Shkëndija|MKD|#d00000|#151515|58|P
+BAK|Ballkani|KOS|#ff7a00|#151515|59|P
+DIF|Differdange|LUX|#d00000|#ffffff|56|P
+HSP|Hamrun Spartans|MLT|#d00000|#151515|56|P

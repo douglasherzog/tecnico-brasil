@@ -1,0 +1,18 @@
+const {chromium,devices}=require('playwright');
+(async()=>{const b=await chromium.launch();const mob=process.argv[2]==='m',sx=mob?'-m':'';
+const ctx=await b.newContext(mob?{...devices['iPhone 13']}:{viewport:{width:1280,height:900}});
+await ctx.addInitScript(()=>{setInterval(()=>{const m=document.querySelector('#modal:not(.hide)');if(!m)return;const q=m.querySelector('[data-pq="-1"]');if(q){q.click();return}if(/Guia rápido/.test(m.innerText)){const c=m.querySelector('[data-a="close"]');c&&c.click()}},200)});
+const pg=await ctx.newPage();const errs=[];pg.on('pageerror',e=>errs.push(e.message+' '+(e.stack||'').slice(0,400)));pg.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
+await pg.goto('file:///home/user/tb/index.html');await pg.click('#sGo');await pg.waitForTimeout(900);
+await pg.evaluate(()=>{const T=__T;let k=0;while(k<8){k++;if(T.curUF())T.quickPlay();else T.advance();T.G.press=null;T.G.press2=null}T.G.mgr.w=900000;if(!T.G.mgr.dm)T.dmNew();T.G.tab='inicio';T.render()});
+await pg.waitForTimeout(400);await pg.screenshot({path:'c-inicio'+sx+'.png'});
+await pg.click('[data-tab="clube"]');await pg.waitForTimeout(300);await pg.screenshot({path:'c-clube'+sx+'.png'});
+await pg.click('[data-a="aux"]');await pg.waitForTimeout(300);await pg.screenshot({path:'c-aux'+sx+'.png'});await pg.click('[data-ax="0"]');await pg.waitForTimeout(300);
+await pg.click('[data-a="lic"]');await pg.waitForTimeout(300);
+await pg.evaluate(()=>{__T.G.conf=80});await pg.click('[data-a="pres"]');await pg.waitForTimeout(300);await pg.screenshot({path:'c-pres'+sx+'.png'});await pg.click('[data-pm="0"]');await pg.waitForTimeout(300);
+console.log(await pg.evaluate(()=>{const m=__T.G.mgr;return JSON.stringify({aux:m.aux,lic:m.lic,w:m.w,rep:__T.G.rep,last:__T.G.inbox[0].title+': '+__T.G.inbox[0].body})}));
+await pg.screenshot({path:'c-clube2'+sx+'.png'});
+await pg.click('[data-a="resign"]');await pg.waitForTimeout(300);console.log(await pg.evaluate(()=>document.querySelector('#mdl').innerText));
+await pg.click('[data-a="resign2"]');await pg.waitForTimeout(400);
+console.log(await pg.evaluate(()=>{const G=__T.G;return JSON.stringify({jl:G.jobless,w:G.mgr.w,ct:G.mgr.ct,mails:G.inbox.slice(0,3).map(m=>m.title)})}));
+console.log('ERRORS',errs);await b.close()})();

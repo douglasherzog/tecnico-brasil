@@ -1,0 +1,16 @@
+const {chromium,devices}=require('playwright');
+(async()=>{const b=await chromium.launch();const mob=process.argv[2]==='m',sx=mob?'-m':'';
+const ctx=await b.newContext(mob?{...devices['iPhone 13']}:{viewport:{width:1280,height:900}});
+await ctx.addInitScript(()=>{setInterval(()=>{const m=document.querySelector('#modal:not(.hide)');if(!m)return;const q=m.querySelector('[data-pq="-1"]');if(q){q.click();return}if(/Guia rápido/.test(m.innerText)){const c=m.querySelector('[data-a="close"]');c&&c.click()}},200)});
+const pg=await ctx.newPage();const errs=[];pg.on('pageerror',e=>errs.push(e.message+' '+(e.stack||'').slice(0,400)));pg.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
+await pg.goto('file:///home/user/tb/index.html');await pg.click('#sGo');await pg.waitForTimeout(900);
+await pg.click('#hGo');await pg.waitForTimeout(600);
+await pg.click('[data-a="play"]');await pg.waitForTimeout(2500);await pg.screenshot({path:'v-tv'+sx+'.png'});
+await pg.evaluate(()=>{const M=__T.lvM();M.paused=true;const p=M.xi.map(id=>__T.G.pl.find(q=>q.id===id))[9];goalFx('u',p.n)});await pg.waitForTimeout(600);await pg.screenshot({path:'v-goal'+sx+'.png'});
+console.log('log',await pg.evaluate(()=>document.querySelector('#mLog p')?.textContent));
+await pg.waitForTimeout(1800);
+await pg.click('#mCam');await pg.waitForTimeout(500);await pg.evaluate(()=>{const M=__T.lvM();M.clT='Clássico';M.crowd=null;M.hype=1});await pg.waitForTimeout(400);await pg.screenshot({path:'v-tat'+sx+'.png'});
+console.log('cam',await pg.evaluate(()=>document.querySelector('#mCam').textContent+' '+__T.G.cam));
+await pg.evaluate(()=>{const M=__T.lvM();M.paused=false;const b=[...document.querySelectorAll('button')].find(x=>x.dataset.a==='skip');b.click()});await pg.waitForTimeout(800);
+await pg.evaluate(()=>{const x=document.querySelector('[data-a="mdone"]');x&&x.click()});await pg.waitForTimeout(500);
+console.log('ERRORS',errs);await b.close()})();

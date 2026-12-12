@@ -1,0 +1,12 @@
+const {chromium,devices}=require('playwright');
+(async()=>{const b=await chromium.launch();const mob=process.argv[2]==='m',sx=mob?'-m':'';
+const ctx=await b.newContext(mob?{...devices['iPhone 13']}:{viewport:{width:1280,height:900}});
+await ctx.addInitScript(()=>setInterval(()=>{const x=document.querySelector("#modal:not(.hide) [data-pq=\"-1\"]");if(x)x.click()},100));
+const pg=await ctx.newPage();const errs=[];pg.on('pageerror',e=>errs.push(e.message+' '+(e.stack||'').slice(0,400)));
+await pg.goto('file:///home/user/tb/index.html');await pg.click('#sGo');await pg.waitForTimeout(500);
+await pg.evaluate(()=>{const T=__T;let n=0;while(n++<12){if(T.curUF())T.quickPlay();else T.advance()}const sq=T.G.pl.filter(p=>p.club==='USR');sq[3].inj=12;T.G.injT={[sq[3].id]:'entorse no tornozelo'};T.G.tac.xi.slice(1,4).forEach(id=>{T.G.pl.find(p=>p.id===id).fit=68});T.G.tab='treino';T.render()});
+await pg.waitForTimeout(400);await pg.evaluate(()=>document.querySelector('[data-a="rot"]').scrollIntoView({block:'center'}));await pg.screenshot({path:'med'+sx+'.png'});
+await pg.click('[data-mtx]');await pg.waitForTimeout(200);await pg.click('[data-a="rot"]');await pg.waitForTimeout(200);
+await pg.evaluate(()=>{__T.G.tab='inicio';__T.render();scrollTo(0,0)});await pg.waitForTimeout(300);await pg.screenshot({path:'medwarn'+sx+'.png'});
+console.log(await pg.evaluate(()=>JSON.stringify({rot:__T.G.rot,medTx:__T.G.medTx})));
+console.log('ERRORS',errs);await b.close()})();

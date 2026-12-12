@@ -1,0 +1,222 @@
+AVF|Avispa Fukuoka|JPN|#0057b8|#ffffff|64|JPN1
+CEO|Cerezo Osaka|JPN|#ec008c|#0a2a66|66|JPN1
+FAO|Fagiano Okayama|JPN|#a50044|#ffffff|62|JPN1
+TOK|FC Tokyo|JPN|#0057b8|#d00000|66|JPN1
+GAO|Gamba Osaka|JPN|#0057b8|#151515|68|JPN1
+JCH|JEF United Chiba|JPN|#f6c700|#00843d|62|JPN1
+KAA|Kashima Antlers|JPN|#a50044|#151515|70|JPN1
+KRE|Kashiwa Reysol|JPN|#f6c700|#151515|68|JPN1
+KAF|Kawasaki Frontale|JPN|#4aa3df|#151515|68|JPN1
+KYS|Kyoto Sanga|JPN|#5b2d8e|#ffffff|67|JPN1
+MZE|Machida Zelvia|JPN|#0a2a66|#ffffff|67|JPN1
+MIH|Mito HollyHock|JPN|#0057b8|#ffffff|61|JPN1
+NAG|Nagoya Grampus|JPN|#d00000|#f6c700|65|JPN1
+SAH|Sanfrecce Hiroshima|JPN|#5b2d8e|#ffffff|69|JPN1
+SHS|Shimizu S-Pulse|JPN|#ff7a00|#ffffff|63|JPN1
+TOV|Tokyo Verdy|JPN|#00843d|#ffffff|63|JPN1
+URA|Urawa Red Diamonds|JPN|#d00000|#151515|68|JPN1
+VVN|V-Varen Nagasaki|JPN|#0057b8|#ff7a00|62|JPN1
+VKO|Vissel Kobe|JPN|#a50044|#151515|70|JPN1
+YFM|Yokohama F. Marinos|JPN|#0057b8|#ffffff|67|JPN1
+YOK|Yokohama FC|JPN|#4aa3df|#ffffff|61|R-JPN1
+SHB|Shonan Bellmare|JPN|#00843d|#4aa3df|61|R-JPN1
+ANI|Albirex Niigata|JPN|#ff7a00|#0057b8|60|R-JPN1
+ABH|Abha|SAU|#00843d|#ffffff|61|SAU1
+AAH|Al-Ahli|SAU|#00843d|#ffffff|76|SAU1
+DIR|Al-Diriyah|SAU|#151515|#f6c700|60|SAU1
+ETT|Al-Ettifaq|SAU|#00843d|#d00000|68|SAU1
+FAI|Al-Faisaly|SAU|#d00000|#f6c700|61|SAU1
+FAT|Al-Fateh|SAU|#0057b8|#ffffff|64|SAU1
+FAY|Al-Fayha|SAU|#ff7a00|#0057b8|64|SAU1
+HAZ|Al-Hazem|SAU|#d00000|#ffffff|62|SAU1
+HIL|Al-Hilal|SAU|#0057b8|#ffffff|78|SAU1
+ITT|Al-Ittihad|SAU|#f6c700|#151515|76|SAU1
+KHA|Al-Khaleej|SAU|#00843d|#f6c700|64|SAU1
+KHO|Al-Kholood|SAU|#d00000|#151515|62|SAU1
+NAR|Al-Nassr|SAU|#f6c700|#0057b8|77|SAU1
+QAD|Al-Qadsiah|SAU|#d00000|#f6c700|73|SAU1
+RIY|Al-Riyadh|SAU|#d00000|#151515|61|SAU1
+SHA|Al-Shabab|SAU|#ffffff|#151515|68|SAU1
+TAA|Al-Taawoun|SAU|#f6c700|#151515|67|SAU1
+NEO|Neom|SAU|#151515|#4aa3df|66|SAU1
+WEH|Al-Wehda|SAU|#d00000|#ffffff|61|R-SAU1
+RAE|Al-Raed|SAU|#d00000|#151515|60|R-SAU1
+OKH|Al-Okhdood|SAU|#5b2d8e|#ffffff|60|R-SAU1
+ADE|Adelaide United|AUS|#d00000|#f6c700|63|AUS1
+AUK|Auckland FC|AUS|#151515|#4aa3df|64|AUS1
+BRR|Brisbane Roar|AUS|#ff7a00|#151515|61|AUS1
+CCM|Central Coast Mariners|AUS|#f6c700|#0a2a66|62|AUS1
+MCA|Macarthur FC|AUS|#151515|#c9a227|62|AUS1
+MEB|Melbourne City|AUS|#6cabdd|#ffffff|65|AUS1
+MEV|Melbourne Victory|AUS|#0a2a66|#ffffff|64|AUS1
+NEJ|Newcastle Jets|AUS|#0057b8|#d00000|62|AUS1
+PEG|Perth Glory|AUS|#5b2d8e|#ff7a00|60|AUS1
+SYD|Sydney FC|AUS|#4aa3df|#0a2a66|64|AUS1
+WEP|Wellington Phoenix|AUS|#f6c700|#151515|61|AUS1
+WSW|Western Sydney Wanderers|AUS|#d00000|#151515|63|AUS1
+ANY|FC Anyang|KOR|#5b2d8e|#ffffff|62|KOR1
+BU1|Bucheon FC 1995|KOR|#d00000|#151515|61|KOR1
+DHC|Daejeon Hana Citizen|KOR|#5b2d8e|#00843d|66|KOR1
+GAN|Gangwon FC|KOR|#ff7a00|#00843d|64|KOR1
+GIS|Gimcheon Sangmu|KOR|#d00000|#0a2a66|64|KOR1
+GWA|Gwangju FC|KOR|#f6c700|#d00000|63|KOR1
+INC|Incheon United|KOR|#0057b8|#151515|62|KOR1
+JES|Jeju SK|KOR|#ff7a00|#151515|62|KOR1
+JHM|Jeonbuk Hyundai Motors|KOR|#00843d|#ffffff|70|KOR1
+PST|Pohang Steelers|KOR|#d00000|#151515|66|KOR1
+SEO|FC Seoul|KOR|#d00000|#151515|67|KOR1
+ULS|Ulsan HD|KOR|#0057b8|#f6c700|68|KOR1
+SSB|Suwon Samsung Bluewings|KOR|#0057b8|#ffffff|62|R-KOR1
+SEL|Seoul E-Land|KOR|#0a2a66|#ffffff|60|R-KOR1
+BUI|Busan IPark|KOR|#d00000|#ffffff|60|R-KOR1
+BEG|Beijing Guoan|CHN|#00843d|#ffffff|66|CHN1
+RON|Chengdu Rongcheng|CHN|#d00000|#ffffff|67|CHN1
+CHT|Chongqing Tonglianglong|CHN|#0057b8|#ffffff|60|CHN1
+DAY|Dalian Yingbo|CHN|#0057b8|#ffffff|61|CHN1
+HNA|Henan|CHN|#d00000|#ffffff|62|CHN1
+LIT|Liaoning Tieren|CHN|#0057b8|#d00000|60|CHN1
+QIH|Qingdao Hainiu|CHN|#d00000|#0057b8|60|CHN1
+QWC|Qingdao West Coast|CHN|#0057b8|#ffffff|61|CHN1
+TAI|Shandong Taishan|CHN|#ff7a00|#ffffff|65|CHN1
+SHP|Shanghai Port|CHN|#d00000|#ffffff|68|CHN1
+SSH|Shanghai Shenhua|CHN|#0057b8|#ffffff|68|CHN1
+SHN|Shenzhen Peng City|CHN|#d00000|#151515|61|CHN1
+TJT|Tianjin Jinmen Tiger|CHN|#0057b8|#ffffff|63|CHN1
+WTT|Wuhan Three Towns|CHN|#4aa3df|#ffffff|61|CHN1
+YUY|Yunnan Yukun|CHN|#00843d|#ffffff|61|CHN1
+ZHE|Zhejiang|CHN|#00843d|#ffffff|63|CHN1
+CHY|Changchun Yatai|CHN|#ff7a00|#ffffff|59|R-CHN1
+MEH|Meizhou Hakka|CHN|#d00000|#ffffff|58|R-CHN1
+CML|Cangzhou Mighty Lions|CHN|#0057b8|#ffffff|58|R-CHN1
+AQF|Abou Qir Fertilizers|EGI|#0057b8|#ffffff|58|EGI1
+AHL|Al Ahly|EGI|#d00000|#ffffff|72|EGI1
+MOK|Al Mokawloon Al Arab|EGI|#f6c700|#151515|60|EGI1
+ASP|Asyut Petroleum|EGI|#00843d|#ffffff|57|EGI1
+CEM|Ceramica Cleopatra|EGI|#ff7a00|#151515|63|EGI1
+ENP|ENPPI|EGI|#d00000|#0057b8|61|EGI1
+QAN|El Qanah|EGI|#f6c700|#0057b8|57|EGI1
+GHM|Ghazl El Mahalla|EGI|#ffffff|#0057b8|58|EGI1
+GOU|El Gouna|EGI|#0057b8|#ffffff|59|EGI1
+IAL|Al Ittihad Alexandria|EGI|#00843d|#ffffff|60|EGI1
+MAY|Al Masry|EGI|#00843d|#ffffff|64|EGI1
+MOS|Modern Sport|EGI|#151515|#ffffff|61|EGI1
+NBO|National Bank of Egypt|EGI|#00843d|#c9a227|61|EGI1
+PET|Petrojet|EGI|#f6c700|#0057b8|59|EGI1
+PYR|Pyramids|EGI|#0a2a66|#4aa3df|71|EGI1
+SMO|Smouha|EGI|#0057b8|#ffffff|60|EGI1
+TEG|Tala'ea El Gaish|EGI|#d00000|#151515|59|EGI1
+WAD|Wadi Degla|EGI|#d00000|#ffffff|58|EGI1
+ZAE|Zamalek|EGI|#ffffff|#d00000|68|EGI1
+ZED|ZED|EGI|#151515|#00843d|61|EGI1
+ISA|Ismaily|EGI|#f6c700|#0057b8|60|R-EGI1
+PHA|Pharco|EGI|#d00000|#ffffff|58|R-EGI1
+HAH|Haras El Hodoud|EGI|#0057b8|#ffffff|57|R-EGI1
+NSR|Al Nasr|EGI|#00843d|#ffffff|56|R-EGI1
+ASF|AS FAR|MAR|#d00000|#00843d|67|MAR1
+CME|COD Meknès|MAR|#d00000|#00843d|60|MAR1
+DHJ|DH El Jadida|MAR|#d00000|#00843d|60|MAR1
+FUR|FUS Rabat|MAR|#d00000|#ffffff|64|MAR1
+HAG|Hassania Agadir|MAR|#d00000|#f6c700|60|MAR1
+IRT|IR Tanger|MAR|#0057b8|#ffffff|62|MAR1
+KAM|KAC Marrakech|MAR|#d00000|#f6c700|59|MAR1
+MAF|MAS Fès|MAR|#f6c700|#151515|61|MAR1
+MTE|MA Tétouan|MAR|#d00000|#ffffff|59|MAR1
+RAA|Raja Casablanca|MAR|#00843d|#ffffff|67|MAR1
+RZE|RCA Zemamra|MAR|#ff7a00|#151515|58|MAR1
+RBE|RS Berkane|MAR|#ff7a00|#151515|68|MAR1
+UAT|US Amal Tiznit|MAR|#0057b8|#ffffff|57|MAR1
+UNT|Union Touarga|MAR|#0057b8|#ffffff|60|MAR1
+WAC|Wydad Casablanca|MAR|#d00000|#ffffff|67|MAR1
+WYT|Wydad Témara|MAR|#d00000|#ffffff|57|MAR1
+OLK|Olympique Khouribga|MAR|#00843d|#ffffff|58|R-MAR1
+CHM|Chabab Mohammédia|MAR|#d00000|#151515|57|R-MAR1
+YBE|Youssoufia Berrechid|MAR|#ff7a00|#151515|57|R-MAR1
+AMZ|AmaZulu|RSA|#00843d|#ffffff|62|RSA1
+CHP|Chippa United|RSA|#0057b8|#ffffff|59|RSA1
+DUR|Durban City|RSA|#0a2a66|#ffffff|60|RSA1
+GOA|Golden Arrows|RSA|#00843d|#f6c700|59|RSA1
+KAC|Kaizer Chiefs|RSA|#f6c700|#151515|65|RSA1
+KRU|Kruger United|RSA|#00843d|#c9a227|57|RSA1
+MSU|Mamelodi Sundowns|RSA|#f6c700|#0057b8|71|RSA1
+MRU|Marumo Gallants|RSA|#d00000|#f6c700|59|RSA1
+MIF|Milford|RSA|#0057b8|#ffffff|57|RSA1
+OPI|Orlando Pirates|RSA|#151515|#ffffff|68|RSA1
+POK|Polokwane City|RSA|#f6c700|#0057b8|59|RSA1
+RIC|Richards Bay|RSA|#0057b8|#ffffff|58|RSA1
+SEK|Sekhukhune United|RSA|#00843d|#f6c700|62|RSA1
+SIW|Siwelele|RSA|#0057b8|#ffffff|58|RSA1
+STE|Stellenbosch|RSA|#7a003c|#ffffff|63|RSA1
+TSG|TS Galaxy|RSA|#d00000|#ffffff|61|RSA1
+CTO|Cape Town City|RSA|#0057b8|#f6c700|58|R-RSA1
+ROA|Royal AM|RSA|#0a2a66|#c9a227|57|R-RSA1
+BAO|Baroka|RSA|#00843d|#f6c700|56|R-RSA1
+AUA|Auckland FC Reservas|NZL|#151515|#4aa3df|55|OFC1
+PNH|PNG Hekari|PNG|#d00000|#f6c700|49|OFC1
+TAT|Tahiti United|TAH|#d00000|#ffffff|50|OFC1
+SOI|South Island United|NZL|#0057b8|#ffffff|52|OFC1
+BUA|Bula FC|FIJ|#4aa3df|#ffffff|51|OFC1
+SOK|Solomon Kings|SOL|#00843d|#f6c700|50|OFC1
+VAU|Vanuatu United|VAN|#d00000|#00843d|49|OFC1
+SME|South Melbourne|AUS|#0057b8|#ffffff|54|OFC1
+AIN|Al Ain|UAE|#5b2d8e|#ffffff|67|PA:W
+SBA|Shabab Al Ahli|UAE|#d00000|#151515|68|PA:W
+WAS|Al Wasl|UAE|#f6c700|#151515|65|PA:W
+WAH|Al Wahda|UAE|#d00000|#ffffff|64|PA:W
+SDD|Al Sadd|QAT|#ffffff|#0057b8|68|PA:W
+GHR|Al-Gharafa|QAT|#0057b8|#f6c700|65|PA:W
+SHM|Al-Shamal|QAT|#0057b8|#ffffff|62|PA:W
+DUH|Al-Duhail|QAT|#d00000|#ffffff|66|PA:W
+RAY|Al-Rayyan|QAT|#d00000|#ffffff|64|PA:W
+ESE|Esteghlal|IRN|#0057b8|#ffffff|65|PA:W
+TRC|Tractor|IRN|#d00000|#ffffff|65|PA:W
+PEE|Persepolis|IRN|#d00000|#ffffff|66|PA:W
+SEP|Sepahan|IRN|#f6c700|#0057b8|64|PA:W
+NEF|Neftchi Fergana|UZB|#ffffff|#0057b8|60|PA:W
+PAK|Pakhtakor|UZB|#00843d|#ffffff|63|PA:W
+NAA|Nasaf|UZB|#0057b8|#ffffff|61|PA:W
+QUJ|Al-Quwa Al-Jawiya|IRQ|#4aa3df|#ffffff|61|PA:W
+SHO|Al-Shorta|IRQ|#00843d|#ffffff|62|PA:W
+ZAW|Al-Zawraa|IRQ|#ffffff|#0057b8|60|PA:W
+BUM|Buriram United|THA|#0057b8|#ffffff|64|PA:E
+TPO|Port FC|THA|#0057b8|#ff7a00|61|PA:E
+RAT|Ratchaburi|THA|#d00000|#0057b8|60|PA:E
+BAG|Bangkok United|THA|#ff7a00|#ffffff|61|PA:E
+JDT|Johor Darul Ta'zim|MAS|#d00000|#0057b8|64|PA:E
+SEG|Selangor|MAS|#d00000|#f6c700|58|PA:E
+CAH|Công An Hà Nội|VIE|#d00000|#f6c700|60|PA:E
+HAN|Hà Nội FC|VIE|#5b2d8e|#ffffff|58|PA:E
+MOB|Mohun Bagan|IND|#00843d|#7a003c|58|PA:E
+ETU|Espérance de Tunis|TNS|#d00000|#f6c700|68|PF
+EDS|Étoile du Sahel|TNS|#d00000|#ffffff|64|PF
+CAF|Club Africain|TNS|#d00000|#ffffff|63|PF
+CSS|CS Sfaxien|TNS|#151515|#ffffff|62|PF
+USM|US Monastir|TNS|#0057b8|#ffffff|61|PF
+AGE|MC Alger|ALG|#d00000|#00843d|65|PF
+CBE|CR Belouizdad|ALG|#d00000|#ffffff|65|PF
+JSK|JS Kabylie|ALG|#f6c700|#00843d|63|PF
+UAL|USM Alger|ALG|#d00000|#151515|64|PF
+RMO|Remo Stars|NGA|#0057b8|#ffffff|58|PF
+ENY|Enyimba|NGA|#0057b8|#ffffff|59|PF
+RIR|Rivers United|NGA|#0057b8|#ffffff|58|PF
+TPM|TP Mazembe|COD|#151515|#ffffff|65|PF
+AVC|AS Vita Club|COD|#00843d|#d00000|61|PF
+MNI|Maniema Union|COD|#d00000|#00843d|60|PF
+HIO|Al-Hilal Omdurman|SUD|#0057b8|#ffffff|64|PF
+MER|Al-Merrikh|SUD|#d00000|#f6c700|61|PF
+SIM|Simba SC|TAN|#d00000|#ffffff|63|PF
+YOA|Young Africans|TAN|#00843d|#f6c700|64|PF
+AZM|Azam FC|TAN|#0057b8|#ffffff|60|PF
+PLU|Petro de Luanda|ANG|#0057b8|#f6c700|63|PF
+SES|Sagrada Esperança|ANG|#00843d|#ffffff|58|PF
+HOO|Hearts of Oak|GHA|#d00000|#f6c700|58|PF
+ASK|Asante Kotoko|GHA|#d00000|#ffffff|59|PF
+ASM|ASEC Mimosas|CIV|#f6c700|#151515|61|PF
+SMA|Stade Malien|MLI|#00843d|#ffffff|59|PF
+AHT|Al Ahli Tripoli|LBY|#00843d|#ffffff|61|PF
+ITR|Al Ittihad Tripoli|LBY|#d00000|#ffffff|60|PF
+COS|Coton Sport|CMR|#00843d|#f6c700|58|PF
+POD|Power Dynamos|ZAM|#ff7a00|#151515|59|PF
+GOM|Gor Mahia|KEN|#00843d|#ffffff|57|PF
+VIR|Vipers SC|UGA|#5b2d8e|#ffffff|57|PF
+JWG|Jwaneng Galaxy|BOT|#0057b8|#ffffff|56|PF
+TEE|Teungueth|SEN|#d00000|#ffffff|56|PF

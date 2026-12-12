@@ -1,0 +1,203 @@
+BEL|Belgrano|ARG|#4aa3df|#ffffff|69
+UNO|Unión|ARG|#d00000|#ffffff|67
+TIG|Tigre|ARG|#0a2a66|#d00000|67
+PLA|Platense|ARG|#7a4a1e|#ffffff|66
+BAN|Banfield|ARG|#00843d|#ffffff|66
+GLP|Gimnasia La Plata|ARG|#ffffff|#0a2a66|66
+INS|Instituto|ARG|#d00000|#ffffff|65
+GOC|Godoy Cruz|ARG|#0057b8|#ffffff|66
+BAC|Barracas Central|ARG|#d00000|#ffffff|64
+CEC|Central Córdoba|ARG|#151515|#ffffff|64
+ATT|Atlético Tucumán|ARG|#4aa3df|#ffffff|65
+INR|Independiente Rivadavia|ARG|#0057b8|#ffffff|64
+SAR|Sarmiento|ARG|#00843d|#ffffff|63
+ALD|Aldosivi|ARG|#00843d|#f6c700|62
+SMD|San Martín de San Juan|ARG|#00843d|#151515|62
+GDM|Gimnasia de Mendoza|ARG|#151515|#ffffff|62
+EDR|Estudiantes de Río Cuarto|ARG|#0057b8|#ffffff|61
+COL|Colón|ARG|#d00000|#151515|63
+QUI|Quilmes|ARG|#ffffff|#0a2a66|60
+CHC|Chacarita|ARG|#d00000|#151515|59
+PRO|Progreso|URU|#f6c700|#d00000|60
+PLC|Plaza Colonia|URU|#00843d|#ffffff|60
+CEL|Cerro Largo|URU|#0057b8|#ffffff|61
+RIP|River Plate-URU|URU|#d00000|#ffffff|60
+JUT|Juventud|URU|#00843d|#ffffff|60
+MCT|Montevideo City Torque|URU|#4aa3df|#ffffff|61
+MIM|Miramar Misiones|URU|#151515|#4aa3df|58
+REN|Rentistas|URU|#d00000|#ffffff|57
+FEN|Fénix|URU|#5b2d8e|#ffffff|57
+RAJ|Rampla Juniors|URU|#00843d|#d00000|56
+SSL|Sportivo San Lorenzo|PAR|#d00000|#ffffff|59
+REC|Recoleta|PAR|#ffffff|#d00000|60
+TAC|Tacuary|PAR|#151515|#ffffff|58
+GCJ|General Caballero JLM|PAR|#d00000|#00843d|59
+RUN|Rubio Ñu|PAR|#00843d|#ffffff|57
+ULC|Unión La Calera|CHI|#d00000|#ffffff|61
+OHI|O'Higgins|CHI|#4aa3df|#ffffff|62
+NUB|Ñublense|CHI|#d00000|#ffffff|61
+DEI|Deportes Iquique|CHI|#4aa3df|#ffffff|60
+DLS|Deportes La Serena|CHI|#d00000|#ffffff|59
+UNE|Unión Española|CHI|#d00000|#f6c700|61
+DEL|Deportes Limache|CHI|#d00000|#ffffff|58
+UDC|Universidad de Concepción|CHI|#f6c700|#0057b8|59
+COB|Cobreloa|CHI|#ff7a00|#ffffff|59
+SAW|Santiago Wanderers|CHI|#00843d|#ffffff|59
+DET|Deportes Temuco|CHI|#00843d|#ffffff|57
+ABU|Atlético Bucaramanga|COL|#f6c700|#00843d|66
+DEP|Deportivo Pereira|COL|#d00000|#f6c700|63
+ENV|Envigado|COL|#ff7a00|#00843d|60
+AGD|Águilas Doradas|COL|#f6c700|#d00000|61
+ALV|Alianza Valledupar|COL|#f6c700|#0057b8|59
+FOC|Fortaleza CEIF|COL|#d00000|#ffffff|60
+IDB|Internacional de Bogotá|COL|#7a1e3a|#ffffff|61
+LLA|Llaneros|COL|#d00000|#ffffff|59
+DPA|Deportivo Pasto|COL|#d00000|#f6c700|61
+BCH|Boyacá Chicó|COL|#4aa3df|#ffffff|58
+CUD|Cúcuta Deportivo|COL|#d00000|#151515|59
+JDC|Jaguares de Córdoba|COL|#0057b8|#ffffff|57
+AHU|Atlético Huila|COL|#f6c700|#d00000|58
+RCA|Real Cartagena|COL|#f6c700|#00843d|57
+UNM|Unión Magdalena|COL|#d00000|#0057b8|58
+DEN|Delfín|EQU|#f6c700|#0057b8|61
+MUR|Mushuc Runa|EQU|#d00000|#ffffff|61
+MAC|Macará|EQU|#4aa3df|#ffffff|61
+TEU|Técnico Universitario|EQU|#d00000|#ffffff|59
+LIB|Libertad-EQU|EQU|#f6c700|#151515|60
+VIN|Vinotinto|EQU|#7a1e3a|#ffffff|58
+MAT|Manta|EQU|#0057b8|#ffffff|58
+GUC|Guayaquil City|EQU|#4aa3df|#ffffff|57
+IMB|Imbabura|EQU|#f6c700|#0057b8|56
+CUM|Cumbayá|EQU|#d00000|#ffffff|57
+ALA|Alianza Atlético|PER|#ffffff|#0057b8|59
+SPB|Sport Boys|PER|#ff8fb0|#151515|60
+JPI|Juan Pablo II|PER|#4aa3df|#ffffff|58
+COU|Comerciantes Unidos|PER|#0057b8|#ffffff|58
+LOC|Los Chankas|PER|#d00000|#ffffff|58
+UTC|UTC|PER|#d00000|#ffffff|58
+DEG|Deportivo Garcilaso|PER|#4aa3df|#ffffff|59
+AYF|Ayacucho FC|PER|#ff7a00|#ffffff|57
+ALU|Alianza Universidad|PER|#ffffff|#d00000|57
+CAA|Carlos A. Mannucci|PER|#0057b8|#ffffff|57
+CEV|César Vallejo|PER|#ff7a00|#0057b8|58
+UNC|Unión Comercio|PER|#00843d|#ffffff|55
+AUR|Aurora|BOL|#4aa3df|#ffffff|58
+GUB|Guabirá|BOL|#d00000|#ffffff|57
+UDV|Universitario de Vinto|BOL|#151515|#ffffff|57
+INP|Independiente Petrolero|BOL|#d00000|#151515|56
+ROP|Royal Pari|BOL|#ffffff|#0057b8|56
+GSJ|GV San José|BOL|#4aa3df|#ffffff|57
+UDS|Universitario de Sucre|BOL|#d00000|#ffffff|55
+RSC|Real Santa Cruz|BOL|#0057b8|#ffffff|55
+TRO|Totora Real Oruro|BOL|#f6c700|#d00000|54
+ABB|ABB|BOL|#0057b8|#ffffff|54
+POU|Portuguesa|VEN|#d00000|#ffffff|58
+EDM|Estudiantes de Mérida|VEN|#d00000|#ffffff|58
+ZAM|Zamora|VEN|#f6c700|#00843d|58
+DEA|Deportivo Anzoátegui|VEN|#d00000|#f6c700|57
+ANG|Angostura|VEN|#0057b8|#ffffff|56
+MDG|Mineros de Guayana|VEN|#151515|#0057b8|57
+HEC|Hermanos Colmenárez|VEN|#f6c700|#00843d|55
+TRU|Trujillanos|VEN|#7a1e3a|#ffffff|55
+TIR|Tigres|MEX|#f6c700|#0057b8|71
+GUD|Guadalajara|MEX|#d00000|#ffffff|69
+PUM|Pumas|MEX|#0a2a66|#c9a227|67
+PAC|Pachuca|MEX|#0a2a66|#ffffff|68
+LEO|León|MEX|#00843d|#ffffff|66
+SAL|Santos Laguna|MEX|#00843d|#ffffff|64
+ATL|Atlas|MEX|#d00000|#151515|64
+NEC|Necaxa|MEX|#d00000|#ffffff|63
+PUE|Puebla|MEX|#ffffff|#0057b8|62
+QUE|Querétaro|MEX|#151515|#0057b8|62
+MAZ|Mazatlán|MEX|#5b2d8e|#ffffff|61
+TIJ|Tijuana|MEX|#d00000|#151515|64
+FCJ|FC Juárez|MEX|#00843d|#151515|62
+ASL|Atlético San Luis|MEX|#d00000|#ffffff|62
+IMI|Inter Miami|USA|#ff8fb0|#151515|72
+LAF|LAFC|USA|#151515|#c9a227|70
+LGA|LA Galaxy|USA|#ffffff|#0a2a66|67
+COC|Columbus Crew|USA|#f6c700|#151515|68
+FCC|FC Cincinnati|USA|#ff7a00|#0a2a66|68
+PHU|Philadelphia Union|USA|#0a2a66|#c9a227|67
+ORC|Orlando City|USA|#5b2d8e|#ffffff|66
+NYR|New York Red Bulls|USA|#ffffff|#d00000|65
+NYC|New York City FC|USA|#4aa3df|#ffffff|66
+ATU|Atlanta United|USA|#d00000|#151515|65
+NAS|Nashville SC|USA|#f6c700|#0a2a66|66
+CHF|Charlotte FC|USA|#4aa3df|#151515|65
+NER|New England Revolution|USA|#0a2a66|#d00000|64
+DCU|DC United|USA|#151515|#d00000|62
+CFI|Chicago Fire|USA|#d00000|#ffffff|64
+MIU|Minnesota United|USA|#151515|#4aa3df|66
+RSL|Real Salt Lake|USA|#d00000|#0a2a66|64
+RAP|Colorado Rapids|USA|#7a1e3a|#4aa3df|63
+SKC|Sporting Kansas City|USA|#4aa3df|#0a2a66|62
+HOD|Houston Dynamo|USA|#ff7a00|#151515|64
+FCD|FC Dallas|USA|#d00000|#0057b8|63
+AUF|Austin FC|USA|#00843d|#151515|64
+PTI|Portland Timbers|USA|#00843d|#c9a227|64
+SJE|San Jose Earthquakes|USA|#0057b8|#151515|64
+SLC|St. Louis City|USA|#d00000|#0a2a66|62
+SDF|San Diego FC|USA|#0a2a66|#4aa3df|66
+TOF|Toronto FC|CAN|#d00000|#ffffff|63
+CFM|CF Montréal|CAN|#151515|#0057b8|62
+VAW|Vancouver Whitecaps|CAN|#ffffff|#0a2a66|68
+SAP|Saprissa|CRC|#5b2d8e|#ffffff|64
+ALJ|Alajuelense|CRC|#d00000|#151515|64
+HER|Herediano|CRC|#d00000|#f6c700|63
+CAT|Cartaginés|CRC|#0057b8|#ffffff|60
+LIE|Liberia|CRC|#f6c700|#151515|57
+SAC|San Carlos|CRC|#0057b8|#f6c700|57
+PUN|Puntarenas|CRC|#ff7a00|#ffffff|56
+PEZ|Pérez Zeledón|CRC|#4aa3df|#ffffff|56
+SSJ|Sporting San José|CRC|#0a2a66|#ffffff|56
+GUL|Guadalupe|CRC|#151515|#ffffff|55
+SAA|Santa Ana|CRC|#00843d|#ffffff|54
+GRC|Grecia|CRC|#d00000|#ffffff|54
+OLM|Olimpia-HON|HON|#ffffff|#0057b8|62
+MOA|Motagua|HON|#0a2a66|#d00000|61
+REE|Real España|HON|#f6c700|#151515|60
+MAA|Marathón|HON|#00843d|#d00000|58
+OLA|Olancho|HON|#d00000|#f6c700|57
+GEN|Génesis|HON|#4aa3df|#ffffff|55
+JUI|Juticalpa|HON|#d00000|#ffffff|54
+PLT|Platense-HON|HON|#ffffff|#151515|54
+LOU|Lobos UPNFM|HON|#0057b8|#ffffff|54
+VIC|Victoria|HON|#4aa3df|#ffffff|54
+COM|Comunicaciones|GUA|#ffffff|#151515|60
+MUN|Municipal|GUA|#d00000|#0057b8|60
+XEL|Xelajú|GUA|#d00000|#0057b8|57
+AGF|Antigua GFC|GUA|#00843d|#ffffff|58
+COI|Cobán Imperial|GUA|#ffffff|#d00000|56
+MIC|Mixco|GUA|#4aa3df|#ffffff|55
+MAL|Malacateco|GUA|#0057b8|#d00000|55
+GUS|Guastatoya|GUA|#ff7a00|#151515|55
+ACH|Achuapa|GUA|#00843d|#ffffff|54
+MAQ|Marquense|GUA|#d00000|#ffffff|54
+ZAC|Zacapa|GUA|#151515|#ffffff|54
+MIT|Mictlán|GUA|#00843d|#f6c700|53
+PAM|Plaza Amador|PAN|#d00000|#ffffff|56
+TAU|Tauro|PAN|#151515|#f6c700|57
+CAI|CAI|PAN|#00843d|#ffffff|57
+SSM|Sporting San Miguelito|PAN|#4aa3df|#ffffff|55
+ARU|Árabe Unido|PAN|#0057b8|#ffffff|55
+ALN|Alianza-PAN|PAN|#ffffff|#0057b8|54
+HEE|Herrera|PAN|#d00000|#ffffff|54
+UNV|Universitario-PAN|PAN|#ffffff|#00843d|54
+VER|Veraguas|PAN|#d00000|#0057b8|54
+SAF|San Francisco|PAN|#d00000|#ffffff|55
+ALZ|Alianza-SLV|SLV|#ffffff|#0a2a66|57
+FAS|FAS|SLV|#d00000|#0057b8|56
+AGI|Águila|SLV|#ff7a00|#151515|56
+IME|Isidro Metapán|SLV|#4aa3df|#ffffff|55
+LUA|Luis Ángel Firpo|SLV|#d00000|#ffffff|54
+PLE|Platense-SLV|SLV|#151515|#ffffff|53
+FSF|Fuerte San Francisco|SLV|#0057b8|#ffffff|53
+HEU|Hércules|SLV|#ffffff|#0057b8|54
+INF|Inter FA|SLV|#151515|#d00000|53
+CAC|Cacahuatique|SLV|#00843d|#ffffff|52
+ZAA|Zacatecoluca|SLV|#d00000|#ffffff|52
+MUL|Municipal Limeño|SLV|#ffffff|#d00000|53
+MOP|Mount Pleasant|JAM|#00843d|#f6c700|55
+POM|Portmore United|JAM|#ff7a00|#151515|53
+CAV|Cavaly|HAI|#00843d|#ffffff|52

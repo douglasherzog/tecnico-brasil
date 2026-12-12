@@ -1,0 +1,22 @@
+import sys,subprocess
+r=subprocess.run(['python3','/home/user/tb/patch30.py'],capture_output=True,text=True)
+if r.returncode: sys.exit('patch30 failed '+r.stdout+r.stderr)
+src=open('/home/user/tb/index.html',encoding='utf-8').read()
+def rep(old,new,cnt=1):
+    global src
+    n=src.count(old)
+    if n!=cnt: sys.exit(f'count {n} != {cnt} for: {old[:120]!r}')
+    src=src.replace(old,new)
+blk=open('/home/user/tb/block31.js',encoding='utf-8').read()
+rep("['memoria','Memória']];","['memoria','Memória'],['editor','Editor']];")
+rep("if(a==='orep')oRep();","if(a==='orep')oRep();if(a==='edc')edClub(d.id);if(a==='edcsave')edCSave(d.id);if(a==='edcrst')edCRst(d.id);if(a==='edp')edPl(d.id);if(a==='edpsave')edPSave(d.id);if(a==='edexp')edExp();if(a==='edauto')edAutoT();")
+rep("function start(){migrate();","function start(){migrate();edAuto();")
+rep("function achTick(){","function achTick(){if(G&&G.edited)return;")
+rep(" G.v=29}"," if(G.v<30){G.edA=1;news('Atualização v3.1 do jogo','Editor de elenco e clubes: nova aba Editor para mudar nome, sigla, cores e escudo de qualquer clube e o nome dos jogadores. As edições de clubes podem ser salvas num pacote e usadas em outras carreiras. Editar força, idade ou posição também é possível, mas desliga as conquistas da carreira.')}\n G.v=30}")
+rep("G={v:29,","G={v:30,")
+rep("G.cdbEntry=1;G.v=29;","G.cdbEntry=1;G.v=30;")
+rep("<li><s>Competições mais completas:","<li><s>Editor de elenco e clubes, com pacote para outras carreiras</s> — pronto na v3.1</li><li><s>Competições mais completas:")
+rep("lvM:()=>M,","lvM:()=>M,edClub,edCSave,edCRst,edPl,edPSave,edPack,edApplyPack,edAuto,edQ,")
+rep('/* ---------- modais ---------- */',blk+'\n/* ---------- modais ---------- */')
+open('/home/user/tb/index.html','w',encoding='utf-8').write(src)
+print('ok31',len(src))

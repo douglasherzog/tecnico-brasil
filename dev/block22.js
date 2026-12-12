@@ -1,0 +1,75 @@
+/* ---------- v2.2: mercado mais rico ---------- */
+const BETO='Beto Schneider (diretor de futebol)';
+function mkD(){G.opt=G.opt||{};G.optOut=G.optOut||{};G.cls=G.cls||{};G.sel=G.sel||{};G.selOwe=G.selOwe||{};G.dlD=G.dlD||{};return G}
+const rk1=v=>Math.round(v/1000)*1000;
+function clsOf(p){mkD();return G.cls[p.id]||rk1(Math.max(p.val*3,p.sal*40))}
+/* execução dos negócios */
+function dealBuy(p,price,txt){doBuy(p,price,txt);mkD();G.cls[p.id]=rk1(Math.max(price*2.5,p.val*2.2,p.sal*36))}
+function dealSell(p,price,club,extra){G.cash+=price;logTx(p,'USR',club,price);p.club=club;G.tac.xi=G.tac.xi.filter(i=>i!==p.id);fixXI();mkD();delete G.cls[p.id];news('Venda concluída',`${p.n} foi vendido ao ${C(club).n} por ${money(price)}.${extra||''}`)}
+function dealLoanIn(p,club,opt){p.loanFrom=club;p.club='USR';p.hi=[p.ovr];p.ct=Math.max(p.ct,G.year);mkD();G.opt[p.id]={club,price:opt};mail(BETO,`${p.n} chegou emprestado`,`Empréstimo até o fim da temporada, com opção de compra por ${money(opt)}. Em novembro eu pergunto se vamos exercer. Pagamos o salário: ${money(p.sal)}/mês.`)}
+function dealLoanOut(p,club,opt){p.loanOwner='USR';p.club=club;G.tac.xi=G.tac.xi.filter(i=>i!==p.id);fixXI();mkD();G.optOut[p.id]={club,price:opt};mail(BETO,`${p.n} emprestado com opção`,`Vai jogar no ${C(club).n} até o fim da temporada. Se eles gostarem, podem comprá-lo por ${money(opt)} em novembro.`)}
+/* cláusulas de revenda */
+function selOn(p,from,to,fee){if(!G||!fee)return;mkD();const a=G.sel[p.id],b=G.selOwe[p.id];
+ if(a&&from!=='USR'&&to!=='USR'){const v=rk1(fee*a.pct);G.cash+=v;delete G.sel[p.id];mail(BETO,`Revenda: ${p.n}`,`O ${C(from)?C(from).n:'clube'} vendeu ${p.n} por ${money(fee)}. Pela cláusula de ${Math.round(a.pct*100)}% de revenda, entraram ${money(v)} no nosso caixa.`)}
+ if(b&&from==='USR'){const v=rk1(fee*b.pct);G.cash-=v;delete G.selOwe[p.id];mail(BETO,`Revenda: ${p.n}`,`Pagamos ${money(v)} ao ${C(b.club)?C(b.club).n:'ex-clube'} (${Math.round(b.pct*100)}% da venda, conforme o contrato).`)}}
+/* negociação */
+let NG=null;
+function negBtn(m){const a=m.act;if(!a||!['buy','sell'].includes(a.k))return'';const p=P(a.pid);if(!p)return'';if(a.exp!=null&&G.day>a.exp)return'';return(a.nr||0)<3?`<button class="sm" data-neg="${m.id}">Negociar…</button>`:''}
+function negOpts(m){const a=m.act,p=P(a.pid),pr=a.price;
+ if(a.k==='buy')return[[`Oferecer ${money(rk1(pr*.85))} (−15%)`,'o',.85],[`Oferecer ${money(rk1(pr*.93))} (−7%)`,'o',.93],[`Pagar ${money(rk1(pr*.85))} e dar 20% de revenda a eles`,'rv',.85],[`Empréstimo agora, com opção de compra por ${money(rk1(pr*1.1))}`,'lo',1.1]];
+ return[[`Pedir ${money(rk1(pr*1.15))} (+15%)`,'o',1.15],[`Pedir ${money(rk1(pr*1.3))} (+30%)`,'o',1.3],[`Aceitar ${money(rk1(pr*.9))} com 20% de revenda para nós`,'rv',.9],[`Emprestar com opção de compra por ${money(rk1(pr*1.2))}`,'lo',1.2]]}
+function negModal(mid){const m=G.inbox.find(x=>x.id===mid);if(!m||m.done)return;const a=m.act,p=P(a.pid);if(!p)return;NG={mid};const ot=a.k==='buy'?(p.club?C(p.club).n:'—'):C(a.club).n;
+ openModal(`<h2 style="font-size:30px">Negociar: ${esc(p.n)}</h2><p class="mu">${a.k==='buy'?`O ${esc(ot)} pede <b>${money(a.price)}</b>`:`O ${esc(ot)} oferece <b>${money(a.price)}</b>`} · valor de mercado ${money(p.val)} · rodada ${(a.nr||0)+1} de 3${a.exp!=null?' · <b class="warn">prazo: hoje!</b>':''}</p>
+ <p class="mu" style="font-size:14px;margin:0 0 10px">Quanto mais você aperta, maior o risco de o outro lado desistir. Cada rodada sem acordo deixa a conversa mais tensa.</p>
+ <div class="grid" style="gap:8px">${negOpts(m).map((o,i)=>`<button data-ng="${i}" style="text-align:left">${o[0]}</button>`).join('')}</div><div class="btns"><button data-a="close">Voltar</button></div>`)}
+function negAns(i){if(!NG)return;const m=G.inbox.find(x=>x.id===NG.mid);NG=null;if(!m||m.done)return closeModal();const a=m.act,p=P(a.pid),o=negOpts(m)[i];if(!p||!o)return closeModal();const nr=a.nr||0,ag=agOf(p);let t,acc;
+ if(a.k==='buy'){if(p.club==='USR'){m.done='Jogador já é nosso';return closeModal()}
+  if(o[1]==='lo'){acc=R()<(p.age<=24?.6:.4)-nr*.08;if(acc){m.done='Empréstimo com opção';dealLoanIn(p,p.club,rk1(a.price*1.1));t=`Fechado: ${p.n} chega emprestado com opção de compra.`}}
+  else{const f=o[2],price=rk1(a.price*f);if(G.cash-price<80000){m.done='Sem caixa';t=`O presidente vetou: o caixa não aguenta ${money(price)}.`;closeModal();toast(t);news('Negociação',t);save();render();return}
+   acc=R()<clamp((o[1]==='rv'?.62:f>=.93?.62:.34)-nr*.08-(ag[2]?.06:0),.05,.9);
+   if(acc){m.done=`Fechado por ${money(price)}`;const from=p.club;dealBuy(p,price,`Negociação fechada com o ${C(from).n} por ${money(price)}${o[1]==='rv'?' (eles ficam com 20% de uma venda futura)':''}. Salário: ${money(p.sal)}/mês.`);if(o[1]==='rv')G.selOwe[p.id]={pct:.2,club:from};t=`Acordo! ${p.n} é nosso por ${money(price)}.`}}
+  if(!acc){const walk=R()<.25+nr*.2;if(walk){m.done='Negociação encerrada';t=`O ${p.club?C(p.club).n:'clube'} encerrou a conversa e não vende mais ${p.n} nesta janela.`}else{a.price=rk1(a.price*(o[1]==='lo'?1.04:1-(1-Math.min(o[2],1))*.4));a.nr=nr+1;t=`Contraproposta: agora pedem ${money(a.price)}.`;m.body=`Depois da conversa, o clube baixou para ${money(a.price)}. Rodada ${a.nr+1} de 3.`}}}
+ else{if(p.club!=='USR'){m.done='Jogador já saiu';return closeModal()}const club=a.club;
+  if(o[1]==='lo'){acc=R()<.5-nr*.08;if(acc){m.done='Emprestado com opção';dealLoanOut(p,club,rk1(a.price*1.2));t=`${p.n} vai emprestado ao ${C(club).n}, com opção de compra.`}}
+  else{const f=o[2],price=rk1(a.price*f);acc=R()<clamp((o[1]==='rv'?.85:f>=1.3?.28:.55)-nr*.1,.05,.92);
+   if(acc){m.done=`Vendido por ${money(price)}`;dealSell(p,price,club,o[1]==='rv'?' Ficamos com 20% de uma venda futura.':'');if(o[1]==='rv')G.sel[p.id]={pct:.2,club};t=`Negócio fechado: ${money(price)}.`}}
+  if(!acc){const walk=R()<.3+nr*.2;if(walk){m.done='Proposta retirada';t=`O ${C(club).n} achou caro e retirou a proposta.`}else{a.price=rk1(a.price*(o[1]==='lo'?.97:1+(Math.max(o[2],1)-1)*.45));a.nr=nr+1;t=`O ${C(club).n} melhorou a oferta: ${money(a.price)}.`;m.body=`Depois da conversa, o ${C(club).n} subiu para ${money(a.price)}. Rodada ${a.nr+1} de 3.`}}}
+ closeModal();toast(t);news('Negociação',t);if(acc)feed('man',a.k==='buy'?`${C('USR').n} acerta com ${p.n}`:`${p.n} deixa o ${C('USR').n}`,t,{j:pick(JRN)});save();render()}
+/* multa rescisória */
+function clsUp(pid){const p=P(pid);if(!p||p.club!=='USR'||p.loanFrom)return;if(p.mor<50)return toast(`${p.n} não está com cabeça para mexer no contrato (moral baixa).`);const old=clsOf(p),ns=Math.round(p.sal*1.12/100)*100;
+ G.cls[p.id]=rk1(old*1.5);p.sal=ns;news('Multa reajustada',`${p.n} aceitou multa de ${money(G.cls[p.id])} em troca de salário de ${money(ns)}/mês.`);closeModal();save();render()}
+function clsTick(){if(G.jobless||!windowOpen())return;mkD();for(const p of squad().filter(p=>!p.loanFrom).sort((a,b)=>b.ovr-a.ovr).slice(0,4)){const c=clsOf(p);if(c>=p.val*2.2||R()>.025)continue;
+  const b=pick(Object.keys(G.clubs).filter(i=>i!=='USR'&&!C(i).lt&&C(i).r>=Math.max(p.ovr,userRating()+4)));if(!b)continue;
+  dealSell(p,c,b,' Ele foi embora pagando a multa rescisória: não havia o que fazer.');feed('man',`${C(b).n} paga a multa e leva ${p.n}`,`Bomba no ${C('USR').n}: a cláusula de ${money(c)} foi depositada.`,{j:pick(JRN)});mail(BETO,`${p.n} saiu pela multa`,`O ${C(b).n} depositou a multa rescisória de ${money(c)}. Dica: reajuste a multa dos titulares na ficha do jogador antes que valorizem demais.`);break}}
+/* novembro: opções de compra */
+function optMonthly(mo){mkD();if(mo===11&&!G.jobless){for(const [pid,o] of Object.entries(G.opt)){const p=P(pid);if(!p||p.club!=='USR'||!p.loanFrom){delete G.opt[pid];continue}
+   mail(BETO,`Opção de compra: ${p.n}`,`O empréstimo de ${p.n} termina no fim do ano. Podemos comprá-lo do ${C(p.loanFrom).n} por ${money(o.price)} (valor hoje: ${money(p.val)}).`,{k:'opt',pid,price:o.price})}
+  for(const [pid,o] of Object.entries(G.optOut)){const p=P(pid);delete G.optOut[pid];if(!p||p.loanOwner!=='USR'||p.club!==o.club)continue;const pl=(p.j||0)>=8||p.val>=o.price*.9;
+   if(R()<(pl?.65:.25)){G.cash+=o.price;logTx(p,'USR',o.club,o.price);delete p.loanOwner;mail(BETO,`${C(o.club).n} comprou ${p.n}`,`Eles exerceram a opção: ${money(o.price)} no caixa.`);feed('man',`${C(o.club).n} compra ${p.n} em definitivo`,`Opção de ${money(o.price)} exercida.`,{j:pick(JRN)})}
+   else mail(BETO,`${C(o.club).n} não exerceu a opção`,`${p.n} volta para nós no fim do ano.`)}}
+ if(mo===1){for(const k of ['opt','optOut'])for(const pid of Object.keys(G[k])){const p=P(pid);if(!p||(!p.loanFrom&&!p.loanOwner))delete G[k][pid]}}}
+function optAct(m,yes){const a=m.act,p=P(a.pid);if(!p||p.club!=='USR'||!p.loanFrom){m.done='Empréstimo já terminou';return}if(!yes){m.done='Não exercida';delete G.opt[p.id];return}
+ if(G.cash-a.price<50000){m.done='Sem caixa';toast('Caixa insuficiente');return}G.cash-=a.price;logTx(p,p.loanFrom,'USR',a.price);delete p.loanFrom;delete G.opt[p.id];p.ct=G.year+3;G.cls[p.id]=rk1(Math.max(a.price*2.5,p.val*2.2));m.done='Opção exercida';news('Compra definitiva',`${p.n} agora é nosso até ${p.ct}. Pagamos ${money(a.price)}.`)}
+/* dia do fechamento da janela */
+function dlCheck(d0,d){if(!G||G.jobless)return;mkD();const Y=yr(d);for(const [mm,dd] of [[3,31],[8,31]]){const D=dt(Y,mm,dd),k=Y+'-'+mm;if(d0<D&&d>=D&&!G.dlD[k]){G.dlD[k]=1;dlRun(k)}}}
+function dlRun(k){const ids=Object.keys(G.clubs).filter(i=>i!=='USR'&&!C(i).lt&&!C(i).co),L=[],sq=squad();let h=18*60+ri(0,20);const tm=()=>{h+=ri(15,55);if(h>23*60+57)h=23*60+57;return String(Math.floor(h/60)).padStart(2,'0')+':'+String(h%60).padStart(2,'0')};
+ const pool=G.pl.filter(p=>p.club&&ids.includes(p.club)&&!p.loanOwner&&!p.loanFrom&&p.ovr>=60&&p.age<=31);
+ for(let i=0,n=ri(3,5);i<n&&pool.length;i++){const p=pick(pool),from=p.club,to=pick(ids.filter(c=>c!==from&&C(c).r>=p.ovr-6&&C(c).r<=p.ovr+8));if(!to)continue;const fee=rk1(p.val*rnd(1,1.5));if(G.pl.filter(q=>q.club===from).length<=20)continue;p.club=to;p.ct=G.year+ri(1,3);logTx(p,from,to,fee);pool.splice(pool.indexOf(p),1);L.push([tm(),`🔁 ${C(to).n} fecha com ${p.n} (${p.pos}, ${p.ovr}) do ${C(from).n} por ${money(fee)}.`])}
+ if(R()<.6){const p=pick(sq.filter(p=>!p.loanFrom).sort((a,b)=>b.ovr-a.ovr).slice(0,6)),club=p&&pick(ids.filter(c=>C(c).r>=p.ovr-3));if(p&&club&&avail().length>17){const pr=rk1(p.val*rnd(1.15,1.6));mail(BETO,`ÚLTIMA HORA: ${C(club).n} quer ${p.n}`,`Proposta-relâmpago de ${money(pr)} (valor: ${money(p.val)}). A janela fecha hoje à meia-noite: é agora ou nunca.`,{k:'sell',pid:p.id,price:pr,club,exp:G.day});L.push([tm(),`📞 Telefone toca no ${C('USR').n}: ${C(club).n} faz proposta-relâmpago por ${p.n}! (veja a Caixa de entrada)`])}}
+ if(R()<.55){const ur=userRating(),c=G.pl.filter(p=>p.club&&ids.includes(p.club)&&!p.loanOwner&&!p.loanFrom&&p.ovr>=ur-2&&p.ovr<=ur+8&&p.age>=27&&p.age<=32),p=pick(c);if(p){const pr=rk1(p.val*rnd(.55,.8));mail(BETO,`ÚLTIMA HORA: ${p.n} disponível`,`O ${C(p.club).n} precisa fazer caixa e libera ${p.n} (${PN[p.pos].toLowerCase()}, ${p.age} anos, força ${p.ovr}) por ${money(pr)}. Só vale hoje.`,{k:'buy',pid:p.id,price:pr,exp:G.day});L.push([tm(),`💰 Oportunidade: ${C(p.club).n} libera ${p.n} por ${money(pr)}. Ligue para o diretor!`])}}
+ const ru=pick(Object.keys(G.clubs).filter(c=>!C(c).lt&&C(c).co));if(ru)L.push([tm(),`🌍 Rumor: ${C(ru).n} tenta um último reforço brasileiro antes do fim do prazo.`]);
+ L.sort((a,b)=>a[0]<b[0]?-1:1);L.push(['23:59','⏱️ Fim de papo: a janela de transferências está fechada!']);
+ G.dlS={d:G.day,k,L};G.stopAdv=1;feed('man','Dia do fechamento da janela',`${L.length-1} movimentações nas últimas horas do mercado.`,{j:pick(JRN)});mail('Imprensa','Hoje fecha a janela',`Último dia para negociar. Acompanhe a movimentação no Início (botão "Acompanhar o fechamento") e decida as propostas de última hora na Caixa de entrada.`)}
+let DLT=null;
+function dlModal(){const s=G.dlS;if(!s)return;clearInterval(DLT);let i=0;openModal(`<h2 style="font-size:30px">📺 Dia do fechamento</h2><p class="mu">Plantão do mercado, ao vivo.</p><div id="dlClk" class="cond" style="font-size:44px;text-align:center;margin:4px 0">18:00</div><div id="dlL" class="grid" style="gap:6px;min-height:140px"></div><div class="btns"><button data-a="dlskip">Mostrar tudo</button><button data-a="close">Fechar</button></div>`);
+ const step=()=>{const el=$('#dlL');if(!el||i>=s.L.length){clearInterval(DLT);return}const [t,x]=s.L[i++];$('#dlClk').textContent=t;const d=document.createElement('div');d.className='msg';d.style.padding='8px';d.innerHTML=`<b>${t}</b> ${esc(x)}`;el.appendChild(d);if(typeof sndWhistle==='function'&&i===s.L.length)try{sndWhistle(1)}catch(e){}};step();DLT=setInterval(step,1100)}
+function dlCard(){const s=G.dlS;if(!s||G.day-s.d>2||G.jobless)return'';const live=G.day===s.d;return`<div class="card" style="margin-bottom:14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;border-color:var(--ac)"><div style="flex:1;min-width:220px"><span class="pill warn">${live?'⏱️ HOJE FECHA A JANELA':'Janela fechada'}</span><div class="cond" style="font-size:22px;margin-top:4px">${live?'Dia do fechamento: o mercado ferve':'Como foi o fechamento da janela'}</div><span class="mu" style="font-size:14px">${s.L.length-1} movimentações · propostas de última hora na Caixa de entrada</span></div><button class="pri" data-a="dl">Acompanhar o fechamento ▸</button></div>`}
+function dealsCard(){mkD();const r=[];for(const [pid,o] of Object.entries(G.opt)){const p=P(pid);if(p&&p.loanFrom)r.push(`📥 ${esc(p.n)}: emprestado, opção de compra por ${money(o.price)} (decisão em novembro)`)}
+ for(const [pid,o] of Object.entries(G.optOut)){const p=P(pid);if(p&&p.loanOwner)r.push(`📤 ${esc(p.n)}: no ${esc(C(o.club).n)}, que pode comprá-lo por ${money(o.price)}`)}
+ for(const [pid,o] of Object.entries(G.sel)){const p=P(pid);if(p)r.push(`💹 ${esc(p.n)}: temos ${Math.round(o.pct*100)}% de uma futura venda`)}
+ for(const [pid,o] of Object.entries(G.selOwe)){const p=P(pid);if(p&&p.club==='USR')r.push(`🧾 ${esc(p.n)}: ${Math.round(o.pct*100)}% de uma venda vai para o ${esc(C(o.club)?C(o.club).n:'ex-clube')}`)}
+ if(!r.length)return'';return`<div class="card" style="margin-bottom:14px"><h3 style="font-size:22px">Acordos em andamento</h3><ul style="margin:6px 0 0;padding-left:20px">${r.map(x=>`<li>${x}</li>`).join('')}</ul></div>`}
+{const _vm=V.mercado;V.mercado=()=>dealsCard()+_vm()}
+function mktTick(d0,d){if(!G)return;dlCheck(d0,d);if(G.day-(G.clT||0)>=7){G.clT=G.day;clsTick()}}
+function clsLine(p){return`<p class="mu" style="margin:6px 0 0;font-size:14px">Multa rescisória: <b>${money(clsOf(p))}</b>${clsOf(p)<p.val*2.2?' <span class="pill warn">baixa: risco de perder o jogador</span>':''} <button class="sm" data-a="clsup" data-id="${p.id}">Reajustar (+50%, salário +12%)</button></p>`}
+function dlAll(){const s=G.dlS;clearInterval(DLT);const el=$('#dlL');if(!s||!el)return;el.innerHTML=s.L.map(([t,x])=>`<div class="msg" style="padding:8px"><b>${t}</b> ${esc(x)}</div>`).join('');$('#dlClk').textContent='23:59'}

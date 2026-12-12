@@ -1,0 +1,23 @@
+import sys,subprocess
+r=subprocess.run(['python3','/home/user/tb/patch33.py'],capture_output=True,text=True)
+if r.returncode: sys.exit('patch33 failed '+r.stdout+r.stderr)
+src=open('/home/user/tb/index.html',encoding='utf-8').read()
+def rep(old,new,cnt=1):
+    global src
+    n=src.count(old)
+    if n!=cnt: sys.exit(f'count {n} != {cnt} for: {old[:120]!r}')
+    src=src.replace(old,new)
+blk=open('/home/user/tb/block34.js',encoding='utf-8').read()
+rep("if(a==='orep')oRep();","if(a==='orep')oRep();if(a==='shm')shOpen('m',shMatchLive());if(a==='shl')shOpen('m',shMatchLast());if(a==='shs')shOpen('s');if(a==='sht')shOpen('t');if(a==='shc')shOpen('c');if(a==='shr')shRank();")
+rep('<div class="btns"><button class="pri" data-a="mdone">Voltar à prancheta</button></div>`)}','<div class="btns"><button data-a="shm">📤 Compartilhar</button><button class="pri" data-a="mdone">Voltar à prancheta</button></div>`)}')
+rep('<div class="btns"><button class="pri" data-a="close">Bora para ${s.y+1}</button></div>`,1)}','<div class="btns"><button data-a="shs">📤 Compartilhar</button><button class="pri" data-a="close">Bora para ${s.y+1}</button></div>`,1)}')
+rep("o:out,gl});","o:out,gl,y:G.year});")
+rep("achCard()+cfgCard()+nzCard()+careerCard0()","achCard()+shCard()+cfgCard()+nzCard()+careerCard0()")
+rep(" G.v=32}"," if(G.v<33){news('Atualização v3.4 do jogo','Compartilhar: no fim de cada partida, no resumo da temporada e em Clube › Compartilhar dá para gerar um cartão com imagem e texto pronto para o WhatsApp (último jogo, temporada, último título ou carreira). Em Ranking de amigos você troca códigos de carreira e compara legado, títulos e reputação.')}\n G.v=33}")
+rep("G={v:32,","G={v:33,")
+rep("G.cdbEntry=1;G.v=32;","G.cdbEntry=1;G.v=33;")
+rep("<li><s>Conquistas e objetivos de longo prazo:","<li><s>Compartilhar: cartão de jogo, temporada, título e carreira, e ranking de amigos</s> — pronto na v3.4</li><li><s>Conquistas e objetivos de longo prazo:")
+rep("lvM:()=>M,","lvM:()=>M,shData,shImg,shOpen,shAct,shCode,shDec,shMe,shRank,shMatchLive,")
+rep('/* ---------- modais ---------- */',blk+'\n/* ---------- modais ---------- */')
+open('/home/user/tb/index.html','w',encoding='utf-8').write(src)
+print('ok34',len(src))

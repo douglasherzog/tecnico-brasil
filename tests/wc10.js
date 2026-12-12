@@ -1,0 +1,15 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const mob=process.argv[2]==='m';
+const pg=await b.newPage(mob?{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:1}:{viewport:{width:1280,height:900}});
+const errs=[];pg.on('pageerror',e=>errs.push(e.message+' '+(e.stack||'').slice(0,400)));pg.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
+await pg.goto('file:///home/user/tb/index.html');await pg.click('#sGo');await pg.waitForTimeout(300);
+const step=async(label,fn)=>{const r=await pg.evaluate(fn);console.log(label,JSON.stringify(r).slice(0,2200));};
+const shot=async(n,fn)=>{await pg.evaluate(fn);await pg.evaluate(()=>{__T.render();document.querySelector('#modal').classList.add('hide');document.querySelectorAll('.toast').forEach(e=>e.remove())});await pg.screenshot({path:n+(mob?'-m':'')+'.png'})};
+const run=(ms)=>`(()=>{const T=__T;let k=0;while(T.G.day<${ms}/864e5&&k<6000){k++;T.G.conf=60;if(T.curUF())T.quickPlay();else T.advance()}return{day:T.G.day,y:T.G.year}})()`;
+await step('ate2029',run(Date.UTC(2029,0,10)));
+await step('ntBRA',`(()=>{const T=__T,G=T.G;G.nts.BRA.vac=true;G.nt.vac=true;G.rep=90;const m={act:{k:'nt',co:'BRA',exp:G.day+30}};T.jobAct(m,true);return{done:m.done,co:G.nt.co,me:G.nt.me}})()`);
+await step('ate-copa',run(Date.UTC(2030,5,20)));
+await shot('wc-grupos',()=>{__T.G.tab='selecao';__T.ntTab='wc'});
+await step('fim-copa',`(()=>{const r=${run(Date.UTC(2030,6,25))};const G=__T.G,S=G.NTC.WC2030;return{r,ch:S.ch,vice:S.vice,third:S.third,me:G.nt.me,res:G.nt.res.slice(0,9).map(x=>x.lab+' '+x.op+' '+x.gb+'x'+x.go),titles:G.titles.slice(-2),rep:Math.round(G.rep),news:G.inbox.slice(0,6).map(m=>m.title)}})()`);
+await shot('wc-fim',()=>{__T.G.tab='selecao';__T.ntTab='wc'});
+console.log('ERRORS',errs.slice(0,10));await b.close()})();

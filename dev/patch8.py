@@ -1,0 +1,80 @@
+import sys,subprocess
+subprocess.run(['python3','/home/user/tb/patch7.py'],check=True,capture_output=True)
+src=open('/home/user/tb/index.html',encoding='utf-8').read()
+def rep(old,new,cnt=1):
+    global src
+    n=src.count(old)
+    if n!=cnt: sys.exit(f'count {n} != {cnt} for: {old[:120]!r}')
+    src=src.replace(old,new)
+fed=open('/home/user/tb/gen/fe.txt',encoding='utf-8').read()
+blk='const FED=`'+fed+'`;\n'+open('/home/user/tb/block8b.js',encoding='utf-8').read()
+blk+="""
+CSP.MUN.st.fin.t=K=>K.S.cha?[{h:(G.chH&&G.chH.UCL&&G.chH.UCL[G.year]&&G.clubs[G.chH.UCL[G.year]])?G.chH.UCL[G.year]:K.e.uefa,a:K.S.cha[0]}]:[];
+const euFu=(u,Y)=>u&&LSP[u.k].x?(G.euR&&G.euR.y===Y&&G.euR.n===C('USR').n?{k:G.euR.k,pos:G.euR.pos,exp:G.euR.exp,eu:1}:null):u;
+"""
+# --- ligas (block7) ---
+rep("for(const k in LSP){if(G.F[k])continue;","for(const k in LSP){if(G.F[k]||LSP[k].x)continue;")
+rep("function mkFL(Y){const o={};for(const k in G.F){const F=G.F[k],sp=LSP[k],S={","function mkFL(Y){const o={};for(const k in G.F){if(LSP[k].x){if(G.FS&&G.FS[k])o[k]=G.FS[k];continue}const F=G.F[k],sp=LSP[k],S={")
+rep("function flSlots(Y,c){for(const k in G.F){const sp=LSP[k];","function flSlots(Y,c){for(const k in G.F){const sp=LSP[k];if(sp.x)continue;")
+rep("function flEnd(Y){const out={};G.FQ=G.FQ||{};for(const k in G.F){const F=G.F[k],S=G.FS[k],sp=LSP[k];","function flEnd(Y){const out={};G.FQ=G.FQ||{};for(const k in G.F){const F=G.F[k],S=G.FS[k],sp=LSP[k];if(sp.x)continue;")
+rep("if(mode==='d')return rr(s,true);","if(mode==='d')return rr(s,true);if(mode==='t3')return[...rr(s,true),...rr(s,false)];")
+rep("else{B.seed=o.slice(0,p.n);const sd=SEEDS[p.n];","else if(p.n===6){const off=p.off||0;B.seed=o.slice(off,off+6);B.top=B.seed.slice(0,2);const pre=B.seed.slice(2);B.T=[{h:pre[0],a:pre[3]},{h:pre[1],a:pre[2]}]}else{const off=p.off||0;B.seed=o.slice(off,off+p.n);const sd=SEEDS[p.n];")
+rep("{h:t[3],a:W[0]}]}","{h:t[3],a:W[0]}]}else if(p.n===6&&s.r===1){const t=B.top,Wd=W.slice().sort((x,y)=>B.seed.indexOf(x)-B.seed.indexOf(y));B.T=[{h:t[0],a:Wd[1]},{h:t[1],a:Wd[0]}]}")
+rep("${p.n===12&&s.r===0?'Fase prévia'","${(p.n===12||p.n===6)&&s.r===0?'Fase prévia'")
+rep("if(last){B.ch=w;flTitle(s.lg,w,p.ch)}","if(last){B.ch=w;if(!p.noT)flTitle(s.lg,w,p.ch);else if(w==='USR')news('ACESSO CONQUISTADO!',`Vencemos os ${p.lab.toLowerCase()} e vamos subir de divisão!`)}")
+rep("  if(p.t==='qd'){if(!B.g){","  if(p.t==='sp'){if(!B.g){const o=rank(S.ph[p.from].tab,G.F[s.lg].ids);B.g=p.g.map(([a,b])=>o.slice(a,b));B.R=B.g.map(g=>rrRounds(g,p.r));B.tab={};for(const id of o)B.tab[id]=Object.assign({},S.ph[p.from].tab[id]||T0())}\n   const fx=[];B.g.forEach((g,gi)=>(B.R[gi][s.r]||[]).forEach(([h,a])=>fx.push(flFx({h,a,kind:'g'},s.lg,`${p.gl[gi]} · ${s.r+1}ª rodada`))));return fx}\n  if(p.t==='qd'){if(!B.g){")
+rep("  if(p.t==='qd'){for(const f of s.fx)addRes(B.tab,f.h,f.a,f.res.gh,f.res.ga);return}","  if(p.t==='sp'){for(const f of s.fx){addRes(B.tab,f.h,f.a,f.res.gh,f.res.ga);addRes(S.ann,f.h,f.a,f.res.gh,f.res.ga)}if(s.r===Math.max(...B.R.map(x=>x.length))-1){const w=rank(B.tab,B.g[0])[0];B.ch=w;flTitle(s.lg,w,p.ch)}return}\n  if(p.t==='qd'){for(const f of s.fx)addRes(B.tab,f.h,f.a,f.res.gh,f.res.ga);return}")
+rep("G.titles.push(`Campeão ${t.match(/^(Apertura|Clausura|Finalización|MLS Cup)/)?'do '+t+' ('+CN[LSP[lg].co[0]][0]+')':'do '+t}`","G.titles.push(`Campeão ${t.match(/^(Apertura|Clausura|Finalización|MLS Cup)/)?'do '+t+' ('+CN[LSP[lg].co[0]][0]+')':(LSP[lg].x?'da ':'do ')+t}`")
+# amView por região
+rep("function amView(){const k=flg,","function amView(rg){rg=rg||'A';const ks=Object.keys(LSP).filter(x=>(LSP[x].reg||'A')===rg&&G.F&&G.F[x]);const k=ks.includes(flg)?flg:ks[0],")
+rep("${Object.keys(LSP).map(x=>`<button class=\"sm ${x===k?'on':''}\" data-flg=\"${x}\">${CN[LSP[x].co[0]][1]} ${x==='MLS'?'MLS':CN[LSP[x].co[0]][0]}</button>`","${ks.map(x=>`<button class=\"sm ${x===k?'on':''}\" data-flg=\"${x}\">${CN[LSP[x].co[0]][1]} ${x==='MLS'?'MLS':LSP[x].x?LSP[x].n:CN[LSP[x].co[0]][0]}</button>`")
+rep("font-size:18px\">Quadrangular ${'AB'[i]}</h3>","font-size:18px\">${ko.gl?ko.gl[i]:'Quadrangular '+'AB'[i]}</h3>")
+rep("Vagas continentais: campeões primeiro, depois a tabela anual.","${sp.x?'Vagas na Champions, Europa League e Conference League pela classificação final.':'Vagas continentais: campeões primeiro, depois a tabela anual.'}")
+rep("...(G.F?[['am','Ligas das Américas']]:[])","...(G.F?[['am','Ligas das Américas']]:[]),...(G.E8?[['eu','Ligas da Europa']]:[])")
+rep("if(ctab==='am')h=amView();","if(ctab==='am')h=amView('A');if(ctab==='eu')h=amView('E');")
+# copas europeias
+rep("H.cont={prep(s){const K=G.cont&&G.cont[s.id];if(!K)return[];const cs=CSP[s.id],sp=cs.st[s.k];K.last=s.k;","H.cont={prep(s){const K=G.cont&&G.cont[s.id];if(!K)return[];const cs=CSP[s.id],sp=cs.st[s.k];K.last=s.k;if(sp.sw)return swPrep(K,s,cs,sp,s.id);")
+rep("post(s){const K=G.cont[s.id],cs=CSP[s.id],sp=cs.st[s.k];","post(s){const K=G.cont[s.id],cs=CSP[s.id],sp=cs.st[s.k];if(sp.sw){if(K)swPost(K,s,cs,sp);return}if(!K)return;")
+rep(" if(K.groups)h+=`<details"," h+=swTable(K,id);if(K.groups)h+=`<details")
+rep("G.cont=G.clubs.RIV?mkCont(Y):{};if(G.F){","{const eo=G.cont||{};G.cont=G.clubs.RIV?mkCont(Y):{};for(const k of EUC)if(eo[k])G.cont[k]=eo[k]}if(G.F){")
+rep("if(G.F){flSlots(Y,c);cccSlots(Y,c)}tourSlots(Y,c);","if(G.F){flSlots(Y,c);cccSlots(Y,c)}if(G.E8){euSlots(Y,c);euCupSlots(Y,c)}tourSlots(Y,c);")
+# seleções
+rep("for(const co of[...CMB,...CCF])if(!G.nts[co])","for(const co of[...CMB,...CCF,...UEFA])if(!G.nts[co])")
+rep("const el=elimRound(G.year,s.k);if(el&&CMB.includes(co)){","const el=elimRound(G.year,s.k),ue=ueRound(G.year,s.k);if(el&&CMB.includes(co)||ue&&ue.has(co)){")
+rep("const T=ntTour(G.year);if(!T||T.id!==s.id)return[];","const T=ntToursOf(G.year).find(t=>t.id===s.id);if(!T)return[];")
+rep("no grupo ${'ABCD'[S.g.findIndex","no grupo ${'ABCDEF'[S.g.findIndex")
+rep("`${T.n} · Grupo ${'ABCD'[gi]}`","`${T.n} · Grupo ${'ABCDEF'[gi]}`")
+rep("let pairs;if(s.k==='qf'){","let pairs;if(s.k==='r16'){const q=S.g.map(g=>rankNT(S.tab,g)),th=q.map(x=>x[2]).sort((a,b)=>{const x=S.tab[a],y=S.tab[b];return y.pts-x.pts||(y.gp-y.gc)-(x.gp-x.gc)}).slice(0,4);pairs=[[q[0][0],th[3]],[q[1][0],th[2]],[q[2][0],th[1]],[q[3][0],th[0]],[q[4][0],q[5][1]],[q[5][0],q[4][1]],[q[0][1],q[2][1]],[q[1][1],q[3][1]]]}else if(s.k==='qf'&&T.g!==6){")
+rep("{qf:'Quartas',sf:'Semifinal',f:'Final'}[s.k]","{r16:'Oitavas',qf:'Quartas',sf:'Semifinal',f:'Final'}[s.k]")
+i=src.find('function tourSlots(Y,c){');j=src.find('\n',i)
+src=src[:i]+"function tourSlots(Y,c){for(const T of ntToursOf(Y)){const n=T.g===2?4:3;let d=dt(Y,T.m[0],T.m[1]);for(let r=0;r<n;r++){c.push({c:'ntt',id:T.id,k:'g',r,d});d+=4}d+=3;for(const k of T.g===6?['r16','qf','sf','f']:['qf','sf','f']){c.push({c:'ntt',id:T.id,k,d});d+=4}}}"+src[j:]
+rep("function nameFor(club){const c=club&&G&&G.clubs&&G.clubs[club],co=c&&c.co;if(!co)return pname();","function nameFor(club){const c=club&&G&&G.clubs&&G.clubs[club],co=c&&c.co;if(!co)return pname();if(NMP[co])return pick(NMP[co][0])+' '+pick(NMP[co][1]);")
+rep("const uf=runSlot(s);if(uf){G.pend=true;save();render();return}G.ci++;if(G.stopAdv)","const uf=runSlot(s);if(uf){G.pend=true;save();render();return}G.ci++;if(G.fireAt){G.fireAt=0;fireUser();save();render();return}if(G.stopAdv)")
+# tela da seleção
+rep("['tor','Copa América e Copa Ouro']","['ue','Europa (UEFA)'],['tor','Torneios']")
+rep(" if(ntTab==='vag'){"," if(ntTab==='ue')h=`<div>${ueView()}</div>`;\n if(ntTab==='vag'){")
+rep("/^(CA|GC)/.test(k)","/^(CA|GC|EU)/.test(k)")
+rep("Grupo ${'ABCD'[i]}</h3>${ntTable(S.tab,g)}","Grupo ${'ABCDEF'[i]}</h3>${ntTable(S.tab,g)}")
+rep("<p class=\"mu\">Copa Ouro em 2027 e 2029 (junho e julho) e Copa América em 2028 nos Estados Unidos.</p>","<p class=\"mu\">Copa Ouro em 2027 e 2029 (junho e julho), Copa América em 2028 nos Estados Unidos e Eurocopa 2028 no Reino Unido e na Irlanda.</p>")
+rep("os 4 melhores de cada grupo vão às quartas em jogo único.","os 4 melhores de cada grupo vão às quartas em jogo único. Eurocopa 2028 (9 de junho a 9 de julho): 24 seleções em 6 grupos de 4; os 2 primeiros e os 4 melhores terceiros vão às oitavas.")
+rep("Nenhuma seleção das Américas está sem técnico agora.","Nenhuma seleção está sem técnico agora.")
+rep("${ntReq('SLV')} (El Salvador)","${ntReq('SMR')} (San Marino)")
+# fim de temporada
+rep("fu=!jl&&C('USR').co?userFL():null","fu=!jl&&C('USR').co?euFu(userFL(),Y):null")
+rep("const flr=G.F?flEnd(Y):{};","const flr=Object.assign(G.F?flEnd(Y):{},G.euRes&&G.euRes.y===Y?G.euRes.r:{});")
+rep("if(fx)dc+=fu?clamp((fu.exp-fu.pos)*2,-20,20):0;","if(fx)dc+=fu&&!fu.eu?clamp((fu.exp-fu.pos)*2,-20,20):0;")
+rep("lines.push(`${LSP[fu.k].n}: ${fu.pos}º na tabela anual (expectativa: ${fu.exp}º).`)","lines.push(`${LSP[fu.k].n}: ${fu.pos}º ${fu.eu?'na temporada '+(Y-1)+'/'+String(Y).slice(2):'na tabela anual'} (expectativa: ${fu.exp}º).`)")
+rep("lines.push('O clube foi rebaixado.');dc-=40}","lines.push('O clube foi rebaixado.');if(!fu.eu)dc-=40}")
+rep("(fu&&flr[fu.k]&&flr[fu.k].down.includes('USR'))","(fu&&!fu.eu&&flr[fu.k]&&flr[fu.k].down.includes('USR'))")
+rep("jobless?(G.nt&&G.nt.me?' · Seleção Brasileira'","jobless?(G.nt&&G.nt.me?' · Seleção: '+ntName(G.nt.co||'BRA')")
+rep("['el','Eliminatórias']","['el','Eliminatórias sul-americanas']")
+# migração e jogo novo
+rep(" G.v=7}\n"," if(G.v<8){G.cont=G.cont||{};initNTs();const fut=euBoot(true);updateAllR();const rest=G.cal.slice(G.ci).concat(fut);rest.forEach((s,i)=>s.o=i);rest.sort((a,b)=>a.d-b.d||a.o-b.o);G.cal=G.cal.slice(0,G.ci).concat(rest);\n  news('Atualização v0.8 do jogo','Chegou a Europa: 17 ligas com calendário de agosto a maio (Inglaterra, Espanha, Itália, Alemanha e França com duas divisões, mais Portugal, Holanda, Bélgica, Turquia, Escócia, Suíça e Áustria), Champions League, Europa League e Conference League no formato novo, propostas de clubes europeus e as 53 seleções da UEFA com Liga das Nações, Eliminatórias da Euro, Eurocopa 2028 e Eliminatórias da Copa de 2030.')}\n G.v=8}\n")
+rep("G={v:7,","G={v:8,")
+rep("G.cdbEntry=1;G.v=7;","G.cdbEntry=1;G.v=8;")
+rep("initCoaches();initFL();initNTs();G.jobs=","initCoaches();initFL();initNTs();euBoot(false);G.jobs=")
+rep("<li><s>Américas","<li><s>Europa: ligas, copas da UEFA e seleções</s> — pronto na v0.8</li><li><s>Américas")
+rep("promote,flOf,userFL,jobAct,","promote,flOf,userFL,jobAct,euEnd,mkEU,ueRound,flOrder,")
+rep('/* ---------- modais ---------- */',blk+'\n/* ---------- modais ---------- */')
+open('/home/user/tb/index.html','w',encoding='utf-8').write(src)
+print('ok8',len(src))

@@ -1,0 +1,22 @@
+import sys,subprocess
+r=subprocess.run(['python3','/home/user/tb/patch37.py'],capture_output=True,text=True)
+if r.returncode: sys.exit('patch37 failed '+r.stdout+r.stderr)
+src=open('/home/user/tb/index.html',encoding='utf-8').read()
+def rep(old,new,cnt=1):
+    global src
+    n=src.count(old)
+    if n!=cnt: sys.exit(f'count {n} != {cnt} for: {old[:120]!r}')
+    src=src.replace(old,new)
+blk=open('/home/user/tb/block38.js',encoding='utf-8').read()
+rep("achCard()+shCard()+cfgCard()","achCard()+shCard()+dgCard()+cfgCard()")
+rep("if(a==='orep')oRep();","if(a==='orep')oRep();if(a==='dgrep')dgModal();if(a==='dgsend')dgSend();")
+rep("TÉCNICO BRASIL · V3.5","TÉCNICO BRASIL · V3.8")
+rep(" G.v=36}"," if(G.v<37){news('Atualização v3.8 do jogo','Diário de bordo: o jogo agora anota sozinho os erros que acontecerem, para o Claude corrigir depois. Se algo parecer estranho, use Clube › Diário de bordo › Relatar problema e conte em uma frase.')}\n G.v=37}")
+rep("G={v:36,","G={v:37,")
+rep("G.cdbEntry=1;G.v=36;","G.cdbEntry=1;G.v=37;")
+rep("<li><s>Copas nacionais no exterior:","<li><s>Diário de bordo: erros anotados automaticamente e botão Relatar problema</s> — pronto na v3.8</li><li><s>Copas nacionais no exterior:")
+rep("lvM:()=>M,","lvM:()=>M,dgLog,dgFlush,DG,")
+rep('<title>Técnico Brasil</title>','<title>Técnico Brasil</title>\n<link rel="artifact-thumbnail" href="thumb.jpg">')
+rep('/* ---------- modais ---------- */',blk+'\n/* ---------- modais ---------- */')
+open('/home/user/tb/index.html','w',encoding='utf-8').write(src)
+print('ok38',len(src))
