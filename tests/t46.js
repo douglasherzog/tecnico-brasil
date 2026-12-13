@@ -16,5 +16,5 @@ await pg.evaluate(()=>{const M=__T.lvM();lvInjury(false,1,'l');});
 console.log('trt',await pg.evaluate(()=>{const M=__T.lvM();return JSON.stringify([M.trt,M.xi.filter(x=>x===null).length,!!M.str])}));
 await pg.waitForTimeout(3000);await pg.screenshot({path:'t46-trt'+(mob?'-m':'')+'.png'});
 await pg.evaluate(()=>{const M=__T.lvM();M.trt.back=M.min;});await pg.waitForTimeout(4000);
-console.log('back',await pg.evaluate(()=>{const M=__T.lvM();return JSON.stringify([M.trt,M.xi.filter(x=>x===null).length])}));
+console.log('back',await pg.evaluate(()=>{const M=__T.lvM();return JSON.stringify([M.trt,M.xi.filter(x=>x===null).length,M.tk,M.paused,M.q.length,M.hold,document.querySelector('#modal').className])}));
 console.log('ERRORS',errs);await b.close()})();

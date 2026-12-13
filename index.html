@@ -119,7 +119,7 @@ body.day #match{color-scheme:dark;--bg:#0a1912;--pn:#10251b;--pn2:#163224;--ln:#
   <div class="spLed"><div>DA SÉRIE D À GLÓRIA · GAUCHÃO · COPA DO BRASIL · LIBERTADORES · CARREIRA PELO MUNDO · COPA DO MUNDO · PARTIDAS AO VIVO · DA SÉRIE D À GLÓRIA · GAUCHÃO · COPA DO BRASIL · LIBERTADORES · CARREIRA PELO MUNDO · COPA DO MUNDO · PARTIDAS AO VIVO · </div></div>
   <div class="spGo">Toque para entrar</div>
  </div>
- <div class="spV">TÉCNICO BRASIL · V4.7</div>
+ <div class="spV">TÉCNICO BRASIL · V4.7.1</div>
 </div>
 <section id="setup">
  <div class="hmTop"><div class="lg">TÉCNICO <b>BRASIL</b></div><div class="hmLang"><button class="sm on" data-lang="pt">PT</button><button class="sm" data-lang="en">EN</button><button class="sm" data-lang="es">ES</button></div></div>
@@ -3064,7 +3064,7 @@ function lvGoalOut1(s,name,lines,fast){if(fast){lines.forEach(l=>M.log.push(l));
  const path=M.q.filter(b=>b.i!=null).map(b=>Object.assign({},b,{txt:null,st:0,rep:1,d:.42}));
  lvShot(s,'gol',last,1,()=>goalFx(s,name));lvB({x:s==='u'?101:-1,y:50,d:1.5});
  if(M.spd<3&&path.length){path[0].jump=1;path.forEach(b=>lvB(b));lvB({x:s==='u'?101:-1,y:50,rep:1,d:.6,sp:14})}}
-function tick(){if(!M)return;stepMin(false);const w=Math.round((M.hold||0)/lvSf()*1000);M.hold=0;
+function tick(){if(!M)return;M.lastT=Date.now();try{stepMin(false)}catch(e){console.error('tick',e)}const w=Math.round((M.hold||0)/lvSf()*1000);M.hold=0;
  const ht=M.tk===45+M.st1&&!M.ht,end=M.tk>=M.tot;
  if(ht){M.ht=true;M.paused=true;setTimeout(()=>{if(M&&M.on){M.q=[];halftime()}},w);return}
  if(end){setTimeout(()=>{if(M&&M.on){M.q=[];endMatch()}},w);return}
@@ -4554,7 +4554,7 @@ ACH.push(['e2t','🗺️','Rei do estado','Ganhar um estadual fora do Rio Grande
 Object.assign(ACHP,{e2t:20,ncup:30});
 
 /* ---------- v3.8 diário de bordo ---------- */
-const TBV='4.7';
+const TBV='4.7.1';
 const DG={db:null,ses:'s'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),e:[],seen:{},tm:0,busy:false,dirty:false,t0:new Date().toISOString()};
 try{if(window.claude&&claude.use)claude.use('db').then(x=>{DG.db=x;if(DG.e.length)dgSched()},()=>{DG.db=null})}catch(e){}
 function dgCtx(){try{if(!G||!G.clubs)return{v:TBV,tela:'inicial'};return{v:TBV,tab:G.tab||'',data:`${fd(G.day)}/${G.year}`,clube:G.clubs.USR?G.clubs.USR.n:'',div:G.div||'',jl:!!G.jobless,gv:G.v}}catch(e){return{v:TBV}}}
@@ -5119,7 +5119,7 @@ function subModal(auto){if(!M||!M.on)return;if(SUBS.wp==null){SUBS.wp=M.paused;M
  <div class="subg"><div><div class="mu" style="font-size:14px;margin-bottom:4px">1. Quem sai</div>${field.map(p=>subRow(p,SUBS.o===p.id,'data-so',tag(p))).join('')}</div>
  <div><div class="mu" style="font-size:14px;margin-bottom:4px">2. Quem entra</div>${bench.length?bench.map(p=>subRow(p,SUBS.i===p.id,'data-si','')).join(''):'<p class="mu">Ninguém disponível no banco.</p>'}</div></div>
  <div class="btns"><button data-a="subx">Fechar</button><button class="pri" data-a="subok" ${SUBS.o&&SUBS.i&&M.subs?'':'disabled'}>${SUBS.o&&SUBS.i?`Confirmar: sai ${esc(P(SUBS.o).n.split(' ').slice(-1)[0])}, entra ${esc(P(SUBS.i).n.split(' ').slice(-1)[0])}`:'Escolha quem sai e quem entra'}</button></div>`,true)}
-function subClose(){closeModal();const wp=SUBS.wp;SUBS={o:null,i:null,wp:null};if(!M||!M.on)return;const injP=M.xi.some(id=>id&&P(id)&&P(id).inj>0)&&M.subs>0&&subBench().length;if(!wp&&!injP||(wp&&!injP&&M.injP)){M.paused=false;M.injP=0;spdUI();sched()}}
+function subClose(){closeModal();const wp=SUBS.wp;SUBS={o:null,i:null,wp:null};if(!M||!M.on)return;const injP=M.xi.some(id=>id&&P(id)&&P(id).inj>0)&&M.subs>0&&subBench().length;if(!injP&&(!wp||M.injP||M.injW)){M.paused=false;M.injP=0;M.injW=0;spdUI();sched()}else spdUI()}
 function subDo(o,i){if(!M.subs||!o||!i)return;let k=M.xi.indexOf(o);if(k<0&&M.trt&&M.trt.id===o){k=M.trt.idx;M.trt=null}if(k<0)return;
  const pp=M.pp&&M.pp['u'+k];if(pp){(M.offs=M.offs||[]).push({x:pp.x,y:pp.y,u:1,n:k,sk:pH(o,3)%6,ph:0,t:0});const sy=pp.y<50?-1.5:101.5;M.pp['u'+k]={x:clamp(pp.x,10,90),y:sy,ph:0,st:0}}
  M.xi[k]=i;M.used=[...(M.used||[]),o];if(M.uap[o])M.uap[o].b=M.min;M.uap[i]={a:M.min,b:90};M.subs--;say(`🔄 Substituição: sai ${esc(P(o).n)}, entra ${esc(P(i).n)}.`);calcL();subUI();if(M.injP&&!M.xi.some(id=>id&&P(id)&&P(id).inj>0))M.injP=0}
@@ -5128,7 +5128,7 @@ function lvInjury(fast,k,force){const grave=force?force==='g':R()<.0025*k*injMul
  if(light){const idx=M.xi.indexOf(p.id);if(idx<0)return;p.fit=Math.max(30,fitOf(p)-15);lvStretcher('u',p);M.trt={id:p.id,idx,back:M.min+ri(2,5)};M.xi[idx]=null;calcL();subUI();
   say(`🚑 ${esc(p.n)} leva uma pancada e fica no chão. Ele sai para ser atendido à beira do campo; o time fica com um a menos por alguns minutos.`,1);toast(`${p.n} está sendo atendido. Ele volta em alguns minutos, ou você pode substituí-lo.`);lvDropBall();return}
  const tn=injSet(p);p.fit=40;say(`${esc(p.n)} sente e pede para sair: ${tn}. (${p.inj} dias fora)`,1);if(!fast&&M.pp)lvStretcher('u',p);
- if(!fast&&M.subs>0&&subBench().length){M.paused=true;M.injP=1;setTimeout(()=>{if(M&&M.on)subModal(true)},900)}}
+ if(!fast&&M.subs>0&&subBench().length){M.paused=true;M.injP=1;M.injW=1;setTimeout(()=>{if(M&&M.on)subModal(true)},900)}}
 function lvTrtBack(fast){const T=M.trt;if(!T)return;M.trt=null;if(M.xi[T.idx]!==null)return;const p=P(T.id);if(!p)return;M.xi[T.idx]=T.id;calcL();subUI();
  if(M.pp){const pp=M.pp['u'+T.idx];if(pp){pp.x=clamp(pp.x,10,90);pp.y=pp.y<50?-1.5:101.5}}if(!fast)say(`✅ Com autorização do árbitro ${esc(M.ref)}, ${esc(p.n)} volta ao campo.`)}
 /* árbitros: honestidade e qualidade variáveis */
@@ -5248,6 +5248,8 @@ EVT.brb={t:'Proposta suspeita',b:x=>`Um homem que se diz "amigo da arbitragem" l
  Y:x=>{const v=x.v||brbVal();if(G.cash<v){toast('Sem dinheiro em caixa, o esquema não foi para frente.');return''}G.cash-=v;fiAdd('out',v);G.brb={u:0,d:G.day};G.brbI={d:G.day+ri(25,120),p:.4};toast('Dinheiro entregue. O árbitro do próximo jogo está "acertado". Mas esse tipo de coisa costuma vazar...');return''},
  N:()=>{G.rep=clamp((G.rep||0)+2,0,100);G.fan=clamp(fanOf()+2,0,100);return`${G.coach} gravou a ligação e entregou à federação. A polícia abriu inquérito e a imprensa elogiou a postura do técnico.`}};
 
+/* v4.7.1: vigia do relógio da partida */
+setInterval(()=>{if(!M||!M.on||M.paused||M.lastT==null||M.tk>=M.tot)return;const md=document.querySelector('#modal');if(md&&!md.classList.contains('hide'))return;const lim=((M.hold||0)/lvSf())*1000+((M.q&&M.q.length)?25000:6000);if(Date.now()-M.lastT>lim){M.lastT=Date.now();console.warn('relógio religado');sched()}},2000);
 /* ---------- modais ---------- */
 function openModal(h,w){$('#mdl').innerHTML=h;$('#mdl').classList.toggle('wide',!!w);$('#modal').classList.remove('hide');$('#mdl').scrollTop=0;if(lang()!=='pt'||i18n.used)i18n($('#mdl'))}
 function closeModal(){$('#modal').classList.add('hide');if(G&&G.press&&!M&&!G.jobless)setTimeout(pressOpen,350)}
