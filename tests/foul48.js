@@ -1,0 +1,10 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1280,height:900}});
+await pg.addInitScript(()=>setInterval(()=>{const x=document.querySelector("#modal:not(.hide) [data-pq=\"-1\"]");if(x)x.click();const tg=document.querySelector("#modal:not(.hide)");if(tg&&/Guia rápido/.test(tg.textContent)){const c=tg.querySelector("[data-a=close]");c&&c.click()}},100));
+const errs=[];pg.on('pageerror',e=>errs.push(e.message));
+await pg.goto('file:///home/user/tb/index.html');await pg.click('#sGo');await pg.waitForTimeout(300);
+await pg.evaluate(()=>{const T=__T;let k=0;while(!T.curUF()&&k<200){k++;T.advance()}document.querySelector('#modal').classList.add('hide');startMatch(T.curUF())});
+await pg.waitForTimeout(2500);
+const r=await pg.evaluate(()=>{const M=__T.lvM();const out=[];for(let i=0;i<40;i++){M.q=[];M.hold=0;const mine=i%2===0;const ps=mine?M.xi.map(P).filter(Boolean):M.oxi.map(P);const p=ps.find(q=>q.pos==='ATA')||ps[5];lvFoulScene(mine,p);const b=M.q[0];if(b){const s=mine?'u':'o',ax=s==='u'?b.x:100-b.x;out.push([s,Math.round(ax),Math.round(b.y)])}}M.q=[];return out});
+const inOwn=r.filter(([s,ax,y])=>ax<18&&y>18&&y<82).length;console.log('n',r.length,'inOwnBox',inOwn,'avgDistFromOwnGoal(ATA)',Math.round(r.reduce((a,x)=>a+x[1],0)/r.length));
+console.log('ERR',errs);await b.close()})();
