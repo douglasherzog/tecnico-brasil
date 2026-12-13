@@ -1,0 +1,38 @@
+import sys,subprocess
+r=subprocess.run(['python3','/home/user/tb/patch45.py'],capture_output=True,text=True)
+if r.returncode: sys.exit('patch45 failed '+r.stdout+r.stderr)
+src=open('/home/user/tb/index.html',encoding='utf-8').read()
+def rep(old,new,cnt=1):
+    global src
+    n=src.count(old)
+    if n!=cnt: sys.exit(f'count {n} != {cnt} for: {old[:120]!r}')
+    src=src.replace(old,new)
+blk=open('/home/user/tb/block46.js',encoding='utf-8').read()
+rep(".fig{position:relative;",".subg{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0}@media(max-width:620px){.subg{grid-template-columns:1fr}}.subp{display:grid;grid-template-columns:1fr auto;gap:2px 8px;width:100%;text-align:left;margin:0 0 6px;padding:8px 10px;font-size:15px}.subp b{font-weight:700;white-space:normal}.subp span{font-size:13px;opacity:.8;align-self:center}.subp i{grid-column:1/3;display:block;height:4px;background:rgba(255,255,255,.12);border-radius:3px;overflow:hidden}.subp i em{display:block;height:100%}.subp.on{outline:2px solid var(--acc);background:rgba(255,255,255,.08)}\n.fig{position:relative;")
+rep('<div class="row2"><select id="mOut" aria-label="Sai"></select><select id="mIn" aria-label="Entra"></select></div>','<div class="row2" style="display:none"><select id="mOut" aria-label="Sai"></select><select id="mIn" aria-label="Entra"></select></div>')
+rep('<button id="mSub">Substituir (<span id="mSubN">5</span>)</button>','<button id="mSub" data-a="subopen">🔄 Fazer substituição (<span id="mSubN">5</span>)</button>')
+rep("mSub').addEventListener('click',()=>{const o=$('#mOut').value","mSub').addEventListener('click',()=>{return;const o=$('#mOut').value")
+rep("if(d.nzv){","if(d.so){SUBS.o=d.so;subModal();return}if(d.si){SUBS.i=d.si;subModal();return}if(d.nzv){")
+rep("if(a==='orep')oRep();","if(a==='orep')oRep();if(a==='subopen')subModal();if(a==='subok'){subDo(SUBS.o,SUBS.i);subClose()}if(a==='subsug'){const s=subSug();if(s)subDo(s.o,s.i);subClose()}if(a==='subx')subClose();")
+i=src.find('if(R()<.0025*k*injMul(M.xi)){');j=src.find("toast('Jogador machucado: faça a substituição')}}}",i)+len("toast('Jogador machucado: faça a substituição')}}}")
+assert i>0 and j>i
+src=src[:i]+"lvInjury(fast,k);"+src[j:]
+rep("if(M.riotMin&&M.min>=M.riotMin&&!M.riotD){","if(M.trt&&M.min>=M.trt.back)lvTrtBack(fast);if(M.riotMin&&M.min>=M.riotMin&&!M.riotD){")
+rep("function calcL(){const ru=xiRating","function calcL0(){const ru=xiRating")
+rep("M.riotMin=lvRiotRoll();","lvRefInit();M.riotMin=lvRiotRoll();")
+rep("const mine=R()<.5,ps=mine?M.xi.map(P).filter(Boolean):oPl(),p=ps.length?wpick(ps,q=>CW[q.pos]):null;if(p){const vs=pick(lvSide(mine?'o':'u'));M.S.fo[mine?0:1]++;if(fast||",
+    "const mine=R()<(M.refB?(M.refB==='u'?.5-.17*M.refK:.5+.17*M.refK):.5),ps=mine?M.xi.map(P).filter(Boolean):oPl(),p=ps.length?wpick(ps,q=>CW[q.pos]):null;if(p){const vs=pick(lvSide(mine?'o':'u'));M.S.fo[mine?0:1]++;if(fast||")
+rep("if(ld&&M.min>=68&&lvLong()&&R()<.16+.06*Math.abs(M.gu-M.go)){if(lvCatimba(ld))return}}","if(ld&&M.min>=68&&lvLong()&&R()<.16+.06*Math.abs(M.gu-M.go)){if(lvCatimba(ld))return}}if(lvLong()&&lvRefPol())return;")
+rep("function endMatch(){M.on=false;","function endMatch(){lvRefEnd();M.on=false;")
+rep("const TBV='4.5';","const TBV='4.6';")
+rep("TÉCNICO BRASIL · V4.5","TÉCNICO BRASIL · V4.6")
+rep(" G.v=44}"," if(G.v<45){news('Atualização v4.6 do jogo','Nova tela de substituição, com os nomes, o fôlego e os cartões de cada jogador e a sugestão do auxiliar. Lesão leve agora é atendida à beira do campo: o jogador volta com autorização do árbitro, ou você pode substituí-lo. Lesão grave obriga a troca. Os árbitros têm honestidade e qualidade diferentes: alguns são caseiros ou favorecem o time grande, criam lances polêmicos e podem acabar afastados por escândalo.')}\n G.v=45}")
+rep("G={v:44,","G={v:45,")
+rep("G.cdbEntry=1;G.v=44;","G.cdbEntry=1;G.v=45;")
+rep("<li><s>Expulso sai de campo,","<li><s>Substituição nova com sugestão do auxiliar, atendimento à beira do campo e árbitros com honestidade variável</s> — pronto na v4.6</li><li><s>Expulso sai de campo,")
+rep("lvM:()=>M,","lvM:()=>M,subModal,subSug,subDo,lvInjury,lvRefPol,refOf,")
+rep('/* ---------- modais ---------- */',blk+'\n/* ---------- modais ---------- */')
+rep("const lvF=(s,o)=>s.replace(/\\{(\\w)\\}/g,","const lvF=(s,o)=>s.replace(/\\{(\\w+)\\}/g,")
+rep("if(as&&as!==sh&&as.p.pos!=='GOL'&&R()<.5)return as;let L=scOut(s).filter(x=>x!==sh&&ps.includes(x.p.pos));if(!L.length)L=scOut(s).filter(x=>x!==sh);","if(as&&as.i!==sh.i&&as.p.pos!=='GOL'&&R()<.5)return as;let L=scOut(s).filter(x=>x.i!==sh.i&&ps.includes(x.p.pos));if(!L.length)L=scOut(s).filter(x=>x.i!==sh.i);")
+open('/home/user/tb/index.html','w',encoding='utf-8').write(src)
+print('ok46',len(src))

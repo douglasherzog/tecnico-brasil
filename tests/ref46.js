@@ -1,0 +1,13 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1280,height:900}});
+await pg.addInitScript(()=>setInterval(()=>{const x=document.querySelector("#modal:not(.hide) [data-pq=\"-1\"]");if(x)x.click();const tg=document.querySelector("#modal:not(.hide)");if(tg&&/Guia rápido/.test(tg.textContent)){const c=tg.querySelector("[data-a=close]");c&&c.click()}},100));
+const errs=[];pg.on('pageerror',e=>errs.push(e.message+(e.stack||'').slice(0,300)));
+await pg.goto('file:///home/user/tb/index.html');await pg.click('#sGo');await pg.waitForTimeout(300);
+await pg.evaluate(()=>{const T=__T;let k=0;while(!T.curUF()&&k<200){k++;T.advance()}document.querySelector('#modal').classList.add('hide');startMatch(T.curUF())});
+await pg.waitForTimeout(2500);
+const r=await pg.evaluate(()=>{const M=__T.lvM();M.refD.h=.1;M.refD.q=.3;M.refB='o';M.refK=.8;let n=0,txt=[];for(let i=0;i<300;i++){M.q=[];M.hold=0;if(lvRefPol()){n++;const t=M.q.map(b=>b.txt).filter(Boolean);if(t.length)txt.push(t.join(' | '))}}return {n,pol:M.refPol,ex:txt.slice(0,6)}});
+console.log(JSON.stringify(r,null,1));
+await pg.evaluate(()=>{const M=__T.lvM();M.q=[];M.hold=0});
+await pg.evaluate(()=>{const M=__T.lvM();M.spd=8});await pg.waitForTimeout(20000);
+console.log('min',await pg.evaluate(()=>__T.lvM().min));
+console.log('ERRORS',errs);await b.close()})();
