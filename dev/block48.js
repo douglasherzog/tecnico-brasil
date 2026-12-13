@@ -1,6 +1,8 @@
 /* ===== v4.8: substituição só com a bola parada, placa do quarto árbitro, cera na troca ===== */
 const subLeft=()=>M?M.subs-(M.subPend||[]).length-(M.subScn||[]).length:0;
-function subNum(team,id){const xi=team==='u'?M.xi:M.oxi,k=xi.indexOf(id);return k>=0?k+1:12+pH(id,5)%10}
+function subNum(team,id){const xi=team==='u'?M.xi:M.oxi,k=xi.indexOf(id);return shirtOf(id,team==='u'?1:0,k>=0?k:0)}
+/* número de camisa de cada jogador na partida (titulares 1-11, quem entra 12 em diante) */
+function shirtOf(id,u,n){if(!id||!M)return n+1;const S=M.shirt||(M.shirt={}),T=M.shirtT||(M.shirtT={});if(S[id])return S[id];const tm=u?'u':'o',used=new Set(Object.keys(S).filter(k=>T[k]===tm).map(k=>S[k]));let v=(M.tk||0)<1?n+1:0;if(!v||used.has(v)){v=12;while(used.has(v))v++}S[id]=v;T[id]=tm;return v}
 const subLead=team=>team==='u'?M.gu>M.go:M.go>M.gu;
 const ceraOk=team=>subLead(team)&&M.min>=75;
 /* troca do usuário: espera a bola parar */
@@ -12,7 +14,7 @@ function subDo(o,i){if(!M||!o||!i||subLeft()<=0)return;
 function subFlush(){if(!M)return;const L=(M.subPend||[]).concat(M.subScn||[]);M.subPend=[];M.subScn=[];if(!L.length)return;for(const x of L)subDo0(x.o,x.i,false)}
 /* troca do adversário */
 function oSubDo(out,id,cera){const k=M.oxi.indexOf(out);if(k<0||!P(id))return;const pp=M.pp&&M.pp['o'+k];
- if(pp){(M.offs=M.offs||[]).push({x:pp.x,y:pp.y,u:0,n:k,sk:pH(out,3)%6,ph:0,t:0,slow:cera?1:0});M.pp['o'+k]={x:clamp(pp.x,10,90),y:pp.y<50?-1.5:101.5,ph:0,st:0}}
+ if(pp){(M.offs=M.offs||[]).push({x:pp.x,y:pp.y,u:0,n:k,num:shirtOf(out,0,k),sk:pH(out,3)%6,ph:0,t:0,slow:cera?1:0});M.pp['o'+k]={x:clamp(pp.x,10,90),y:pp.y<50?-1.5:101.5,ph:0,st:0}}
  M.oxi[k]=id;if(M.oap[out])M.oap[out].b=M.min;M.oap[id]={a:M.min,b:90};say(`🔄 Substituição no ${esc(C(M.opp).n)}: sai ${esc(P(out).n)}, entra ${esc(P(id).n)}.`);calcL()}
 /* efeito da cera: acréscimo maior e jogo esfriado por uns minutos */
 function ceraFx(team){if(M.tk<90+M.st1&&M.st2<9){M.st2++;M.tot++}M.coolT={s:team,until:M.min+3};calcL()}

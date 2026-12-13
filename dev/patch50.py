@@ -8,7 +8,7 @@ def rep(old,new,cnt=1):
     if n!=cnt: sys.exit(f'count {n} != {cnt} for: {old[:120]!r}')
     src=src.replace(old,new)
 rep("function subDo(o,i){if(!M.subs||!o||!i)return;","function subDo0(o,i,cera){if(!M.subs||!o||!i)return;")
-rep("(M.offs=M.offs||[]).push({x:pp.x,y:pp.y,u:1,n:k,sk:pH(o,3)%6,ph:0,t:0});","(M.offs=M.offs||[]).push({x:pp.x,y:pp.y,u:1,n:k,sk:pH(o,3)%6,ph:0,t:0,slow:cera?1:0});")
+rep("(M.offs=M.offs||[]).push({x:pp.x,y:pp.y,u:1,n:k,sk:pH(o,3)%6,ph:0,t:0});","(M.offs=M.offs||[]).push({x:pp.x,y:pp.y,u:1,n:k,num:shirtOf(o,1,k),sk:pH(o,3)%6,ph:0,t:0,slow:cera?1:0});")
 rep("const subBench=()=>avail().filter(p=>!M.xi.includes(p.id)&&!(M.used||[]).includes(p.id)&&!(M.trt&&M.trt.id===p.id));","const subBench=()=>avail().filter(p=>!M.xi.includes(p.id)&&!(M.used||[]).includes(p.id)&&!(M.trt&&M.trt.id===p.id)&&!(M.subPend||[]).some(x=>x.i===p.id));")
 rep("const subField=()=>{const f=M.xi.map(P).filter(Boolean);","const subField=()=>{const f=M.xi.map(P).filter(p=>p&&!(M.subPend||[]).some(x=>x.o===p.id));")
 rep("function subSug(){if(!M||!M.subs)return null;","function subSug0(){if(!M||subLeft()<=0)return null;")
@@ -22,6 +22,9 @@ rep("for(const o of M.offs){o.t+=d;const ty=o.y<50?-5:105,dx=50-o.x,dy=ty-o.y,dd
 rep("o.ph+=d*6;if(o.t>14)o.done=1;\n  ctx.save();ctx.globalAlpha=Math.max(0,Math.min(1,(14-o.t)/2));","o.ph+=d*(o.slow?3:6);const tl=o.slow?24:14;if(o.t>tl)o.done=1;\n  ctx.save();ctx.globalAlpha=Math.max(0,Math.min(1,(tl-o.t)/2));")
 rep("sideDraw(px,py,W,Hh);benchDraw(px0,py0,W,Hh,T);","sideDraw(px,py,W,Hh);benchDraw(px0,py0,W,Hh,T);subBDraw(px0,py0,W);")
 rep("if(SUBS.wp==null){SUBS.wp=M.paused;","if(SUBS.wp==null){SUBS.wp=!!M.paused;")
+rep("u,n,k,nm:pl?pl.n:'',","u,n,k,num:shirtOf(id,u,n),nm:pl?pl.n:'',")
+rep("figDraw(px(o.x),py(o.y),r,{u:o.u,n:o.n,sk:o.sk,ph:o.ph}","figDraw(px(o.x),py(o.y),r,{u:o.u,n:o.n,num:o.num,sk:o.sk,ph:o.ph}",2)
+rep("const t=String(p.n+1);","const t=String(p.num||p.n+1);")
 # versão
 rep("const TBV='4.7.2';","const TBV='4.8';")
 rep("TÉCNICO BRASIL · V4.7.2","TÉCNICO BRASIL · V4.8")

@@ -119,7 +119,7 @@ body.day #match{color-scheme:dark;--bg:#0a1912;--pn:#10251b;--pn2:#163224;--ln:#
   <div class="spLed"><div>DA SÉRIE D À GLÓRIA · GAUCHÃO · COPA DO BRASIL · LIBERTADORES · CARREIRA PELO MUNDO · COPA DO MUNDO · PARTIDAS AO VIVO · DA SÉRIE D À GLÓRIA · GAUCHÃO · COPA DO BRASIL · LIBERTADORES · CARREIRA PELO MUNDO · COPA DO MUNDO · PARTIDAS AO VIVO · </div></div>
   <div class="spGo">Toque para entrar</div>
  </div>
- <div class="spV">TÉCNICO BRASIL · V4.8.1</div>
+ <div class="spV">TÉCNICO BRASIL · V4.9</div>
 </div>
 <section id="setup">
  <div class="hmTop"><div class="lg">TÉCNICO <b>BRASIL</b></div><div class="hmLang"><button class="sm on" data-lang="pt">PT</button><button class="sm" data-lang="en">EN</button><button class="sm" data-lang="es">ES</button></div></div>
@@ -557,7 +557,8 @@ function migrate(){if(!G.tr)G.tr=defTr();for(const p of G.pl){if(!p.at)mkAtt(p);
  if(G.v<45){news('Atualização v4.6 do jogo','Nova tela de substituição, com os nomes, o fôlego e os cartões de cada jogador e a sugestão do auxiliar. Lesão leve agora é atendida à beira do campo: o jogador volta com autorização do árbitro, ou você pode substituí-lo. Lesão grave obriga a troca. Os árbitros têm honestidade e qualidade diferentes: alguns são caseiros ou favorecem o time grande, criam lances polêmicos e podem acabar afastados por escândalo.')}
  if(G.v<46){news('Atualização v4.7 do jogo','Mais regras da FIFA em campo: bandeirinhas correndo na linha e levantando a bandeira no impedimento, VAR nas competições que têm o sistema (o árbitro vai ao monitor e faz o sinal da TV), lei da vantagem e bola ao chão. O banco de reservas, os técnicos e o quarto árbitro com a placa de acréscimos aparecem na beira do campo. Na aba Clube dá para investir na segurança do estádio. E cuidado com propostas suspeitas de gente que diz conhecer a arbitragem.')}
  if(G.v<47){news('Atualização v4.8 do jogo','Substituições agora só acontecem com a bola parada: o jogador fica pronto na beira do campo, o quarto árbitro levanta a placa com os números, quem sai caminha até a linha e quem entra corre para a posição. Time que está ganhando no fim usa a troca para fazer cera: o jogador sai bem devagar, a torcida vaia e o árbitro dá mais acréscimo.')}
- G.v=47}
+ if(G.v<48){news('Atualização v4.9 do jogo','Narração mais viva: frases curtas, pausas, tom que sobe nos lances de perigo e grito de gol com o nome do artilheiro e o placar. E o estádio ganhou vida: foguetes, bombas, cornetas, cantos da torcida, assovios, vaias, palmas, o "uhhh" do quase gol e o som da trave, mais fortes em clássicos e decisões.')}
+ G.v=48}
 
 let G=null;
 const C=id=>G.clubs[id];let PM=null,PMa=null,PMn=-1;
@@ -587,13 +588,13 @@ function face(p,s=64){const c=C(p.club)||C('USR');const hs=[`<path d="M18 22 Q32
 const COLS=['#d50000','#0057b8','#00843d','#151515','#f6c700','#ffffff','#7a1e3a','#4aa3df','#ff7a00','#5b2d8e'];
 let pc1='#00843d',pc2='#ffffff';
 function newGame(o){
- G={v:47,dif:1,ach:{},tutPend:1,ctl:1,spo:{},tro:[],trS:0,med:1,ld:{},fan:60,rivH:{},rep:10,fid:'U01',tr:defTr(),nid:1,year:2027,day:dt(2027,1,1),coach:o.coach,city:o.city,clubs:{},pl:[],inbox:[],q:[],res:[],hist:[],cash:900000,conf:65,tab:'inicio',ci:0,cal:[],mon:2027*12+1,tac:{f:'4-4-2',st:1,xi:[]},titles:[]};
+ G={v:48,dif:1,ach:{},tutPend:1,ctl:1,spo:{},tro:[],trS:0,med:1,ld:{},fan:60,rivH:{},rep:10,fid:'U01',tr:defTr(),nid:1,year:2027,day:dt(2027,1,1),coach:o.coach,city:o.city,clubs:{},pl:[],inbox:[],q:[],res:[],hist:[],cash:900000,conf:65,tab:'inicio',ci:0,cal:[],mon:2027*12+1,tac:{f:'4-4-2',st:1,xi:[]},titles:[]};
  for(const l of CLD.split('\n')){const [id,n,uf,c1,c2,r]=l.split('|');G.clubs[id]={id,n,sh:id,uf,c1,c2,r:+r}}
  G.clubs.USR={id:'USR',n:o.name,sh:o.short.toUpperCase(),uf:'RS',c1:o.c1,c2:o.c2,r:50,pat:+o.pat,tit:0};
  G.lg={A:L0.A.split(' '),B:L0.B.split(' '),C:L0.C.split(' '),A1:L0.A1.split(' '),A2:L0.A2.split(' ')};
  const nat=new Set([...G.lg.A,...G.lg.B,...G.lg.C]);
  G.dpool=Object.keys(G.clubs).filter(id=>id!=='USR'&&!nat.has(id)&&!['GRE','INT','JUV'].includes(id));
- G.div='D';G.dgrp=['USR','SJO','BRP','AZU','SJS','CIA'];G.cdbEntry=1;G.v=47;ythReset();G.aw=[];G.tx=[];initClubs();initForeign();initHolders();G.clubs.USR.pres='Presidente Osvaldo Kunz';G.clubs.USR.oid='U01';initCoaches();initFL();initNTs();euBoot(false);afBoot(false);G.jobs=[{id:'U01',n:o.name,y0:2027}];
+ G.div='D';G.dgrp=['USR','SJO','BRP','AZU','SJS','CIA'];G.cdbEntry=1;G.v=48;ythReset();G.aw=[];G.tx=[];initClubs();initForeign();initHolders();G.clubs.USR.pres='Presidente Osvaldo Kunz';G.clubs.USR.oid='U01';initCoaches();initFL();initNTs();euBoot(false);afBoot(false);G.jobs=[{id:'U01',n:o.name,y0:2027}];
  const plan={GOL:3,ZAG:4,LAT:4,VOL:3,MEI:5,ATA:5};
  for(const [pos,n] of Object.entries(plan))for(let i=0;i<n;i++){const p=mkP('USR',pos,48+(i<2?3:0));p.ct=2027+ri(0,2);G.pl.push(p)}
  autoXI();genMarket();updateAllR();
@@ -1030,7 +1031,7 @@ V.clube=()=>{const f=(G.fin||[]).slice(-6);return`${fiCard()}${careerCard()}${cl
  <h3 style="font-size:24px">Histórico</h3>${G.hist.map(h=>`<div><b>${h.y}</b><ul style="margin:4px 0 8px;padding-left:20px">${h.lines.map(l=>`<li>${esc(l)}</li>`).join('')}</ul></div>`).join('')||'<p class="mu">A primeira temporada está em andamento.</p>'}</div>
  <div class="card grid"><h3 style="font-size:24px">Salvar e levar para outro aparelho</h3><p class="mu" style="margin:0;font-size:15px">O jogo salva sozinho neste navegador. Para continuar no iPhone ou no notebook, copie o código e cole no outro aparelho.</p>
  <p class="mu" style="margin:0;font-size:13px">Tamanho do jogo salvo: ${Math.round(saveSz/1024)} KB${rawSz>saveSz?` (compactado de ${Math.round(rawSz/1024)} KB)`:''} de cerca de 5.000 KB disponíveis no navegador.</p><div class="btns"><button data-a="copy">Copiar código do jogo</button></div><textarea id="imp" rows="3" placeholder="Cole aqui um código para carregar" style="width:100%;background:#0c1f16;color:var(--ink);border:1px solid var(--ln);border-radius:10px;padding:8px;font:14px Barlow"></textarea><div class="btns"><button data-a="imp">Carregar código</button><button data-a="restart">Nova carreira</button></div>
- <h3 style="font-size:24px">Próximas fases do jogo</h3><ul style="margin:0;padding-left:20px;color:var(--mu)"><li><s>Treinos por setor e evolução durante o ano</s> — pronto</li><li><s>Elencos de todos os clubes, estatísticas, artilharia e prêmios</s> — pronto</li><li><s>Copa do Brasil e Série D completas, economia ajustada</s> — pronto</li><li><s>Libertadores, Sul-Americana, Recopa, Intercontinental e Mundial</s> — pronto</li><li><s>Carreira livre: reputação, propostas, demissão e Seleção Brasileira</s> — pronto</li><li><s>Substituição com a bola parada, placa do quarto árbitro e cera na troca</s> — pronto na v4.8</li><li><s>Impedimento com bandeira, VAR, lei da vantagem, banco de reservas, segurança do estádio e suborno</s> — pronto na v4.7</li><li><s>Substituição nova com sugestão do auxiliar, atendimento à beira do campo e árbitros com honestidade variável</s> — pronto na v4.6</li><li><s>Expulso sai de campo, maca, catimba, tumulto da torcida com punição e narração melhor</s> — pronto na v4.5</li><li><s>Saída de bola do meio-campo e intervalo no vestiário</s> — pronto na v4.4</li><li><s>A bola só anda quando um jogador encosta nela</s> — pronto na v4.3</li><li><s>Jogadas construídas: passes com trajetória, tabelas, cruzamentos e chutes de lugares que fazem sentido</s> — pronto na v4.2</li><li><s>Troca de lado no intervalo, faltas duras, cartões encenados e confusões</s> — pronto na v4.1</li><li><s>Partida mais real: bola parada encenada, dribles e campo com jogadores se movendo</s> — pronto na v4.0</li><li><s>Save na nuvem sem sobrescrever: versão do save, aviso de outro aparelho e escolha em conflito</s> — pronto na v3.9</li><li><s>Diário de bordo: erros anotados automaticamente e botão Relatar problema</s> — pronto na v3.8</li><li><s>Copas nacionais no exterior: FA Cup, Copa del Rey, Copa Argentina e mais 26</s> — pronto na v3.7</li><li><s>Estaduais de todo o Brasil: os 27 campeonatos, o do seu estado jogado de verdade</s> — pronto na v3.6</li><li><s>Abertura e tela inicial novas: estádio iluminado e carreiras salvas com um toque</s> — pronto na v3.5</li><li><s>Compartilhar: cartão de jogo, temporada, título e carreira, e ranking de amigos</s> — pronto na v3.4</li><li><s>Conquistas e objetivos de longo prazo: projeto da diretoria, sonhos e legado</s> — pronto na v3.3</li><li><s>Narração e som: estilos de narrador, voz, bumbo e apitos</s> — pronto na v3.2</li><li><s>Editor de elenco e clubes, com pacote para outras carreiras</s> — pronto na v3.1</li><li><s>Competições mais completas: Copa FGF, Recopa Gaúcha, Supercopa e galeria de campeões</s> — pronto na v3.0</li><li><s>Finanças do clube: a diretoria decide, o técnico opina</s> — pronto na v2.9</li><li><s>Estatísticas e inteligência: análise do time, xG, forma e relatório do adversário</s> — pronto na v2.8</li><li><s>Qualidade: exportar a carreira, dificuldade e idiomas</s> — pronto na v2.7</li><li><s>Modos extras: desafios, conquistas e vários técnicos no aparelho</s> — pronto na v2.6</li><li><s>Eventos: pré-temporada, crises, prêmios do mês e homenagens</s> — pronto na v2.5</li><li><s>Vida do técnico: contrato, multa, presidente, auxiliar e cursos</s> — pronto na v2.4</li><li><s>Partida visual: câmera de TV, uniformes, torcida e comemorações</s> — pronto na v2.3</li><li><s>Mercado: negociação, cláusulas, empréstimo com opção e dia do fechamento</s> — pronto na v2.2</li><li><s>Elenco com personalidade: líderes, panelinhas, vaidades e agentes</s> — pronto na v2.1</li><li><s>Mundo vivo: notícias, boatos, redes da torcida e manchetes</s> — pronto na v2.0</li><li><s>Guia rápido, som de torcida, modo dia/noturno e transmissão das seleções</s> — pronto na v1.9</li><li><s>Memória: linha do tempo, recordes, hall da fama e melhor do mundo</s> — pronto na v1.8</li><li><s>Estádio, CT, patrocínios e sala de troféus</s> — pronto na v1.7</li><li><s>Lesões, carga de jogos, rodízio e departamento médico</s> — pronto na v1.6</li><li><s>Categorias de base, olheiros e revelações</s> — pronto na v1.5</li><li><s>Prancheta tática com instruções e bola parada</s> — pronto na v1.4</li><li><s>Rivalidades e clássicos</s> — pronto na v1.3</li><li><s>Imprensa, torcida e vestiário</s> — pronto na v1.2</li><li><s>Partida ao vivo com lances detalhados e estatísticas</s> — pronto na v1.1</li><li><s>Copa do Mundo de 48 seleções</s> — pronto na v1.0</li><li><s>Ásia, África e Oceania: ligas, copas e seleções</s> — pronto na v0.9</li><li><s>Europa: ligas, copas da UEFA e seleções</s> — pronto na v0.8</li><li><s>Américas: ligas, copas e seleções (Eliminatórias, Copa América, Copa Ouro)</s> — pronto</li><li>Europa, Ásia, África e Oceania com ligas e copas reais</li><li>Copa do Mundo com 48 seleções</li><li>Seleções do mundo: Eliminatórias, Copa América, Eurocopa, Liga das Nações e Copa do Mundo</li></ul></div></div>`};
+ <h3 style="font-size:24px">Próximas fases do jogo</h3><ul style="margin:0;padding-left:20px;color:var(--mu)"><li><s>Treinos por setor e evolução durante o ano</s> — pronto</li><li><s>Elencos de todos os clubes, estatísticas, artilharia e prêmios</s> — pronto</li><li><s>Copa do Brasil e Série D completas, economia ajustada</s> — pronto</li><li><s>Libertadores, Sul-Americana, Recopa, Intercontinental e Mundial</s> — pronto</li><li><s>Carreira livre: reputação, propostas, demissão e Seleção Brasileira</s> — pronto</li><li><s>Narração mais viva e sons de estádio (foguetes, bombas, cantos, assovios)</s> — pronto na v4.9</li><li><s>Substituição com a bola parada, placa do quarto árbitro e cera na troca</s> — pronto na v4.8</li><li><s>Impedimento com bandeira, VAR, lei da vantagem, banco de reservas, segurança do estádio e suborno</s> — pronto na v4.7</li><li><s>Substituição nova com sugestão do auxiliar, atendimento à beira do campo e árbitros com honestidade variável</s> — pronto na v4.6</li><li><s>Expulso sai de campo, maca, catimba, tumulto da torcida com punição e narração melhor</s> — pronto na v4.5</li><li><s>Saída de bola do meio-campo e intervalo no vestiário</s> — pronto na v4.4</li><li><s>A bola só anda quando um jogador encosta nela</s> — pronto na v4.3</li><li><s>Jogadas construídas: passes com trajetória, tabelas, cruzamentos e chutes de lugares que fazem sentido</s> — pronto na v4.2</li><li><s>Troca de lado no intervalo, faltas duras, cartões encenados e confusões</s> — pronto na v4.1</li><li><s>Partida mais real: bola parada encenada, dribles e campo com jogadores se movendo</s> — pronto na v4.0</li><li><s>Save na nuvem sem sobrescrever: versão do save, aviso de outro aparelho e escolha em conflito</s> — pronto na v3.9</li><li><s>Diário de bordo: erros anotados automaticamente e botão Relatar problema</s> — pronto na v3.8</li><li><s>Copas nacionais no exterior: FA Cup, Copa del Rey, Copa Argentina e mais 26</s> — pronto na v3.7</li><li><s>Estaduais de todo o Brasil: os 27 campeonatos, o do seu estado jogado de verdade</s> — pronto na v3.6</li><li><s>Abertura e tela inicial novas: estádio iluminado e carreiras salvas com um toque</s> — pronto na v3.5</li><li><s>Compartilhar: cartão de jogo, temporada, título e carreira, e ranking de amigos</s> — pronto na v3.4</li><li><s>Conquistas e objetivos de longo prazo: projeto da diretoria, sonhos e legado</s> — pronto na v3.3</li><li><s>Narração e som: estilos de narrador, voz, bumbo e apitos</s> — pronto na v3.2</li><li><s>Editor de elenco e clubes, com pacote para outras carreiras</s> — pronto na v3.1</li><li><s>Competições mais completas: Copa FGF, Recopa Gaúcha, Supercopa e galeria de campeões</s> — pronto na v3.0</li><li><s>Finanças do clube: a diretoria decide, o técnico opina</s> — pronto na v2.9</li><li><s>Estatísticas e inteligência: análise do time, xG, forma e relatório do adversário</s> — pronto na v2.8</li><li><s>Qualidade: exportar a carreira, dificuldade e idiomas</s> — pronto na v2.7</li><li><s>Modos extras: desafios, conquistas e vários técnicos no aparelho</s> — pronto na v2.6</li><li><s>Eventos: pré-temporada, crises, prêmios do mês e homenagens</s> — pronto na v2.5</li><li><s>Vida do técnico: contrato, multa, presidente, auxiliar e cursos</s> — pronto na v2.4</li><li><s>Partida visual: câmera de TV, uniformes, torcida e comemorações</s> — pronto na v2.3</li><li><s>Mercado: negociação, cláusulas, empréstimo com opção e dia do fechamento</s> — pronto na v2.2</li><li><s>Elenco com personalidade: líderes, panelinhas, vaidades e agentes</s> — pronto na v2.1</li><li><s>Mundo vivo: notícias, boatos, redes da torcida e manchetes</s> — pronto na v2.0</li><li><s>Guia rápido, som de torcida, modo dia/noturno e transmissão das seleções</s> — pronto na v1.9</li><li><s>Memória: linha do tempo, recordes, hall da fama e melhor do mundo</s> — pronto na v1.8</li><li><s>Estádio, CT, patrocínios e sala de troféus</s> — pronto na v1.7</li><li><s>Lesões, carga de jogos, rodízio e departamento médico</s> — pronto na v1.6</li><li><s>Categorias de base, olheiros e revelações</s> — pronto na v1.5</li><li><s>Prancheta tática com instruções e bola parada</s> — pronto na v1.4</li><li><s>Rivalidades e clássicos</s> — pronto na v1.3</li><li><s>Imprensa, torcida e vestiário</s> — pronto na v1.2</li><li><s>Partida ao vivo com lances detalhados e estatísticas</s> — pronto na v1.1</li><li><s>Copa do Mundo de 48 seleções</s> — pronto na v1.0</li><li><s>Ásia, África e Oceania: ligas, copas e seleções</s> — pronto na v0.9</li><li><s>Europa: ligas, copas da UEFA e seleções</s> — pronto na v0.8</li><li><s>Américas: ligas, copas e seleções (Eliminatórias, Copa América, Copa Ouro)</s> — pronto</li><li>Europa, Ásia, África e Oceania com ligas e copas reais</li><li>Copa do Mundo com 48 seleções</li><li>Seleções do mundo: Eliminatórias, Copa América, Eurocopa, Liga das Nações e Copa do Mundo</li></ul></div></div>`};
 
 const evo=p=>{const d=p.ovr-(p.hi&&p.hi.length?p.hi[p.hi.length-1]:p.ovr);return d>0?`<span class="up">▲${d}</span>`:d<0?`<span class="dn">▼${-d}</span>`:'<span class="mu">–</span>'};
 const indN=()=>Object.keys(G.tr.ind).filter(id=>{const p=P(id);return p&&p.club==='USR'}).length;
@@ -3416,8 +3417,8 @@ function sndSwell(v,dur){if(!SN)return;const t=AC.currentTime,g=SN.g.gain;g.canc
 function sndWhistle(n){if(!AC||!SN)return;try{for(let k=0;k<n;k++){const t=AC.currentTime+k*.45,last=k===n-1,o=AC.createOscillator(),g=AC.createGain(),lfo=AC.createOscillator(),lg=AC.createGain();
  o.type='sine';o.frequency.value=2900;lfo.frequency.value=38;lg.gain.value=110;lfo.connect(lg).connect(o.frequency);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.1*nzV(),t+.03);g.gain.setValueAtTime(.1*nzV(),t+(last?.6:.25));g.gain.linearRampToValueAtTime(0,t+(last?.7:.3));
  o.connect(g).connect(AC.destination);o.start(t);lfo.start(t);o.stop(t+.8);lfo.stop(t+.8)}}catch(e){}}
-function sndStop(){nzStop();nzStopV();if(SN&&AC){const t=AC.currentTime,s=SN.src;SN.g.gain.cancelScheduledValues(t);SN.g.gain.setValueAtTime(SN.g.gain.value,t);SN.g.gain.linearRampToValueAtTime(0,t+.8);setTimeout(()=>{try{s.stop()}catch(e){}},1000)}SN=null}
-function sndEv(t,g){if(!SN)return;const now=Date.now();if(now-(sndEv.l||0)<220)return;sndEv.l=now;
+function sndStop(){nzStop();if(SFXA){clearInterval(SFXA);SFXA=null}nzStopV();if(SN&&AC){const t=AC.currentTime,s=SN.src;SN.g.gain.cancelScheduledValues(t);SN.g.gain.setValueAtTime(SN.g.gain.value,t);SN.g.gain.linearRampToValueAtTime(0,t+.8);setTimeout(()=>{try{s.stop()}catch(e){}},1000)}SN=null}
+function sndEv0(t,g){if(!SN)return;const now=Date.now();if(now-(sndEv.l||0)<220)return;sndEv.l=now;
  if(g&&/GOL/.test(t))sndSwell(.8,4.5);else if(/TRAVE|DEFENDE|defesa|raspando|por cima|isola|PÊNALTI|EXPULSO/.test(t))sndSwell(.42,1.8);
  if(/Bola rolando|Começa o segundo tempo|Cartão amarelo|EXPULSO/.test(t))sndWhistle(1);if(/Fim de jogo/.test(t))sndWhistle(3)}
 function sndLbl(){nzLbl();const b=$('#mSnd');if(b)b.textContent=sndOn()?'🔊 Som da torcida: ligado':'🔈 Som da torcida: desligado'}
@@ -3668,7 +3669,7 @@ function kitDraw(X,Y,r,p,uc){const gk=!p.n;let c1,c2,pt;if(p.u){c1=gk?'#ffd35a':
  ctx.save();ctx.beginPath();ctx.arc(X,Y,r,0,7);ctx.fillStyle=c1;ctx.fill();ctx.clip();ctx.fillStyle=c2;
  if(pt===1){const w=r*.42;ctx.fillRect(X-r*.75,Y-r,w,r*2);ctx.fillRect(X+r*.33,Y-r,w,r*2)}else if(pt===2){ctx.fillRect(X-r,Y-r*.28,r*2,r*.56)}else if(pt===0){ctx.beginPath();ctx.moveTo(X-r,Y-r*.4);ctx.lineTo(X-r*.4,Y-r);ctx.lineTo(X+r,Y+r*.4);ctx.lineTo(X+r*.4,Y+r);ctx.closePath();ctx.fill()}
  ctx.restore();ctx.lineWidth=Math.max(1.5,r*.22);ctx.strokeStyle='rgba(0,0,0,.55)';ctx.beginPath();ctx.arc(X,Y,r,0,7);ctx.stroke();
- if(r*camZ()>=7){ctx.font=`800 ${Math.round(r*1.05)}px "Barlow Condensed"`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineWidth=Math.max(2,r*.3);ctx.strokeStyle='rgba(0,0,0,.7)';ctx.fillStyle='#fff';const t=String(p.n+1);ctx.strokeText(t,X,Y+.5);ctx.fillText(t,X,Y+.5);ctx.textBaseline='alphabetic'}}
+ if(r*camZ()>=7){ctx.font=`800 ${Math.round(r*1.05)}px "Barlow Condensed"`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineWidth=Math.max(2,r*.3);ctx.strokeStyle='rgba(0,0,0,.7)';ctx.fillStyle='#fff';const t=String(p.num||p.n+1);ctx.strokeText(t,X,Y+.5);ctx.fillText(t,X,Y+.5);ctx.textBaseline='alphabetic'}}
 /* arquibancada */
 function crowdMk(W){const hc=C(M.f.h),ac=C(M.f.a),n=Math.ceil(W/4.2),dens=clamp(.45+fanOf()/150+(M.clT?.2:0)+(M.f.h==='USR'?.1:0),.35,1),seats=[];
  for(const top of[1,0])for(let row=0;row<2;row++)for(let i=0;i<n;i++){if(R()>dens)continue;const x=(i+(row?.5:0))/n,away=x>.84;const c=away?(R()<.6?ac.c1:ac.c2):(R()<.62?hc.c1:hc.c2);seats.push({x,top,row,c,ph:R()*6.3,fl:!away&&M.clT&&R()<.02})}M.crowd={W,seats}}
@@ -4191,7 +4192,7 @@ function nzSpeak0(t,big){const n=nzD();if(!n.v||!nzOk())return;const imp=big||NZ
  const txt=nzClean(t);if(!txt)return;try{const u=new SpeechSynthesisUtterance(txt),v=nzVoice();u.lang='pt-BR';if(v)u.voice=v;u.rate=(n.st==='rad'?1.25:n.st==='mod'?1:1.08)*(fast?1.2:1);u.pitch=big?1.25:1;u.volume=Math.min(1,.8*nzV());speechSynthesis.speak(u)}catch(e){}}
 function nzStopV(){try{if(nzOk())speechSynthesis.cancel()}catch(e){}}
 /* frases do narrador no texto da partida e na voz */
-function nzAfterSay(t,g,sayF){if(!t||String(t).startsWith('🎙️'))return;const n=nzD(),st=n.st||'cla';
+function nzAfterSay0(t,g,sayF){if(!t||String(t).startsWith('🎙️'))return;const n=nzD(),st=n.st||'cla';
  if(g&&/GOL/.test(t)){const ph=R()<.7?pick(NZG[st]):'';nzSpeak((st==='rad'?'Goooooool! ':'Gooool! ')+(ph?ph+' ':'')+nzClean(t),true);if(ph)sayF(`🎙️ ${ph}`,0,1);return}
  if(/TRAVE|raspando|por cima|Quase|quase/.test(t)&&R()<.35){nzSpeak(t);sayF(`🎙️ ${pick(NZQ[st])}`,0,1);return}
  nzSpeak(t)}
@@ -4555,7 +4556,7 @@ ACH.push(['e2t','🗺️','Rei do estado','Ganhar um estadual fora do Rio Grande
 Object.assign(ACHP,{e2t:20,ncup:30});
 
 /* ---------- v3.8 diário de bordo ---------- */
-const TBV='4.8.1';
+const TBV='4.9';
 const DG={db:null,ses:'s'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),e:[],seen:{},tm:0,busy:false,dirty:false,t0:new Date().toISOString()};
 try{if(window.claude&&claude.use)claude.use('db').then(x=>{DG.db=x;if(DG.e.length)dgSched()},()=>{DG.db=null})}catch(e){}
 function dgCtx(){try{if(!G||!G.clubs)return{v:TBV,tela:'inicial'};return{v:TBV,tab:G.tab||'',data:`${fd(G.day)}/${G.year}`,clube:G.clubs.USR?G.clubs.USR.n:'',div:G.div||'',jl:!!G.jobless,gv:G.v}}catch(e){return{v:TBV}}}
@@ -4786,7 +4787,7 @@ function lvChance(s,fast){if(fast||!M.pp)return lvChance1(s,fast);const si=s==='
  lvShot(s,kind==='var'?'gol':kind,kind==='var'?`${o.n} recebe em profundidade e marca!`:line,kind==='trave'||kind==='var',null,{pat});if(abs.length)lvB({lay:null,d:.05});if(kind==='var')lvQ(lvVarAfterGoal(s,sh));
  if(corner){if(lvLong()){const q=R();lvQ(lvCornerScene(s,q<.55?'cort':q<.8?'gk':'fora'))}else lvB({x:s==='u'?100:0,y:R()<.5?0:100,d:.5,txt:`Escanteio para o ${o.t}.`})}}
 /* gols: o motor já decidiu; aqui escolhemos como encenar */
-function lvGoal(s,p,a,fast){const q0=M.q?M.q.length:0,G1=lvGoal1(s,p,a,fast);M.gsc=null;if(fast||!M.pp)return G1;const sh=G1.sh,as=a?lvOf(s,a.id):null;
+function lvGoal3(s,p,a,fast){const q0=M.q?M.q.length:0,G1=lvGoal1(s,p,a,fast);M.gsc=null;if(fast||!M.pp)return G1;const sh=G1.sh,as=a?lvOf(s,a.id):null;
  if(G1.kind==='pen'){M.gsc={k:'pen',s,sh,lines:G1.lines.slice()};return G1}
  if(G1.kind==='fk'){M.gsc={k:'fk',s,sh,lines:G1.lines.slice()};return G1}
  if(G1.kind==='cab'&&sh.i>-1){M.q.length=q0;const q=R(),k=q<.45?'corner':'cross',bic=R()<.08,vol=!bic&&k==='cross'&&R()<.2;const o={n:lvN(sh),a:lvN(as||pick(lvBy(s,['MEI','LAT'])))};
@@ -4858,7 +4859,7 @@ function draw0(T,d){const W=cv.clientWidth,Hh=cv.clientHeight;if(!W)return;const
  if(!lay&&!cl&&!M.q.length){for(const u of['u','o']){const keys=Object.keys(tg).filter(k=>k[0]===u&&k!==u+'0').sort((a,b)=>Math.hypot(tg[a].x-bx0,tg[a].y-by0)-Math.hypot(tg[b].x-bx0,tg[b].y-by0));const def=(u==='u')!==(M.pos==='u');keys.slice(0,def?2:1).forEach((k,j)=>{const t=tg[k];t.x+=(bx0-t.x)*(def?.75-j*.3:.5);t.y+=(by0-t.y)*(def?.75-j*.3:.5)})}}
  const pts=[];for(const k in M.pp){const pp=M.pp[k],u=k[0]==='u'?1:0,n=+k.slice(1);if(u&&M.xi[n]===null)continue;if(!u&&n>=M.oxi.length)continue;let t=tg[k]||pp,v=10;const o=(M.str&&M.str.k===k&&M.str.ph===0?{x:M.str.x,y:M.str.y,v:30}:null)||(M.gate&&M.gate.k===k?M.gate:null)||cl&&cl[k]||lay&&lay[k];if(o){t=o;v=o.v||16}
   const dx=t.x-pp.x,dy=t.y-pp.y,dd=Math.hypot(dx,dy),mx=v*sf*d;if(dd>mx){pp.x+=dx/dd*mx;pp.y+=dy/dd*mx}else{pp.x=t.x;pp.y=t.y}const mv=clamp(Math.min(dd,mx)/(d||1)/12,0,1);pp.mv=(pp.mv||0)+(mv-(pp.mv||0))*Math.min(1,d*8);pp.ph+=d*(4+pp.mv*14)*sf;if(Math.abs(dx)>.05)pp.fc=dx>0?1:-1;
-  const id=u?M.xi[n]:M.oxi[n],pl=id&&P(id);if(M.str&&M.str.id===id&&M.str.ph>0)continue;pts.push({x:pp.x+(pp.mv<.2?Math.sin(T*1.3+n)*.35:0)+(M.shk&&M.shk.includes(k)?Math.sin(T*23+n*3)*.55:0),y:pp.y+(pp.mv<.2?Math.cos(T*1.1+n*2)*.35:0),u,n,k,nm:pl?pl.n:'',sk:pl?pH(pl.id,3)%6:n%6,ph:pp.ph,mv:pp.mv,fc:pp.fc||(u?1:-1),thr:M.thr===k,down:!!(M.down&&M.down[k])||!!(M.str&&M.str.id===id),bub:M.bub&&M.bub[k]})}
+  const id=u?M.xi[n]:M.oxi[n],pl=id&&P(id);if(M.str&&M.str.id===id&&M.str.ph>0)continue;pts.push({x:pp.x+(pp.mv<.2?Math.sin(T*1.3+n)*.35:0)+(M.shk&&M.shk.includes(k)?Math.sin(T*23+n*3)*.55:0),y:pp.y+(pp.mv<.2?Math.cos(T*1.1+n*2)*.35:0),u,n,k,num:shirtOf(id,u,n),nm:pl?pl.n:'',sk:pl?pH(pl.id,3)%6:n%6,ph:pp.ph,mv:pp.mv,fc:pp.fc||(u?1:-1),thr:M.thr===k,down:!!(M.down&&M.down[k])||!!(M.str&&M.str.id===id),bub:M.bub&&M.bub[k]})}
  if(!mBeat(pts,d)){passT-=d;let ic=M.icar&&pts.find(p=>p.k===M.icar&&!p.down);const nearOf=(me,gk)=>{let bd=1e9,q=null;for(const p of pts){if(p.u!==me||p.down||(!gk&&p.n===0))continue;const dd=Math.hypot(p.x-M.ball.x,p.y-M.ball.y);if(dd<bd){bd=dd;q=p}}return q};
   if(!ic&&!M.bf&&M.flash<=0){ic=nearOf(M.pos==='u'?1:0,1);if(ic){M.icar=ic.k;M.ihold=0}}
   let near=false;if(ic&&!M.bf&&M.flash<=0){const dd=Math.hypot(ic.x-M.ball.x,ic.y-M.ball.y);if(dd>1.6&&!M.ihold){M.gate={k:ic.k,x:M.ball.x,y:M.ball.y,v:24};M.car=ic;M.carN=''}else{M.ihold=1;M.gate=null;near=true;M.ball.tx=ic.x+ic.fc*.6;M.ball.ty=ic.y+.3;M.bsp=16;M.car=ic;M.carN=''}}
@@ -4900,7 +4901,7 @@ const BUB=['!!','#@$%!','?!','!!!','&%#!'];
 function lvHeat(){return(M.clT?1:0)+(M.f&&M.f.fin?.6:0)+(M.f&&M.f.first?.4:0)+(M.min>70&&Math.abs(M.gu-M.go)<=1?.3:0)}
 function lvCap(s){if(s==='u'){const c=G.capt&&lvOf('u',G.capt);if(c)return c}return lvSide(s).slice().sort((a,b)=>b.p.ovr-a.p.ovr)[0]}
 function lvCard(mine,p,dr){M.cap=[];card(mine,p,dr);const c=M.cap;M.cap=null;c.forEach(x=>say(x[0],x[1]));const e=M.ev[M.ev.length-1];return e&&e.p===p.id&&(e.t==='r'||e.t==='y')?e.t:null}
-function lvOff(s,x,p){const pp=M.pp&&M.pp[scK(s,x.i)];if(!pp)return;M.off={x:pp.x,y:pp.y,u:s==='u'?1:0,n:x.i,sk:pH(p.id,3)%6,ph:0,t:0};
+function lvOff(s,x,p){const pp=M.pp&&M.pp[scK(s,x.i)];if(!pp)return;M.off={x:pp.x,y:pp.y,u:s==='u'?1:0,n:x.i,num:shirtOf(p.id,s==='u'?1:0,x.i),sk:pH(p.id,3)%6,ph:0,t:0};
  if(s==='o'){const k=x.i;for(let n=k;n<10;n++)M.pp['o'+n]=M.pp['o'+(n+1)]||M.pp['o'+n];delete M.pp['o10']}}
 function lvShowCard(c,mine,p,x){const s=mine?'u':'o';const k=M.oxi.indexOf(p.id),pre=x&&M.pp[scK(s,x.i)]?Object.assign({},M.pp[scK(s,x.i)]):null;const t=lvCard(mine,p,c==='rd'?true:c==='y'?false:undefined);
  M.cardShow={c:t==='r'?'r':'y',t:0};M.lb={txt:t==='r'?'EXPULSO!':'CARTÃO AMARELO',t:0,g:t==='r'};if(typeof sndWhistle==='function')sndWhistle(1);
@@ -4942,7 +4943,7 @@ function cardDraw(px,py,r,d){const c=M.cardShow;if(!c)return;c.t+=d;if(c.t>2.2){
  ctx.strokeStyle=SKN4[2];ctx.lineWidth=Math.max(1.5,r*.3);ctx.lineCap='round';ctx.beginPath();ctx.moveTo(X+r*.6,Y-r*.4);ctx.lineTo(X+r*.4,cy+h*.5);ctx.stroke();
  ctx.save();ctx.translate(X+r*.4,cy);ctx.rotate(-.12);ctx.shadowColor=c.c==='r'?'rgba(255,40,40,.9)':'rgba(255,220,40,.9)';ctx.shadowBlur=r*2*(1+Math.sin(c.t*12)*.3);ctx.fillStyle=c.c==='r'?'#e11d1d':'#ffd400';ctx.fillRect(-w/2,-h/2,w,h);ctx.shadowBlur=0;ctx.strokeStyle='rgba(0,0,0,.5)';ctx.lineWidth=1;ctx.strokeRect(-w/2,-h/2,w,h);ctx.restore()}
 function offDraw(px,py,r,uc,d,T){const o=M.off;if(!o)return;o.t+=d;const ty=o.y<50?-4:104,dx=50-o.x,dy=ty-o.y,dd=Math.hypot(dx,dy),mx=3.2*lvSf()*d;if(dd>mx){o.x+=dx/dd*mx;o.y+=dy/dd*mx}o.ph+=d*6;if(o.t>9||dd<1){M.off=null;return}
- ctx.save();ctx.globalAlpha=Math.min(1,(9-o.t)/2);figDraw(px(o.x),py(o.y),r,{u:o.u,n:o.n,sk:o.sk,ph:o.ph},uc,T,.5,1);ctx.restore()}
+ ctx.save();ctx.globalAlpha=Math.min(1,(9-o.t)/2);figDraw(px(o.x),py(o.y),r,{u:o.u,n:o.n,num:o.num,sk:o.sk,ph:o.ph},uc,T,.5,1);ctx.restore()}
 function sideDraw(px,py,W,Hh){const uc=C('USR'),oc=C(M.opp);const lab=(x,c,sh,att)=>{const X=px(x),toR=px(att)>X;ctx.save();ctx.globalAlpha=.24;ctx.font=`800 ${Math.round(W*.085)}px "Barlow Condensed"`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineWidth=Math.max(2,W*.004);ctx.strokeStyle='rgba(255,255,255,.8)';ctx.strokeText(toR?`${sh} ▶`:`◀ ${sh}`,X,py(50));ctx.fillStyle=c;ctx.fillText(toR?`${sh} ▶`:`◀ ${sh}`,X,py(50));ctx.restore()};
  lab(25,uc.c1==='#ffffff'?uc.c2:uc.c1,uc.sh,100);lab(75,M.oc,oc?oc.sh:'',0);
  const gl=(x,c)=>{ctx.fillStyle=c;ctx.globalAlpha=.55;const X=px(x),w=Math.max(3,W*.006);ctx.fillRect(X-w/2,py(44.6),w,py(55.4)-py(44.6));ctx.globalAlpha=1};gl(-.6,uc.c1);gl(100.6,M.oc)}
@@ -5025,10 +5026,10 @@ function lvGoalOut(s,name,lines,fast){lvGoalOut2(s,name,lines,fast);if(!fast&&M.
 function card(mine,pp,dr){const ux=M.xi.slice(),ox=M.oxi.slice();card1(mine,pp,dr);if(!M.pp)return;
  for(let i=0;i<ux.length;i++)if(ux[i]&&M.xi[i]===null)lvOffK('u',i,ux[i]);
  for(let i=0;i<ox.length;i++)if(!M.oxi.includes(ox[i])){lvOffK('o',i,ox[i]);break}}
-function lvOffK(s,i,id){const k=s+i,pp=M.pp[k];if(!pp)return;const p=P(id);(M.offs=M.offs||[]).push({x:pp.x,y:pp.y,u:s==='u'?1:0,n:i,sk:pH(id,3)%6,ph:0,t:0});
+function lvOffK(s,i,id){const k=s+i,pp=M.pp[k];if(!pp)return;const p=P(id);(M.offs=M.offs||[]).push({x:pp.x,y:pp.y,u:s==='u'?1:0,n:i,num:shirtOf(id,s==='u'?1:0,i),sk:pH(id,3)%6,ph:0,t:0});
  if(s==='o'){for(let n=i;n<10;n++)M.pp['o'+n]=M.pp['o'+(n+1)]||M.pp['o'+n];delete M.pp['o10']}else{pp.x=-50;pp.y=-50}}
 function offDraw2(px,py,r,uc,d,T){if(!M.offs||!M.offs.length)return;for(const o of M.offs){o.t+=d;const ty=o.y<50?-5:105,dx=50-o.x,dy=ty-o.y,dd=Math.hypot(dx,dy),mx=(o.slow?1.5:3.2)*lvSf()*d;if(dd>mx){o.x+=dx/dd*mx;o.y+=dy/dd*mx}else o.done=1;o.ph+=d*(o.slow?3:6);const tl=o.slow?24:14;if(o.t>tl)o.done=1;
-  ctx.save();ctx.globalAlpha=Math.max(0,Math.min(1,(tl-o.t)/2));figDraw(px(o.x),py(o.y),r,{u:o.u,n:o.n,sk:o.sk,ph:o.ph},uc,T,.5,1);ctx.restore()}M.offs=M.offs.filter(o=>!o.done)}
+  ctx.save();ctx.globalAlpha=Math.max(0,Math.min(1,(tl-o.t)/2));figDraw(px(o.x),py(o.y),r,{u:o.u,n:o.n,num:o.num,sk:o.sk,ph:o.ph},uc,T,.5,1);ctx.restore()}M.offs=M.offs.filter(o=>!o.done)}
 /* maca */
 function lvStretcher(s,p){const x=lvOf(s,p.id);if(!x||!M.pp)return;const k=scK(s,x.i),pp=M.pp[k];if(!pp)return;const my=pp.y<50?-3:103;M.str={k,id:p.id,x:pp.x,y:pp.y,sx:clamp(pp.x,10,90),sy:my,mx:clamp(pp.x,10,90),my,ph:0,t:0,sk:pH(p.id,3)%6,u:s==='u'?1:0,n:x.i};
  setTimeout(()=>{if(M&&M.str)say('A maca entra em campo para levar o jogador.')},700)}
@@ -5089,7 +5090,7 @@ function nzGaucho(s,big){if(R()<(big?.75:.28))s=pick(NZGA)+s.charAt(0).toLowerCa
 function nzVoice(){if(!nzOk())return null;const vs=speechSynthesis.getVoices()||[],n=G&&G.nar;if(n&&n.vn){const v=vs.find(v=>v.name===n.vn);if(v)return v}
  const sc=v=>(/pt[-_]BR/i.test(v.lang)?100:/^pt/i.test(v.lang)?20:0)+(/natural|neural|online/i.test(v.name)?30:0)+(/google/i.test(v.name)?20:0)+(/francisca|antonio|thalita|luciana|felipe|daniel|maria/i.test(v.name)?10:0);
  const best=vs.filter(v=>/^pt/i.test(v.lang)).sort((a,b)=>sc(b)-sc(a))[0];return best||null}
-function nzSpeak(t,big){const n=nzD();if(!n.v||!nzOk())return;const imp=big||NZIMP.test(t);if(n.v===1&&!imp)return;const fast=(M&&M.spd>=3)||(typeof NL!=="undefined"&&NL&&NL.spd>=2);if(fast&&!big)return;
+function nzSpeak1(t,big){const n=nzD();if(!n.v||!nzOk())return;const imp=big||NZIMP.test(t);if(n.v===1&&!imp)return;const fast=(M&&M.spd>=3)||(typeof NL!=="undefined"&&NL&&NL.spd>=2);if(fast&&!big)return;
  if(speechSynthesis.speaking||speechSynthesis.pending){if(!imp)return;if(big)speechSynthesis.cancel()}
  let txt=nzPron(t);if(!txt)return;if(n.st==='rad')txt=nzGaucho(txt,big);
  try{const u=new SpeechSynthesisUtterance(txt),v=nzVoice();u.lang=v&&v.lang?v.lang:'pt-BR';if(v)u.voice=v;u.rate=(n.st==='rad'?1.12:n.st==='mod'?.98:1.04)*(fast?1.15:1);u.pitch=(big?1.2:1)*(n.st==='rad'?.92:1);u.volume=Math.min(1,.85*nzV());speechSynthesis.speak(u)}catch(e){}}
@@ -5122,7 +5123,7 @@ function subModal(auto){if(!M||!M.on)return;if(SUBS.wp==null){SUBS.wp=!!M.paused
  <div class="btns"><button data-a="subx">Fechar</button><button class="pri" data-a="subok" ${SUBS.o&&SUBS.i&&subLeft()>0?'':'disabled'}>${SUBS.o&&SUBS.i?`Confirmar: sai ${esc(P(SUBS.o).n.split(' ').slice(-1)[0])}, entra ${esc(P(SUBS.i).n.split(' ').slice(-1)[0])}`:'Escolha quem sai e quem entra'}</button></div>`,true)}
 function subClose(){closeModal();const wp=SUBS.wp;SUBS={o:null,i:null,wp:null};if(!M||!M.on)return;const injP=M.xi.some(id=>id&&P(id)&&P(id).inj>0)&&M.subs>0&&subBench().length;if(!injP&&(!wp||M.injP||M.injW)){M.paused=false;M.injP=0;M.injW=0;spdUI();sched()}else spdUI()}
 function subDo0(o,i,cera){if(!M.subs||!o||!i)return;let k=M.xi.indexOf(o);if(k<0&&M.trt&&M.trt.id===o){k=M.trt.idx;M.trt=null}if(k<0)return;
- const pp=M.pp&&M.pp['u'+k];if(pp){(M.offs=M.offs||[]).push({x:pp.x,y:pp.y,u:1,n:k,sk:pH(o,3)%6,ph:0,t:0,slow:cera?1:0});const sy=pp.y<50?-1.5:101.5;M.pp['u'+k]={x:clamp(pp.x,10,90),y:sy,ph:0,st:0}}
+ const pp=M.pp&&M.pp['u'+k];if(pp){(M.offs=M.offs||[]).push({x:pp.x,y:pp.y,u:1,n:k,num:shirtOf(o,1,k),sk:pH(o,3)%6,ph:0,t:0,slow:cera?1:0});const sy=pp.y<50?-1.5:101.5;M.pp['u'+k]={x:clamp(pp.x,10,90),y:sy,ph:0,st:0}}
  M.xi[k]=i;M.used=[...(M.used||[]),o];if(M.uap[o])M.uap[o].b=M.min;M.uap[i]={a:M.min,b:90};M.subs--;say(`🔄 Substituição: sai ${esc(P(o).n)}, entra ${esc(P(i).n)}.`);calcL();subUI();if(M.injP&&!M.xi.some(id=>id&&P(id)&&P(id).inj>0))M.injP=0}
 /* lesão: leve (atendimento) ou grave (substituição) */
 function lvInjury(fast,k,force){const grave=force?force==='g':R()<.0025*k*injMul(M.xi),light=!grave&&!fast&&M.pp&&!M.trt&&(force==='l'||R()<.003*k);if(!grave&&!light)return;const p=P(injPick(M.xi.slice(1)));if(!p||p.inj||(M.trt&&M.trt.id===p.id))return;
@@ -5253,7 +5254,9 @@ EVT.brb={t:'Proposta suspeita',b:x=>`Um homem que se diz "amigo da arbitragem" l
 setInterval(()=>{if(!M||!M.on||M.paused||M.lastT==null||M.tk>=M.tot)return;const md=document.querySelector('#modal');if(md&&!md.classList.contains('hide'))return;const lim=((M.hold||0)/lvSf())*1000+((M.q&&M.q.length)?25000:6000);if(Date.now()-M.lastT>lim){M.lastT=Date.now();console.warn('relógio religado');sched()}},2000);
 /* ===== v4.8: substituição só com a bola parada, placa do quarto árbitro, cera na troca ===== */
 const subLeft=()=>M?M.subs-(M.subPend||[]).length-(M.subScn||[]).length:0;
-function subNum(team,id){const xi=team==='u'?M.xi:M.oxi,k=xi.indexOf(id);return k>=0?k+1:12+pH(id,5)%10}
+function subNum(team,id){const xi=team==='u'?M.xi:M.oxi,k=xi.indexOf(id);return shirtOf(id,team==='u'?1:0,k>=0?k:0)}
+/* número de camisa de cada jogador na partida (titulares 1-11, quem entra 12 em diante) */
+function shirtOf(id,u,n){if(!id||!M)return n+1;const S=M.shirt||(M.shirt={}),T=M.shirtT||(M.shirtT={});if(S[id])return S[id];const tm=u?'u':'o',used=new Set(Object.keys(S).filter(k=>T[k]===tm).map(k=>S[k]));let v=(M.tk||0)<1?n+1:0;if(!v||used.has(v)){v=12;while(used.has(v))v++}S[id]=v;T[id]=tm;return v}
 const subLead=team=>team==='u'?M.gu>M.go:M.go>M.gu;
 const ceraOk=team=>subLead(team)&&M.min>=75;
 /* troca do usuário: espera a bola parar */
@@ -5265,7 +5268,7 @@ function subDo(o,i){if(!M||!o||!i||subLeft()<=0)return;
 function subFlush(){if(!M)return;const L=(M.subPend||[]).concat(M.subScn||[]);M.subPend=[];M.subScn=[];if(!L.length)return;for(const x of L)subDo0(x.o,x.i,false)}
 /* troca do adversário */
 function oSubDo(out,id,cera){const k=M.oxi.indexOf(out);if(k<0||!P(id))return;const pp=M.pp&&M.pp['o'+k];
- if(pp){(M.offs=M.offs||[]).push({x:pp.x,y:pp.y,u:0,n:k,sk:pH(out,3)%6,ph:0,t:0,slow:cera?1:0});M.pp['o'+k]={x:clamp(pp.x,10,90),y:pp.y<50?-1.5:101.5,ph:0,st:0}}
+ if(pp){(M.offs=M.offs||[]).push({x:pp.x,y:pp.y,u:0,n:k,num:shirtOf(out,0,k),sk:pH(out,3)%6,ph:0,t:0,slow:cera?1:0});M.pp['o'+k]={x:clamp(pp.x,10,90),y:pp.y<50?-1.5:101.5,ph:0,st:0}}
  M.oxi[k]=id;if(M.oap[out])M.oap[out].b=M.min;M.oap[id]={a:M.min,b:90};say(`🔄 Substituição no ${esc(C(M.opp).n)}: sai ${esc(P(out).n)}, entra ${esc(P(id).n)}.`);calcL()}
 /* efeito da cera: acréscimo maior e jogo esfriado por uns minutos */
 function ceraFx(team){if(M.tk<90+M.st1&&M.st2<9){M.st2++;M.tot++}M.coolT={s:team,until:M.min+3};calcL()}
@@ -5298,6 +5301,83 @@ function subSug(){const s=subSug0();if(s||!M||subLeft()<=0)return s;if(!(ceraOk(
 /* v4.8.1: lugar e vítima da falta com cartão */
 function lvVictim(s,t,f){if(!f||!M.pp)return scPick(t,['ATA','MEI','LAT'],[]);const fp=M.pp[scK(s,f.i)];if(!fp)return scPick(t,['ATA','MEI','LAT'],[]);let b=null,bd=1e9;for(const x of scOut(t)){if(x.p.pos==='GOL')continue;const p=M.pp[scK(t,x.i)];if(!p)continue;const d=Math.hypot(p.x-fp.x,p.y-fp.y)+R()*6;if(d<bd){bd=d;b=x}}return b||scPick(t,['ATA','MEI','LAT'],[])}
 function lvFoulSpot(s,x,y){const ax=s==='u'?x:100-x,ay=clamp(y,4,96);if(ax<18&&ay>18&&ay<82){const nx=19+R()*4;return{x:s==='u'?nx:100-nx,y:ay}}return{x:clamp(x,3,97),y:ay}}
+/* ===== v4.9: narração mais viva e efeitos sonoros de estádio ===== */
+/* ---- importância do jogo: clássico, decisão, casa cheia ---- */
+function mBig(){if(!M||!M.f)return 0;let b=0;if(M.clT)b+=1;if(/Final|Semifinal|Quartas|Playoff|Copa do Mundo|Libertadores/i.test(String(M.f.lab||'')))b+=1;if(M.min>=80&&Math.abs(M.gu-M.go)<=1)b+=.5;return Math.min(2,b)}
+const sfxV=()=>(sndOn()&&AC&&SN)?nzV():0;
+/* ruído reaproveitado */
+let SFXN=null;function sfxNoise(){if(SFXN||!AC)return SFXN;const len=AC.sampleRate*2,b=AC.createBuffer(1,len,AC.sampleRate),d=b.getChannelData(0);for(let i=0;i<len;i++)d[i]=Math.random()*2-1;SFXN=b;return b}
+function sfxNz(t,dur,{type='bandpass',f=1000,f2=null,q=1,v=.2,a=.01,r=null}={}){const s=AC.createBufferSource();s.buffer=sfxNoise();s.loop=true;const fl=AC.createBiquadFilter();fl.type=type;fl.frequency.setValueAtTime(f,t);if(f2)fl.frequency.exponentialRampToValueAtTime(f2,t+dur);fl.Q.value=q;const g=AC.createGain();g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(Math.max(.0002,v),t+a);g.gain.exponentialRampToValueAtTime(.0001,t+(r||dur));s.connect(fl).connect(g).connect(AC.destination);s.start(t,Math.random());s.stop(t+(r||dur)+.05);return g}
+function sfxOsc(t,dur,{type='sine',f=440,f2=null,v=.1,a=.01,det=0}={}){const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+dur);o.detune.value=det;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(Math.max(.0002,v),t+a);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+dur+.05);return o}
+/* foguete: assobio subindo, estouro e estalinhos */
+function sfxRocket(delay=0){const V=sfxV();if(!V)return;const t=AC.currentTime+delay,up=rnd(.9,1.4);sfxNz(t,up,{f:900,f2:3200,q:6,v:.05*V,a:.05});sfxOsc(t,up,{f:1200,f2:2600,v:.018*V,a:.1});
+ sfxNz(t+up,1.2,{type:'lowpass',f:900,f2:120,q:.7,v:.5*V,a:.005,r:1.1});for(let i=0;i<10;i++)sfxNz(t+up+.25+Math.random()*.9,.05,{type:'highpass',f:2500,q:.5,v:.12*V*Math.random(),a:.002})}
+/* bomba na arquibancada */
+function sfxBomb(delay=0){const V=sfxV();if(!V)return;const t=AC.currentTime+delay;sfxNz(t,.9,{type:'lowpass',f:600,f2:60,q:.8,v:.6*V,a:.004,r:.85});sfxOsc(t,.4,{f:70,f2:35,v:.25*V,a:.004})}
+/* assovios da torcida (vaia de assovio) */
+function sfxWhistles(n=8,dur=2.2){const V=sfxV();if(!V)return;const t0=AC.currentTime;for(let i=0;i<n;i++){const t=t0+Math.random()*.6,f=rnd(1700,3300),d=rnd(.5,dur);const o=sfxOsc(t,d,{f,f2:f*rnd(.8,1.25),v:.022*V,a:.06});const l=AC.createOscillator(),lg=AC.createGain();l.frequency.value=rnd(5,9);lg.gain.value=rnd(20,60);l.connect(lg).connect(o.frequency);l.start(t);l.stop(t+d)}}
+/* vaia grave */
+function sfxBoo(dur=2.4){const V=sfxV();if(!V)return;const t=AC.currentTime;sfxNz(t,dur,{f:320,f2:260,q:3,v:.22*V,a:.35});sfxNz(t,dur,{f:620,f2:520,q:4,v:.08*V,a:.4})}
+/* "uhhh" de quase gol */
+function sfxOoh(){const V=sfxV();if(!V)return;const t=AC.currentTime;sfxNz(t,1.8,{f:700,f2:330,q:2.5,v:.3*V,a:.12});sfxNz(t,1.8,{f:1300,f2:700,q:3,v:.08*V,a:.15})}
+/* palmas */
+function sfxClap(dur=2){const V=sfxV();if(!V)return;const t0=AC.currentTime,n=Math.round(dur*45);for(let i=0;i<n;i++)sfxNz(t0+Math.random()*dur,.06,{type:'bandpass',f:rnd(1200,2400),q:1.2,v:.05*V*Math.random()+.01*V,a:.002})}
+/* corneta / buzina de ar */
+function sfxHorn(delay=0){const V=sfxV();if(!V)return;const t=AC.currentTime+delay,d=rnd(.7,1.5),f=rnd(220,300);for(const det of[-12,0,9]){const o=sfxOsc(t,d,{type:'sawtooth',f,v:.035*V,a:.04,det})}sfxNz(t,d,{type:'lowpass',f:1800,q:.5,v:.01*V,a:.04})}
+/* trave */
+function sfxPost(){const V=sfxV();if(!V)return;const t=AC.currentTime;[880,1330,2210].forEach((f,i)=>sfxOsc(t,1.1-i*.25,{f,v:(.09-i*.025)*V,a:.002}))}
+/* rede balançando */
+function sfxNet(){const V=sfxV();if(!V)return;const t=AC.currentTime;sfxNz(t,.5,{type:'highpass',f:1800,f2:900,q:.6,v:.12*V,a:.01})}
+/* canto da torcida: "ô-ô-ô" em coro, no ritmo do bumbo */
+const CHANT=[[0,.32,1],[.42,.32,1],[.84,.5,1.12],[1.5,.28,1],[1.84,.28,.94],[2.2,.7,1]];
+function sfxChant(rep=2,v0=1){const V=sfxV();if(!V)return;const t0=AC.currentTime+.05,base=rnd(190,230);for(let r=0;r<rep;r++)for(const [d,l,m] of CHANT){const t=t0+r*3+d;for(let k=0;k<5;k++){const o=AC.createOscillator(),f1=AC.createBiquadFilter(),f2=AC.createBiquadFilter(),g=AC.createGain(),mix=AC.createGain();o.type='sawtooth';o.frequency.value=base*m*(k%2?2:1)*rnd(.985,1.015);
+  f1.type='bandpass';f1.frequency.value=730;f1.Q.value=6;f2.type='bandpass';f2.frequency.value=1090;f2.Q.value=7;o.connect(f1);o.connect(f2);f1.connect(mix);f2.connect(mix);mix.connect(g).connect(AC.destination);const vv=.05*V*v0;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vv,t+.06);g.gain.setValueAtTime(vv,t+l*.7);g.gain.exponentialRampToValueAtTime(.0001,t+l);o.start(t);o.stop(t+l+.05)}
+  sfxNz(t,l,{f:500,q:1,v:.05*V*v0,a:.05})}}
+/* ambiente: de tempos em tempos, conforme o tamanho do jogo e o momento */
+let SFXA=null;
+function sfxAmb(){if(SFXA)clearInterval(SFXA);SFXA=setInterval(()=>{if(!M||!M.on||M.paused||!sfxV()||!M.pp)return;const b=mBig(),heat=typeof lvHeat==='function'?lvHeat():0,r=Math.random();
+ const homeSide=M.home?'u':'o',awayAtt=M.pos&&M.pos!==homeSide;
+ if(r<.05+.05*b)sfxChant(1+(b>1?1:0),.8+.3*b);
+ else if(r<.07+.06*b)sfxHorn();
+ else if(b>=1&&r<.1+.05*b)sfxBomb();
+ else if(b>=1&&r<.115+.03*b)sfxRocket();
+ else if(awayAtt&&r<.15+.06*b+.05*heat)sfxWhistles(4+Math.round(4*b),1.6)},2200)}
+/* eventos do jogo -> sons */
+function sfxEvent(t,g){if(!sfxV())return;const b=mBig();
+ if(g&&/GOL/.test(t)){sfxNet();const homeGoal=(M&&M.lastG&&((M.lastG.s==='u')===!!M.home));if(homeGoal||!M){sfxRocket(.5);sfxRocket(1.4);if(b)sfxRocket(2.1);sfxHorn(.3);sfxBomb(1);setTimeout(()=>sfxChant(2,1.2),3200)}else{sfxBoo(1.6);setTimeout(()=>sfxClap(1.2),300)}return}
+ if(/TRAVE|trave/.test(t))sfxPost();
+ if(/TRAVE|raspando|por cima|Quase|quase|isola|passa perto|DEFENDE|defesa/.test(t))sfxOoh();
+ if(/Cartão amarelo|EXPULSO|vermelho/.test(t)&&Math.random()<.7)sfxWhistles(6+Math.round(4*b),1.8);
+ if(/catimba|Catimba|cera|Cera|retarda|demora/.test(t))sfxBoo(2.2);
+ if(/POLÊMICA|anula|inventada|Revolta|roubando/i.test(t)){sfxBoo(2.6);sfxWhistles(10,2.4)}
+ if(/TUMULTO|bomba|sinalizador|Brigada/i.test(t)){sfxBomb();sfxBomb(.7);sfxWhistles(8,2)}
+ if(/Bola rolando/.test(t)&&b){sfxRocket(.2);sfxRocket(.9);sfxBomb(1.5);sfxHorn(.4)}
+ if(/É dia de|Arquibancada lotada/.test(t)){sfxRocket(0);sfxRocket(.6);sfxRocket(1.3);setTimeout(()=>sfxChant(2,1.1),1800)}
+ if(/Fim de jogo/.test(t)){const w=M&&(M.home?M.gu>M.go:M.go>M.gu),l=M&&(M.home?M.gu<M.go:M.go<M.gu);if(l){sfxBoo(3.5);sfxWhistles(12,2.5)}else if(w){sfxClap(3);sfxRocket(.4);sfxHorn(.2)}}
+ if(/Substituição/.test(t)&&/sai/.test(t)&&Math.random()<.5)sfxClap(1.4)}
+function sndEv(t,g){sndEv0(t,g);try{sfxEvent(t,g)}catch(e){}}
+/* ---- narração: frases curtas, emoção, pausas e variação de tom ---- */
+function nzInt(){if(!M)return 0;const d=Math.abs(M.gu-M.go);return clamp((M.min>=75?.5:0)+(d<=1?.3:0)+mBig()*.3,0,1)}
+function nzSeq(parts,cut){const n=nzD();if(!n.v||!nzOk())return;if(cut)speechSynthesis.cancel();const v=nzVoice(),st=n.st||'cla';
+ for(const p of parts){let txt=nzPron(p.t);if(!txt)continue;if(st==='rad')txt=nzGaucho(txt,p.big);try{const u=new SpeechSynthesisUtterance(txt);u.lang=v&&v.lang?v.lang:'pt-BR';if(v)u.voice=v;
+  const base=st==='rad'?1.1:st==='mod'?.98:1.04;u.rate=clamp(base*(p.r||1)*(1+rnd(-.04,.04)),.6,2);u.pitch=clamp((p.p||1)*(st==='rad'?.94:1)*(1+rnd(-.05,.05)),.5,2);u.volume=Math.min(1,.9*nzV());speechSynthesis.speak(u)}catch(e){}}}
+function nzShort(t){let s=nzClean(t).replace(/\([^)]*\)/g,'').replace(/\s+/g,' ').trim();const fr=s.match(/[^.!?…]+[.!?…]*/g)||[s];let o=fr[0];if(fr[1]&&(o.length<45||/\.\.\.$/.test(o)))o+=' '+fr[1];return o.trim()}
+function nzSpeak(t,big){const n=nzD();if(!n.v||!nzOk())return;const imp=big||NZIMP.test(t);if(n.v===1&&!imp)return;const fast=(M&&M.spd>=3)||(typeof NL!=="undefined"&&NL&&NL.spd>=2);if(fast&&!big)return;
+ if(speechSynthesis.speaking||speechSynthesis.pending){if(!imp)return;if(big)speechSynthesis.cancel()}
+ const s=nzShort(t);if(!s)return;const it=nzInt(),exc=/!/.test(s),sus=/\.\.\.$/.test(s);
+ /* frase de suspense sobe o tom; exclamação acelera; o resto varia um pouco */
+ const parts=s.split(/(?<=[,;:])\s+/).filter(Boolean);if(parts.length>1&&s.length>70){nzSeq(parts.map((x,i)=>({t:x,r:(exc?1.08:1)+it*.08+(i===parts.length-1&&exc?.05:0),p:(sus?1.1:1)+(exc?.08:0)+it*.06+(i===parts.length-1?.04:0),big})));return}
+ nzSeq([{t:s,r:(exc?1.1:1)+it*.1,p:(sus?1.12:1)+(exc?.1:0)+it*.08,big}])}
+const NZT={cla:['Gol do {t}!','É do {t}!','Pro {t}!'],rad:['Gol do {t}, tchê!','É do {t}, barbaridade!','Pro {t}, bah!'],mod:['Gol do {t}.','{t} marca.','Vantagem do {t}.']};
+function nzGoal(t,st){const L=M&&M.lastG,ph=R()<.75?pick(NZG[st]):'';if(!M||!L){nzSeq([{t:'Gooool!',r:.85,p:1.4,big:1},{t:nzShort(t),big:1}],true);return ph}
+ const tm=L.s==='u'?C('USR').n:C(M.opp).n,hn=C(M.f.h).n,an=C(M.f.a).n,gh=M.home?M.gu:M.go,ga=M.home?M.go:M.gu,o=st==='rad'?'Goooooooooool!':st==='mod'?'Gol!':'Gooooooool!';
+ const P2=[{t:o,r:st==='mod'?1:.82,p:1.45,big:1},{t:pick(NZT[st]).replace('{t}',tm),r:1.15,p:1.35,big:1}];if(L.n)P2.push({t:L.n+'!',r:1.05,p:1.3,big:1});if(ph)P2.push({t:ph,r:1.1,p:1.2,big:1});P2.push({t:`${hn} ${gh}, ${an} ${ga}.`,r:.98,p:1,big:1});nzSeq(P2,true);return ph}
+function nzAfterSay(t,g,sayF){if(!t||String(t).startsWith('🎙️'))return;const n=nzD(),st=n.st||'cla';
+ if(g&&/GOL/.test(t)){if(!n.v||!nzOk()){if(R()<.7)sayF(`🎙️ ${pick(NZG[st])}`,0,1);return}const ph=nzGoal(t,st);if(ph)sayF(`🎙️ ${ph}`,0,1);return}
+ if(/TRAVE|raspando|por cima|Quase|quase/.test(t)&&R()<.4){const q=pick(NZQ[st]);nzSeq([{t:q,r:1.12,p:1.25,big:1}],true);sayF(`🎙️ ${q}`,0,1);return}
+ nzSpeak(t)}
+function lvGoal(s,p,a,fast){if(M)M.lastG={s,n:p&&p.n};return lvGoal3(s,p,a,fast)}
+
 /* ---------- modais ---------- */
 function openModal(h,w){$('#mdl').innerHTML=h;$('#mdl').classList.toggle('wide',!!w);$('#modal').classList.remove('hide');$('#mdl').scrollTop=0;if(lang()!=='pt'||i18n.used)i18n($('#mdl'))}
 function closeModal(){$('#modal').classList.add('hide');if(G&&G.press&&!M&&!G.jobless)setTimeout(pressOpen,350)}
@@ -5328,7 +5408,7 @@ function startMatch(f){{const o=f.h==='USR'?f.a:f.h;if(C(o).lt)promote(o)}fixXI(
  const ch=C(f.h),ca=C(f.a);$('#mH').innerHTML=crest(f.h,30)+esc(ch.sh);$('#mA').innerHTML=esc(ca.sh)+crest(f.a,30);$('#mInfo').textContent=f.lab+(f.first?` · ida: ${C(f.first.h).sh} ${f.first.gh}×${f.first.ga} ${C(f.first.a).sh}`:'')+` · ${C(opp).n} no ${oL.f}`;
  $('#mStyle').value=M.st;mTacUI();$('#mLog').innerHTML='';subUI();spdUI();
  const oc=C(opp);M.oc=near(oc.c1,C('USR').c1)?(near(oc.c2,C('USR').c1)?'#f2f2f2':oc.c2):oc.c1;M.ocb=M.oc===oc.c1?oc.c2:oc.c1;
- sndStart();sndLbl();camLbl();M.crowd=null;M.cx=null;M.cf=null;lvPre();if(M.clT)say(`🔥 É dia de ${esc(M.clT)}! Arquibancada lotada, bandeiras e sinalizadores.`);say('Bola rolando! '+esc(ch.n)+' × '+esc(ca.n)+'.');lvRefInit();M.riotMin=lvRiotRoll();if(f.h==='USR'&&G.intd&&G.intd.n>0)say(`🚫 Estádio interditado pelo tribunal: o jogo é no ${esc(G.intd.vn)}, com público reduzido.`);M.ko1=R()<.5?'u':'o';lvQ(lvKickoff(M.ko1));loop();sched()}
+ sndStart();sndLbl();camLbl();sfxAmb();M.crowd=null;M.cx=null;M.cf=null;lvPre();if(M.clT)say(`🔥 É dia de ${esc(M.clT)}! Arquibancada lotada, bandeiras e sinalizadores.`);say('Bola rolando! '+esc(ch.n)+' × '+esc(ca.n)+'.');lvRefInit();M.riotMin=lvRiotRoll();if(f.h==='USR'&&G.intd&&G.intd.n>0)say(`🚫 Estádio interditado pelo tribunal: o jogo é no ${esc(G.intd.vn)}, com público reduzido.`);M.ko1=R()<.5?'u':'o';lvQ(lvKickoff(M.ko1));loop();sched()}
 function near(a,b){const h=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16));const[p,q]=[h(a),h(b)];return Math.hypot(p[0]-q[0],p[1]-q[1],p[2]-q[2])<90}
 function calcL0(){const ru=xiRating(M.xi,G.tac.f)+M.talk+auxB()+difB(),F=FORM[G.tac.f];const ro=M.ro+rivPv();let[a,b]=lam(ru,ro,M.f.neutral);if(!M.home&&!M.f.neutral){[a,b]=lam(ro,ru,false).reverse()}
  a*=F.a;b/=F.d;{const [x,y]=tacMod(M.xi,M.opp);a*=x;b*=y;a+=spQ(M.xi).b}if(M.st==0){a*=.84;b*=.8}if(M.st==2){a*=1.14;b*=1.13}M.lu=a;M.lo=b;M.ru=ru}
@@ -5454,7 +5534,7 @@ G=null;prev();G=null;
 $('#sGo').onclick=()=>{csLs(curSlot(),{rev:0,dirty:true,force:1,at:Date.now()});newGame({name:$('#sName').value.trim()||'Meu Clube',short:($('#sShort').value.trim()||'CLB').slice(0,3),city:$('#sCity').value.trim()||'Rio Pardo',coach:$('#sCoach').value.trim()||'Técnico',c1:pc1,c2:pc2,pat:$('#sPat').value});G.dif=+$('#sDif').value;start();chalStart($('#sMode').value)};
 $('#sLoad').onclick=async()=>{if(await csBeforeLoad(curSlot())===false)return;if(await load())start();else $('#sMsg').textContent='Nenhum jogo salvo neste navegador. Se você tem um código, comece um jogo e cole na aba Clube.'};
 slotSel(curSlot());hmInit();csConnect(false);try{if(0)$('#sMsg').textContent='Há uma carreira salva neste navegador — clique em “Carregar jogo salvo”.'}catch(e){}
-window.__T={get G(){return G},advance,quickPlay,curUF,newGame,start,render,finishUser,save,load,packG,exportCode,importCode,playerModal,clubModal,showSummary,startMatch,get M(){return M},board,tot,mkCont,contView,takeJob,leaveJob,openVac,careerEnd,promote,flOf,userFL,jobAct,lvM:()=>M,lvSubScene,subFlush,subLeft,ceraOk,lvOffScene,lvAdvScene,lvVarBeats,lvVarAfterGoal,lvDropBall,segUp,brbUse,brbTick,varOn,subModal,subSug,subDo,lvInjury,lvRefPol,refOf,lvRiot,lvCatimba,lvStretcher,nzPron,lvKickoff,lvTunnel,lvAttack,lvWingPlay,lvCutPlay,lvFoulScene,lvArgue,lvHeat,lvFKScene,lvCornerScene,lvPenScene,lvSkill,lvThrowScene,lvGKScene,CS,csConnect,csPush,csBeforeLoad,csLm,csDev,csBeat,dgLog,dgFlush,DG,mkNC,ncU,ncView,ncAll,ncFix,mkEst2,e2Fill,e2U,e2Pos,est2D,e2View,e2All,estObj,hmEnter,hmSlots,HM,hmDraw,shData,shImg,shOpen,shAct,shCode,shDec,shMe,shRank,shMatchLive,projNew,projMonthly,projTick,drmPick,drmTick,legPts,ACH,nzB:()=>NZB,nzD,nzSet,nzCycle,nzAfterSay,nzSpeak,nzCard,edClub,edCSave,edCRst,edPl,edPSave,edPack,edApplyPack,edAuto,edQ,mkFGF,fgfView,chView,cmpEnd,fiD,fiCalc,fiBuyOk,fiAsk,fiAns,fiMonthly,fiTk,fiCard,anD,anIns,anView,oRep,uLgPos,pfBar,difSet,langSet,rptText,rptHTML,i18n,chalStart,chalMonthly,achTick,slotSel,curSlot,slotInfo,evD,preChoose,evMail,evMonthly,preOpen,mgrD,mgrMonthly,presAns,auxHire,licBuy,ctFine,dmNew,camToggle,celeStart,negModal,negAns,dlRun,dlModal,optMonthly,clsTick,clsOf,mkD,persOf,persTick,persAfter,capt,clqs,setCapt,worldTick,wD,rumorTick,fanPosts,feedOf:()=>G.feed,ntLive,nlSkip,tutShow,themeToggle,nlM:()=>NL,memAfter,memAwards,hofCheck,tlAdd,memD,stdD,stdBuild,ctUp,spoMonthly,troSync,clubCard,riskF,loadOf,rotXI,injMul,medUp,ythMonthly,ythPromote,ythReport,ythUp,scHire,ythD,tacMod,spQ,tacSet,tacIns,isCl,rivalsOf,clName,rivCard,pressOpen,pressAns,lockerTick,talkAns,meetModal,meetAns,fanOf,wcRound,wcT,wcTeams,afRound,mkAF,afBoot,euEnd,mkEU,ueRound,flOrder,set ctab(v){ctab=v},set ntTab(v){ntTab=v}};
+window.__T={get G(){return G},advance,quickPlay,curUF,newGame,start,render,finishUser,save,load,packG,exportCode,importCode,playerModal,clubModal,showSummary,startMatch,get M(){return M},board,tot,mkCont,contView,takeJob,leaveJob,openVac,careerEnd,promote,flOf,userFL,jobAct,lvM:()=>M,sfxRocket,sfxBomb,sfxWhistles,sfxBoo,sfxOoh,sfxClap,sfxHorn,sfxPost,sfxChant,nzShort,nzGoal,mBig,sfxSwap:c=>{const o=[AC,SN,SFXN];AC=c;SN={};SFXN=null;return o},sfxBack:o=>{AC=o[0];SN=o[1];SFXN=o[2]},lvSubScene,subFlush,subLeft,ceraOk,lvOffScene,lvAdvScene,lvVarBeats,lvVarAfterGoal,lvDropBall,segUp,brbUse,brbTick,varOn,subModal,subSug,subDo,lvInjury,lvRefPol,refOf,lvRiot,lvCatimba,lvStretcher,nzPron,lvKickoff,lvTunnel,lvAttack,lvWingPlay,lvCutPlay,lvFoulScene,lvArgue,lvHeat,lvFKScene,lvCornerScene,lvPenScene,lvSkill,lvThrowScene,lvGKScene,CS,csConnect,csPush,csBeforeLoad,csLm,csDev,csBeat,dgLog,dgFlush,DG,mkNC,ncU,ncView,ncAll,ncFix,mkEst2,e2Fill,e2U,e2Pos,est2D,e2View,e2All,estObj,hmEnter,hmSlots,HM,hmDraw,shData,shImg,shOpen,shAct,shCode,shDec,shMe,shRank,shMatchLive,projNew,projMonthly,projTick,drmPick,drmTick,legPts,ACH,nzB:()=>NZB,nzD,nzSet,nzCycle,nzAfterSay,nzSpeak,nzCard,edClub,edCSave,edCRst,edPl,edPSave,edPack,edApplyPack,edAuto,edQ,mkFGF,fgfView,chView,cmpEnd,fiD,fiCalc,fiBuyOk,fiAsk,fiAns,fiMonthly,fiTk,fiCard,anD,anIns,anView,oRep,uLgPos,pfBar,difSet,langSet,rptText,rptHTML,i18n,chalStart,chalMonthly,achTick,slotSel,curSlot,slotInfo,evD,preChoose,evMail,evMonthly,preOpen,mgrD,mgrMonthly,presAns,auxHire,licBuy,ctFine,dmNew,camToggle,celeStart,negModal,negAns,dlRun,dlModal,optMonthly,clsTick,clsOf,mkD,persOf,persTick,persAfter,capt,clqs,setCapt,worldTick,wD,rumorTick,fanPosts,feedOf:()=>G.feed,ntLive,nlSkip,tutShow,themeToggle,nlM:()=>NL,memAfter,memAwards,hofCheck,tlAdd,memD,stdD,stdBuild,ctUp,spoMonthly,troSync,clubCard,riskF,loadOf,rotXI,injMul,medUp,ythMonthly,ythPromote,ythReport,ythUp,scHire,ythD,tacMod,spQ,tacSet,tacIns,isCl,rivalsOf,clName,rivCard,pressOpen,pressAns,lockerTick,talkAns,meetModal,meetAns,fanOf,wcRound,wcT,wcTeams,afRound,mkAF,afBoot,euEnd,mkEU,ueRound,flOrder,set ctab(v){ctab=v},set ntTab(v){ntTab=v}};
 }
 </script>
 </body></html>

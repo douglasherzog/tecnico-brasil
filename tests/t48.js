@@ -9,8 +9,8 @@ const st=()=>pg.evaluate(()=>{const M=__T.lvM();return JSON.stringify({tk:M.tk,s
 await pg.click('#mSub');await pg.waitForTimeout(400);
 await pg.click('[data-so]');await pg.click('[data-si]');await pg.waitForTimeout(200);await pg.click('[data-a="subok"]');await pg.waitForTimeout(300);
 console.log('pend',await st());
-let shot=false;for(let i=0;i<60;i++){await pg.waitForTimeout(250);const s=JSON.parse(await st());if(s.subB&&!shot){shot=true;await pg.waitForTimeout(600);await pg.screenshot({path:'t48-board'+(mob?'-m':'')+'.png'});console.log('board',await st())}if(shot&&!s.subB&&s.pend===0)break}
-console.log('after',await st());
+let shot=false;for(let i=0;i<60;i++){await pg.waitForTimeout(250);const s=JSON.parse(await st());if(s.subB&&!shot){shot=true;await pg.waitForTimeout(600);await pg.screenshot({path:'t48-board'+(mob?'-m':'')+'.png'});console.log('board',await st(),await pg.evaluate(()=>{const M=__T.lvM();return JSON.stringify(M.subB)}))}if(shot&&!s.subB&&s.pend===0)break}
+console.log('after',await st(),await pg.evaluate(()=>{const M=__T.lvM();return JSON.stringify(M.xi.map(id=>M.shirt&&M.shirt[id]))}));
 // cera
 await pg.evaluate(()=>{const M=__T.lvM();M.gu=M.go+1;M.tk=82;M.min=82;M.q=[];M.hold=0});
 await pg.evaluate(()=>{const s=__T.subSug();console.log('sug',JSON.stringify(s));if(s)subDo(s.o,s.i)});
